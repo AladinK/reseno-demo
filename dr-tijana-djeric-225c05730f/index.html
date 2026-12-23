@@ -18,7 +18,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
 body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.02;margin:0;letter-spacing:-.02em}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
@@ -45,7 +45,7 @@ h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.02;margin:0;le
 .kicker:before{content:"";width:28px;height:2px;background:currentColor}
 .hero h1{font-size:clamp(46px,13vw,128px);font-weight:900;text-transform:uppercase;margin-top:14px}
 .hero h1 .t{color:var(--teal);display:block}
-.hero h1 .s{display:inline-block;-webkit-text-stroke:2px #fff;color:transparent}
+.hero h1 .s{display:inline-block;color:#d9c8ff}
 .lede{font-size:clamp(17px,2.3vw,20px);max-width:34ch;margin:18px 0 0;color:#e9dcfb}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;text-decoration:none;border-radius:999px;padding:16px 24px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
@@ -116,7 +116,7 @@ section{padding:76px 0}
 /* gallery */
 .gal-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,72%);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 20px 18px;margin:0 -20px;scrollbar-width:thin}
 .gal-row figure{margin:0;scroll-snap-align:center;position:relative;border-radius:var(--r);overflow:hidden;background:var(--lilac)}
-.gal-row img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s}
+.gal-row img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;transition:transform .8s}
 .gal-row figure:hover img{transform:scale(1.04)}
 .gal-row figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;padding:6px 12px;font-weight:800;font-size:12.5px}
 @media (min-width:900px){.gal-row{grid-auto-columns:300px;margin:0;padding-inline:0}}

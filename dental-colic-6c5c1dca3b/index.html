@@ -19,7 +19,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .mono{font-family:var(--mono);font-size:.74rem;letter-spacing:.04em;text-transform:uppercase}
 .demo{position:sticky;top:0;z-index:100;background:var(--ink);color:#fff;font:500 12px/1.35 var(--sans);text-align:center;padding:8px 14px;border-bottom:3px solid var(--brand)}
@@ -46,7 +46,7 @@ main,header,footer{position:relative;z-index:1}
 .hero .cell{padding:16px 0;border-bottom:1px solid var(--line)}
 .h-title{grid-column:1/-1;padding:28px 0 20px!important}
 .h-title .mono{color:var(--muted);display:block;margin-bottom:18px}
-.h-title h1{margin:0;font-weight:700;font-size:clamp(2.5rem,10.5vw,8.6rem);line-height:.9;letter-spacing:-.045em;text-transform:uppercase}
+.h-title h1{margin:0;font-weight:700;font-size:clamp(2.5rem,10.5vw,8.6rem);line-height:1;letter-spacing:-.045em;text-transform:uppercase}
 .h-title h1 em{font-style:normal;color:var(--brand)}
 .h-score{grid-column:1/-1;display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
 .big{font-family:var(--sans);font-weight:700;letter-spacing:-.06em;line-height:.78;font-size:clamp(7rem,34vw,19rem)}
@@ -59,7 +59,7 @@ main,header,footer{position:relative;z-index:1}
 .h-img figcaption{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;padding:7px 10px}
 .h-facts{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
 .h-facts div{padding:14px 12px 14px 0;border-right:1px solid var(--line)}
-.h-facts div+div{padding-left:12px;border-right:0}
+.h-facts div:nth-child(even){padding-left:12px;border-right:0}
 .h-facts .mono{display:block;color:var(--muted);margin-bottom:4px}
 .h-facts strong{font-weight:500;font-size:1.02rem}
 .h-cta{grid-column:1/-1;display:flex;gap:0;padding:0!important;border-bottom:0!important}
@@ -125,7 +125,7 @@ form{padding:8px 0 26px}
 .fld{border-bottom:1px solid var(--line);padding:12px 0}
 .fld label,.fld legend{display:block;font-family:var(--mono);font-size:.7rem;text-transform:uppercase;color:var(--muted);margin-bottom:4px;padding:0}
 fieldset{border:0;margin:0;min-width:0}
-input,select,textarea{width:100%;font:500 16px/1.3 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);padding:9px 0;border-radius:0;-webkit-appearance:none;appearance:none}
+input,select,textarea{width:100%;font:500 16px/1.3 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);padding:9px 4px;border-radius:0;-webkit-appearance:none;appearance:none}
 select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 6px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:24px}
 input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--brand)}
 textarea{min-height:70px;resize:vertical}
@@ -142,7 +142,7 @@ textarea{min-height:70px;resize:vertical}
 .ok p{max-width:50ch}
 .ok button{background:none;border:0;border-bottom:1px solid var(--ink);font:inherit;padding:0;cursor:pointer}
 /* podsetnik */
-.rem{display:grid;grid-template-columns:1fr;gap:28px;padding:28px 0}
+.rem{display:grid;grid-template-columns:1fr;gap:28px;padding-block:28px}
 .rem ol{list-style:none;margin:0;padding:0;counter-reset:r}
 .rem li{counter-increment:r;display:grid;grid-template-columns:2.6rem 1fr;gap:8px;padding:12px 0;border-bottom:1px solid var(--line)}
 .rem li::before{content:"0" counter(r);font-family:var(--mono);color:var(--brand-d);font-size:.8rem;padding-top:3px}
@@ -174,7 +174,7 @@ textarea{min-height:70px;resize:vertical}
 .telbig{display:block;font-family:var(--mono);font-weight:700;font-size:clamp(1.6rem,7vw,3rem);text-decoration:none;letter-spacing:-.03em;margin:6px 0}
 /* footer */
 .ft{background:var(--ink);color:#fff;padding:34px 0 110px}
-.ft .mega{font-weight:700;text-transform:uppercase;letter-spacing:-.05em;line-height:.85;font-size:clamp(3rem,16vw,13rem);margin:0 0 26px;color:var(--paper)}
+.ft .mega{font-weight:700;text-transform:uppercase;letter-spacing:-.05em;line-height:1;font-size:clamp(3rem,16vw,13rem);margin:0 0 26px;color:var(--paper)}
 .ft .mega em{font-style:normal;color:var(--brand)}
 .ft p{margin:6px 0;max-width:70ch;color:#cfcfca;font-size:.9rem}
 .ft .tag{display:inline-block;background:var(--brand);color:var(--ink);font-family:var(--mono);font-weight:700;font-size:.75rem;padding:5px 9px;margin-bottom:10px;text-transform:uppercase}
@@ -195,6 +195,8 @@ textarea{min-height:70px;resize:vertical}
   .h-facts{grid-column:1/-1;grid-template-columns:repeat(4,1fr)}
   .h-facts div{padding-left:12px;border-right:1px solid var(--line)}
   .h-facts div:first-child{padding-left:0}
+  .h-facts div:nth-child(even){border-right:1px solid var(--line)}
+  .h-facts div:last-child{border-right:0}
   .h-cta{grid-column:7/-1;justify-self:stretch}
   .h-cta-pad{display:block;grid-column:1/7}
   .sec-hd{grid-template-columns:repeat(12,1fr);padding:34px 0 22px}
@@ -218,7 +220,7 @@ textarea{min-height:70px;resize:vertical}
   form{grid-column:5/-1;padding:16px 0 34px 24px}
   .f{grid-template-columns:1fr 1fr;column-gap:24px}
   .fld.full{grid-column:1/-1}
-  .rem{grid-template-columns:repeat(12,1fr);padding:40px 0}
+  .rem{grid-template-columns:repeat(12,1fr);padding-block:40px}
   .rem .txt{grid-column:1/7}
   .rem .ph{grid-column:8/-1}
   .info{grid-template-columns:repeat(12,1fr)}
@@ -267,7 +269,7 @@ textarea{min-height:70px;resize:vertical}
     </div>
     <div class="cell h-facts">
       <div><span class="mono">Radno vreme</span><strong>Pon–pet 11–19</strong></div>
-      <div><span class="mono">Vikend</span><strong>Po pozivu</strong></div>
+      <div><span class="mono">Vikend</span><strong>Pozovite</strong></div>
       <div><span class="mono">Adresa</span><strong>Ustanička 204a, lokal 19</strong></div>
       <div><span class="mono">Telefon</span><strong><a href="tel:+381641123822">064/11-23-822</a></strong></div>
     </div>
@@ -330,7 +332,7 @@ textarea{min-height:70px;resize:vertical}
     <div class="wrap book">
       <div class="book-intro">
         <p>Bez čekanja na telefonu. Izaberite uslugu, dan i vreme, a potvrdu i podsetnik dobijate na Viber, WhatsApp ili SMS.</p>
-        <p class="mono" style="color:var(--muted)">Termini: pon–pet 11:00–19:00. Vikendom po pozivu.</p>
+        <p class="mono" style="color:var(--muted)">Termini: pon–pet 11:00–19:00. Za vikend pozovite ordinaciju da proverite.</p>
       </div>
       <form id="forma" novalidate>
         <div class="f">
@@ -399,8 +401,8 @@ textarea{min-height:70px;resize:vertical}
           <tr data-d="3"><td>Sreda</td><td>11:00–19:00</td></tr>
           <tr data-d="4"><td>Četvrtak</td><td>11:00–19:00</td></tr>
           <tr data-d="5"><td>Petak</td><td>11:00–19:00</td></tr>
-          <tr data-d="6" class="off"><td>Subota</td><td>Po pozivu</td></tr>
-          <tr data-d="0" class="off"><td>Nedelja</td><td>Po pozivu</td></tr>
+          <tr data-d="6" class="off"><td>Subota</td><td>Proverite telefonom</td></tr>
+          <tr data-d="0" class="off"><td>Nedelja</td><td>Proverite telefonom</td></tr>
         </table>
       </div>
       <div class="i2">
@@ -434,15 +436,16 @@ textarea{min-height:70px;resize:vertical}
 (function(){
   var els=document.querySelectorAll('.rv,.rx,.up,.team figure');
   if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -5% 0px'});
-    els.forEach(function(el){io.observe(el);});
+    /* clip-path na samom elementu u Chrome-u daje nultu presek-povrsinu, pa posmatramo roditelja */
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){(e.target._kids||[e.target]).forEach(function(k){k.classList.add('in');});io.unobserve(e.target);}});},{threshold:.05,rootMargin:'0px 0px -5% 0px'});
+    els.forEach(function(el){var t=(el.classList.contains('rv')||el.classList.contains('rx'))?el.parentElement:el;(t._kids=t._kids||[]).push(el);io.observe(t);});
   }else{els.forEach(function(el){el.classList.add('in');});}
   var today=new Date().getDay();
   var row=document.querySelector('#hours tr[data-d="'+today+'"]'); if(row) row.classList.add('today');
   var d=document.getElementById('f-dat'), hint=document.getElementById('f-hint');
   var t=new Date(); var iso=function(x){return new Date(x.getTime()-x.getTimezoneOffset()*6e4).toISOString().slice(0,10);};
   d.min=iso(t); var n=new Date(t); n.setDate(n.getDate()+1); while(n.getDay()===0||n.getDay()===6){n.setDate(n.getDate()+1);} d.value=iso(n);
-  d.addEventListener('change',function(){var x=new Date(d.value+'T12:00'); var w=x.getDay(); hint.textContent=(w===0||w===6)?'Vikendom se radi po pozivu: pozovite 064/11-23-822.':'';});
+  d.addEventListener('change',function(){var x=new Date(d.value+'T12:00'); var w=x.getDay(); hint.textContent=(w===0||w===6)?'Za termin vikendom pozovite 064/11-23-822 da proverite da li ordinacija radi.':'';});
   document.querySelectorAll('[data-svc]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-usl').value=a.getAttribute('data-svc');});});
   var f=document.getElementById('forma'), ok=document.getElementById('ok');
   f.addEventListener('submit',function(e){e.preventDefault();

@@ -17,7 +17,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .demo{position:sticky;top:0;z-index:100;background:var(--wine);color:var(--gold-l);font:500 12px/1.35 var(--sans);text-align:center;padding:8px 14px;letter-spacing:.01em}
 .wrap{width:100%;max-width:1320px;margin:0 auto;padding:0 20px}
@@ -25,10 +25,10 @@ a{color:inherit}
 .rule{height:1px;background:var(--ink);opacity:.85}
 .rule.d{height:4px;background:none;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);opacity:1}
 /* masthead */
-.mast{padding:14px 0 0}
+.mast{padding-block:14px 0}
 .mast .top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding-bottom:10px}
 .mast .top a{text-decoration:none;font-weight:700;white-space:nowrap}
-.mast h1{margin:10px 0 6px;font-family:var(--serif);font-weight:800;font-size:clamp(2.8rem,13vw,11rem);line-height:.82;letter-spacing:-.035em;color:var(--wine)}
+.mast h1{margin:10px 0 .24em;font-family:var(--serif);font-weight:800;font-size:clamp(2.8rem,13vw,11rem);line-height:.82;letter-spacing:-.035em;color:var(--wine)}
 .mast h1 i{font-weight:400;letter-spacing:-.02em}
 .mast .sub{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;padding:8px 0 12px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
 /* naslovna */
@@ -60,7 +60,7 @@ a{color:inherit}
 .toc .tt{font-family:var(--serif);font-size:1.5rem;line-height:1.1;transition:color .3s}
 .toc .ds{font-size:.8rem;color:var(--gold-l);opacity:.8;text-align:right}
 /* tekst */
-.feature{display:grid;grid-template-columns:1fr;gap:26px;padding:46px 0}
+.feature{display:grid;grid-template-columns:1fr;gap:26px;padding-block:46px}
 .feature .ph{margin:0;position:relative}
 .feature .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
 .feature .ph figcaption,.cap{font-size:.76rem;color:var(--muted);padding-top:8px;font-style:italic;font-family:var(--serif)}
@@ -80,14 +80,14 @@ a{color:inherit}
 .pq .q span:nth-child(3){padding-left:4%;color:var(--ink)}
 .pq .src{margin-top:18px;font-size:.85rem;color:var(--muted);max-width:52ch}
 /* rubrike */
-.svc{padding:46px 0}
+.svc{padding-block:46px}
 .svc ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:1fr;border-top:1px solid var(--ink)}
 .svc li{border-bottom:1px solid rgba(36,20,15,.2);padding:18px 0;display:grid;grid-template-columns:2.4rem 1fr;gap:8px;align-items:baseline}
 .svc li em{font-family:var(--serif);color:var(--gold);font-size:1.1rem}
 .svc li b{font-family:var(--serif);font-weight:600;font-size:1.4rem;line-height:1.15;display:block}
 .svc li a{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--wine2);border-bottom:1px solid currentColor}
 /* spread */
-.spread{display:grid;grid-template-columns:1fr;gap:18px;padding:0 0 46px}
+.spread{display:grid;grid-template-columns:1fr;gap:18px;padding-block:0 46px}
 .spread figure{margin:0;overflow:hidden}
 .spread img{width:100%;object-fit:cover}
 .spread .s1 img{aspect-ratio:3/4}
@@ -122,7 +122,7 @@ textarea{min-height:64px;resize:vertical}
 .ok b{display:block;font-family:var(--serif);font-size:2.6rem;color:var(--wine);font-weight:600}
 .ok button{background:none;border:0;border-bottom:1px solid var(--wine);color:var(--wine);font:inherit;cursor:pointer;padding:0}
 /* podsetnik */
-.rem{padding:50px 0;display:grid;grid-template-columns:1fr;gap:30px;align-items:center}
+.rem{padding-block:50px;display:grid;grid-template-columns:1fr;gap:30px;align-items:center}
 .rem ul{list-style:none;padding:0;margin:0}
 .rem li{padding:12px 0;border-bottom:1px solid rgba(36,20,15,.2)}
 .rem li b{font-family:var(--serif);font-size:1.2rem;display:block}
@@ -160,7 +160,7 @@ textarea{min-height:64px;resize:vertical}
 /* mobilna traka */
 .mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:90;display:flex;gap:8px}
 .mbar a{flex:1;text-align:center;padding:15px 8px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--paper);color:var(--wine);border:1px solid var(--wine);box-shadow:0 8px 24px rgba(50,0,20,.25)}
-.mbar a+a{background:var(--wine);color:var(--paper)}
+.mbar a+a{background:var(--wine);color:var(--paper);border-color:var(--paper)}
 /* animacije */
 .up{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
 .up.in{opacity:1;transform:none}
@@ -177,12 +177,12 @@ textarea{min-height:64px;resize:vertical}
   .lines{grid-column:9/-1;align-content:start;padding-top:0}
   .lines li:first-child{padding-top:0}
   .toc ol{grid-template-columns:1fr 1fr;column-gap:40px}
-  .feature{grid-template-columns:repeat(12,1fr);gap:30px;padding:80px 0}
+  .feature{grid-template-columns:repeat(12,1fr);gap:30px;padding-block:80px}
   .feature .ph{grid-column:1/6}
   .feature .txt{grid-column:7/-1;align-self:center}
   .cols{columns:2;column-gap:30px}
   .pq{padding:90px 0}
-  .svc{padding:80px 0}
+  .svc{padding-block:80px}
   .svc ul{grid-template-columns:1fr 1fr;column-gap:40px}
   .spread{grid-template-columns:repeat(12,1fr);gap:30px;padding-bottom:80px;align-items:end}
   .spread .s1{grid-column:1/5}
@@ -195,7 +195,7 @@ textarea{min-height:64px;resize:vertical}
   .book .coupon{grid-column:5/-1;margin-top:0;padding:34px}
   .grid2{grid-template-columns:1fr 1fr;gap:20px 26px}
   .full{grid-column:1/-1}
-  .rem{grid-template-columns:1fr 1fr;padding:80px 0;gap:60px}
+  .rem{grid-template-columns:1fr 1fr;padding-block:80px;gap:60px}
   .imp{padding:80px 0}
   .imp-grid{grid-template-columns:1fr 1fr 1fr;gap:40px}
   .mbar{display:none}
@@ -273,16 +273,16 @@ textarea{min-height:64px;resize:vertical}
 
   <section class="wrap svc" id="usluge" aria-labelledby="h-u">
     <span class="kick">Rubrike</span>
-    <h2 class="h2 up" id="h-u">Usluge <i>ordinacije</i></h2>
+    <h2 class="h2 up" id="h-u">Usluge <i>ordinacije</i></h2><p style="font-size:.85rem;opacity:.75;margin:.4em 0 1.2em">Stavke označene sa „primer” su predlog za ovaj demo; konačan spisak usluga daje ordinacija.</p>
     <ul>
       <li class="up"><em>i.</em><div><b>Pregled i plan terapije</b><a href="#zakazi" data-svc="Pregled i plan terapije">Zakaži</a></div></li>
       <li class="up"><em>ii.</em><div><b>Fiksni ortodontski aparati</b><a href="#zakazi" data-svc="Fiksni ortodontski aparati">Zakaži</a></div></li>
       <li class="up"><em>iii.</em><div><b>Bezbolno lečenje zuba</b><a href="#zakazi" data-svc="Bezbolno lečenje zuba">Zakaži</a></div></li>
-      <li class="up"><em>iv.</em><div><b>Estetske popravke</b><a href="#zakazi" data-svc="Estetske popravke">Zakaži</a></div></li>
-      <li class="up"><em>v.</em><div><b>Krunice i mostovi</b><a href="#zakazi" data-svc="Krunice i mostovi">Zakaži</a></div></li>
-      <li class="up"><em>vi.</em><div><b>Profesionalno čišćenje</b><a href="#zakazi" data-svc="Profesionalno čišćenje">Zakaži</a></div></li>
-      <li class="up"><em>vii.</em><div><b>Beljenje zuba</b><a href="#zakazi" data-svc="Beljenje zuba">Zakaži</a></div></li>
-      <li class="up"><em>viii.</em><div><b>Dečja stomatologija</b><a href="#zakazi" data-svc="Dečja stomatologija">Zakaži</a></div></li>
+      <li class="up"><em>iv.</em><div><b>Estetske popravke <small style="font-size:.6em;font-weight:500;opacity:.6;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle">primer</small></b><a href="#zakazi" data-svc="Estetske popravke">Zakaži</a></div></li>
+      <li class="up"><em>v.</em><div><b>Krunice i mostovi <small style="font-size:.6em;font-weight:500;opacity:.6;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle">primer</small></b><a href="#zakazi" data-svc="Krunice i mostovi">Zakaži</a></div></li>
+      <li class="up"><em>vi.</em><div><b>Profesionalno čišćenje <small style="font-size:.6em;font-weight:500;opacity:.6;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle">primer</small></b><a href="#zakazi" data-svc="Profesionalno čišćenje">Zakaži</a></div></li>
+      <li class="up"><em>vii.</em><div><b>Beljenje zuba <small style="font-size:.6em;font-weight:500;opacity:.6;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle">primer</small></b><a href="#zakazi" data-svc="Beljenje zuba">Zakaži</a></div></li>
+      <li class="up"><em>viii.</em><div><b>Dečja stomatologija <small style="font-size:.6em;font-weight:500;opacity:.6;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle">primer</small></b><a href="#zakazi" data-svc="Dečja stomatologija">Zakaži</a></div></li>
     </ul>
   </section>
 
