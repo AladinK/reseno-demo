@@ -1,202 +1,69 @@
 <!doctype html>
-<html lang="sr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Ordinacija sportske medicine Sport Medico</title>
-<style>
-:root{--p:#0f2a47;--a:#c6ff00;--bg:#f3f6f9;--dark:#07172a;--txt:#1d2430;--muted:#5d6675;--r:16px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--txt);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
-a{color:var(--p)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
-/* header */
-.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.06)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--dark);min-width:0}
-.logo-ic{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--p);color:#fff;flex:none}
-.logo-txt{display:flex;flex-direction:column;line-height:1.1;min-width:0}
-.logo-txt b{font-size:1.06rem;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.logo-txt small{font-size:.72rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.logo-txt.mc{flex-direction:row;flex-wrap:wrap;align-items:baseline}.logo-txt.mc b{font-size:1.25rem;font-weight:800;letter-spacing:.02em}.logo-txt.mc small{flex-basis:100%}
+<html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Ordinacija sportske medicine Sport Medico – demo</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>:root{--p:#0f2a47;--a:#c6ff00;--dark:#07172a;--bg:#f3f6f9;--pb:#0f2a47;--soft:#e2e5e9;--line:#d7dadd;--ivory:#f7f7f6;--txt:#1d2430;--muted:#5d6675;--fh:"Space Grotesk";--fb:"Inter";--rin:0;--rbtn:0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb),system-ui,-apple-system,sans-serif;color:var(--txt);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--fh),var(--fb),serif;color:var(--dark);margin:0}
+a{color:var(--p)}img,svg{max-width:100%}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:44px 0}.sub{color:var(--muted);margin:6px 0 20px}
+.demo-top{background:#111;color:#fff;font:600 12.5px/1.4 system-ui,sans-serif;padding:8px 14px;text-align:center}
+.illus{display:block;line-height:0;overflow:hidden}.illus svg{width:100%;height:100%;display:block}
+.stars{color:#f5a623;letter-spacing:1px}
+label{display:block;font-size:.85rem;font-weight:600;margin-bottom:5px;color:var(--dark)}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 13px;border:1.5px solid var(--line);border-radius:var(--rin);background:#fff;color:var(--txt)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--p);outline-offset:1px}
+.grid2{display:grid;gap:12px}.chan{display:flex;gap:8px;flex-wrap:wrap}
+.chan label{display:flex;align-items:center;gap:6px;font-weight:500;border:1.5px solid var(--line);border-radius:var(--rin);padding:8px 12px;margin:0;cursor:pointer}.chan input{width:auto;margin:0}
+.submit{width:100%;margin-top:14px;font:inherit;font-weight:700;font-size:1rem;border:0;cursor:pointer;padding:15px;background:var(--pb);color:#fff;border-radius:var(--rbtn)}
+.ok{display:none;text-align:center;padding:10px 4px}.ok .check{width:64px;height:64px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;background:var(--pb);color:#fff;font-size:2rem}
+.small{font-size:.8rem;color:var(--muted)}
+.phone{max-width:320px;margin:0 auto;background:#111;border-radius:36px;padding:11px;box-shadow:0 20px 50px rgba(0,0,0,.22)}
+.screen{background:#e9edf2;border-radius:26px;overflow:hidden}.bar{display:flex;align-items:center;gap:10px;padding:12px 14px;color:#fff;background:#7360f2;font-weight:700;transition:background .3s}
+.bar .av{width:32px;height:32px;border-radius:50%;background:#fff;color:var(--p);display:grid;place-items:center;flex:none}.bar small{display:block;font-weight:400;opacity:.85;font-size:.72rem}
+.msgs{padding:14px 12px 18px;display:flex;flex-direction:column;gap:8px;min-height:260px}.m{max-width:84%;padding:9px 12px;border-radius:16px;font-size:.88rem;line-height:1.35;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.m.me{align-self:flex-end;background:#d9f7c6}.m time{display:block;font-size:.66rem;color:#7a8391;text-align:right;margin-top:2px}
+.tabs{display:flex;gap:8px;justify-content:center;margin-bottom:12px}.tabs button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 14px;cursor:pointer;background:#fff;color:var(--muted)}.tabs button.on{background:var(--dark);color:#fff}
+.remind{display:grid;gap:26px;align-items:center}.points{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:8px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:600}.hours tr.closed td:last-child{color:var(--muted);font-weight:400}
+.photo{margin:0}.photo img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.photo figcaption{font-size:.75rem;color:var(--muted);padding:6px 2px}
+.foot{padding:30px 0 96px;font-size:.88rem}.foot p{margin:6px 0}.foot .tagd{display:inline-block;font-weight:800;padding:4px 10px;margin-bottom:6px}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:8px}.sticky a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:14px}
+.logo-ic{display:grid;place-items:center;width:42px;height:42px;flex:none}.logo-txt{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.logo-txt b{font-family:var(--fh),sans-serif;font-size:1.06rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.logo-txt small{font-size:.72rem;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo-txt.mc{flex-direction:row;flex-wrap:wrap;align-items:baseline}.logo-txt.mc b{font-size:1.25rem;font-weight:800}.logo-txt.mc small{flex-basis:100%}
 .logo-txt.td{flex-direction:row;align-items:baseline;gap:2px}.logo-txt.td b{font-size:1.35rem;font-weight:900}.logo-txt.td i{font-family:Georgia,serif;font-size:1.2rem}
-.logo-img{height:46px;width:auto;max-width:210px;object-fit:contain}
-.call{flex:none;display:inline-flex;align-items:center;gap:6px;background:var(--p);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:10px 14px;border-radius:999px}
-/* hero */
-.hero{padding:28px 0 22px;background:linear-gradient(160deg,#fff 0%,var(--bg) 70%)}
-.hero .wrap{display:grid;gap:22px}
-.tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--p);background:color-mix(in srgb,var(--p) 10%,#fff);padding:6px 10px;border-radius:999px}
-h1{font-size:clamp(1.75rem,6.5vw,2.8rem);line-height:1.12;margin:12px 0 10px;color:var(--dark)}
-.lead{font-size:1.05rem;color:var(--muted);margin:0 0 16px}
-.rating{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:12px;padding:8px 12px;font-size:.92rem;box-shadow:0 2px 10px rgba(0,0,0,.04)}
-.stars{color:#f5a623;letter-spacing:1px;font-size:1.05rem}
-.g{font-weight:700;color:#4285f4}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:700;text-decoration:none;padding:14px 20px;border-radius:14px;font-size:1rem}
-.btn.main{background:var(--p);color:#fff;box-shadow:0 8px 20px color-mix(in srgb,var(--p) 30%,transparent)}
-.btn.ghost{background:#fff;color:var(--p);border:2px solid color-mix(in srgb,var(--p) 25%,#fff)}
-.photo{margin:0;border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.08)}
-.photo img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
-.photo figcaption{font-size:.72rem;color:var(--muted);padding:6px 10px}
-.art{border-radius:var(--r);aspect-ratio:16/9;display:grid;place-items:center;color:#fff;background:radial-gradient(circle at 30% 20%,var(--a),var(--p) 70%);box-shadow:0 10px 30px rgba(0,0,0,.08);opacity:.95}
-/* sections */
-section{padding:30px 0}
-h2{font-size:1.45rem;margin:0 0 6px;color:var(--dark)}
-.sub{color:var(--muted);margin:0 0 18px}
-.services{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:1fr}
-.services li{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:14px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.04)}
-.dot{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;flex:none;color:var(--p);background:color-mix(in srgb,var(--p) 10%,#fff)}
-/* booking */
-.book{background:#fff;border-radius:22px;padding:22px 18px;box-shadow:0 14px 40px rgba(0,0,0,.08);border-top:6px solid var(--p)}
-.grid2{display:grid;gap:12px}
-label{display:block;font-size:.85rem;font-weight:700;margin-bottom:5px;color:var(--dark)}
-input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 13px;border:1.5px solid #dfe3ea;border-radius:12px;background:#fbfcfd;color:var(--txt)}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--p);box-shadow:0 0 0 3px color-mix(in srgb,var(--p) 18%,transparent)}
-.chan{display:flex;gap:8px;flex-wrap:wrap}
-.chan label{display:flex;align-items:center;gap:6px;font-weight:600;border:1.5px solid #dfe3ea;border-radius:999px;padding:8px 12px;margin:0;cursor:pointer}
-.chan input{width:auto;margin:0}
-.book .btn.main{width:100%;margin-top:6px}
-.ok{display:none;text-align:center;padding:10px 4px}
-.ok .check{width:64px;height:64px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;background:var(--p);color:#fff;font-size:2rem}
-.ok p{margin:6px 0}
-.small{font-size:.78rem;color:var(--muted)}
-/* reminder */
-.remind{display:grid;gap:20px;align-items:center}
-.phone{max-width:330px;margin:0 auto;background:#111;border-radius:36px;padding:12px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
-.screen{background:#e9edf2;border-radius:26px;overflow:hidden}
-.bar{display:flex;align-items:center;gap:10px;padding:12px 14px;color:#fff;background:#7360f2;font-weight:700;transition:background .3s}
-.bar .av{width:32px;height:32px;border-radius:50%;background:#fff;color:var(--p);display:grid;place-items:center;flex:none}
-.bar small{display:block;font-weight:400;opacity:.85;font-size:.72rem}
-.msgs{padding:14px 12px 18px;display:flex;flex-direction:column;gap:8px;min-height:280px}
-.m{max-width:82%;padding:9px 12px;border-radius:16px;font-size:.88rem;line-height:1.35;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.m.me{align-self:flex-end;background:#d9f7c6}
-.m time{display:block;font-size:.66rem;color:#7a8391;text-align:right;margin-top:2px}
-.tabs{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
-.tabs button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 14px;cursor:pointer;background:#fff;color:var(--muted)}
-.tabs button.on{background:var(--dark);color:#fff}
-.points{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.points li{background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
-.points b{color:var(--p)}
-/* info */
-.info{display:grid;gap:14px}
-.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
-table{width:100%;border-collapse:collapse;font-size:.95rem}
-td{padding:7px 0;border-bottom:1px dashed #e6e9ee}
-td:last-child{text-align:right;font-weight:600}
-tr.closed td:last-child{color:#a0a7b3;font-weight:500}
-.foot{background:var(--dark);color:#fff;padding:26px 0 90px;margin-top:20px}
-.foot p{margin:6px 0;opacity:.9}
-.demo{display:inline-block;background:var(--a);color:var(--dark);font-weight:800;border-radius:8px;padding:4px 10px;margin-bottom:8px}
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:flex;gap:8px}
-.sticky a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:14px;border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
-.sticky .b1{background:var(--p);color:#fff}.sticky .b2{background:#fff;color:var(--p)}
-@media(min-width:760px){
- .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}
- .services{grid-template-columns:1fr 1fr}
- .grid2{grid-template-columns:1fr 1fr}
- .remind{grid-template-columns:1fr 1fr}
- .info{grid-template-columns:1fr 1fr}
- .sticky{display:none}.foot{padding-bottom:30px}
-}
-/*mob-fix: telefon*/
-body{overflow-wrap:break-word}img,svg{max-width:100%}
-.book{padding:20px 14px}.cta .btn{flex:1 1 auto}
-@supports not (color:color-mix(in srgb,red 50%,blue)){.tag,.dot{background:#fff;border:1px solid rgba(0,0,0,.08)}.btn.ghost{border:2px solid var(--p)}}
-</style>
-</head>
-<body><div style="background:#111;color:#fff;font:600 13px/1.4 system-ui,sans-serif;padding:8px 14px;text-align:center">Demo predlog koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div>
-<header class="top"><div class="wrap">
- <a class="brand" href="#"><span class="logo-ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="logo-txt"><b>SPORT MEDICO</b><small>Ordinacija sportske medicine</small></span></a>
- <a class="call" href="tel:+381606466174">Pozovite</a>
-</div></header>
-
-<section class="hero"><div class="wrap">
- <div>
-  <span class="tag">Sportska medicina · Voždovac (Lekino brdo)</span>
-  <h1>Pregled za sport, brzo i bez komplikacija</h1>
-  <p class="lead">Ordinacija sportske medicine za sportiste i rekreativce. Izaberite termin online.</p>
-  <div class="rating"><span class="g">G</span><span class="stars">★★★★★</span><b>4,9</b><span>· 56 recenzija na Google-u</span></div>
-  <div class="cta"><a class="btn main" href="#zakazi">Zakaži termin online</a><a class="btn ghost" href="#usluge">Usluge</a></div>
- </div>
- <div class="art" aria-hidden="true"><svg viewBox="0 0 24 24" width="120" height="120" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-</div></section>
-
-<section id="usluge"><div class="wrap">
- <h2>Usluge</h2>
- <p class="sub">Izaberite uslugu i zakažite termin za par sekundi.</p>
- <ul class="services"><li><span class="dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Sistematski pregled sportista</li><li><span class="dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Lekarsko uverenje za sport</li><li><span class="dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Pregled za rekreativce</li><li><span class="dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Kardiološka procena</li><li><span class="dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Sportske povrede</li><li><span class="dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Saveti za trening i oporavak</li></ul>
-</div></section>
-
-<section id="zakazi"><div class="wrap">
- <div class="book">
-  <form id="f">
-   <h2>Zakaži termin</h2>
-   <p class="sub">Bez čekanja na telefonu. Potvrdu i podsetnik dobijate na Viber ili WhatsApp.</p>
-   <div class="grid2">
-    <div><label for="ime">Ime i prezime</label><input id="ime" required autocomplete="name" placeholder="npr. Ana Petrović"></div>
-    <div><label for="tel">Broj telefona</label><input id="tel" type="tel" required autocomplete="tel" placeholder="06x xxx xxxx"></div>
-    <div><label for="usl">Usluga</label><select id="usl"><option>Sistematski pregled sportista</option><option>Lekarsko uverenje za sport</option><option>Pregled za rekreativce</option><option>Kardiološka procena</option><option>Sportske povrede</option><option>Saveti za trening i oporavak</option></select></div>
-    <div><label for="dat">Datum</label><input id="dat" type="date" required></div>
-    <div><label for="vr">Vreme</label><select id="vr"><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option></select></div>
-    <div><label>Podsetnik želim na</label><div class="chan"><label><input type="radio" name="k" value="Viber" checked> Viber</label><label><input type="radio" name="k" value="WhatsApp"> WhatsApp</label><label><input type="radio" name="k" value="SMS"> SMS</label></div></div>
-   </div>
-   <div style="margin-top:12px"><label for="nap">Napomena (nije obavezno)</label><textarea id="nap" rows="2" placeholder="Kratko opišite razlog dolaska"></textarea></div>
-   <button class="btn main" type="submit">Pošalji zahtev za termin</button>
-   <p class="small" style="text-align:center;margin:10px 0 0">Demo: podaci se ne šalju nigde.</p>
-  </form>
-  <div class="ok" id="ok">
-   <div class="check">✓</div>
-   <h2 id="okh">Hvala!</h2>
-   <p id="okt"></p>
-   <p class="small">Ovo je primer. U pravom sistemu ordinacija odmah vidi termin u kalendaru, a pacijent dobija potvrdu i podsetnik dan ranije.</p>
-   <button class="btn ghost" type="button" id="again" style="margin-top:8px">Zakaži još jedan termin</button>
-  </div>
- </div>
-</div></section>
-
-<section id="podsetnici"><div class="wrap remind">
- <div>
-  <h2>Pacijenti ne zaboravljaju termine</h2>
-  <p class="sub">Dan pre termina pacijent automatski dobija poruku. Jednim odgovorom potvrđuje ili traži drugi termin.</p>
-  <ul class="points">
-   <li><b>Manje praznih termina.</b> Podsetnik stiže sam, bez poziva sa recepcije.</li>
-   <li><b>Viber, WhatsApp ili SMS.</b> Kako pacijent izabere pri zakazivanju.</li>
-   <li><b>Otkazan termin se popunjava.</b> Sistem ga ponudi sledećem pacijentu.</li>
-  </ul>
- </div>
- <div>
-  <div class="tabs"><button type="button" class="on" data-c="#7360f2" data-n="Viber">Viber</button><button type="button" data-c="#128c4b" data-n="WhatsApp">WhatsApp</button></div>
-  <div class="phone"><div class="screen">
-   <div class="bar" id="bar"><span class="av">✚</span><span>SPORT MEDICO<small id="via">Viber · poslovni nalog</small></span></div>
-   <div class="msgs">
-    <div class="m">Poštovani, podsetnik: <b>sutra u 17:00</b> imate termin u ordinaciji SPORT MEDICO.<br>Odgovorite <b>1</b> za potvrdu ili <b>2</b> za promenu termina.<time>10:02</time></div>
-    <div class="m me">1<time>10:05</time></div>
-    <div class="m">Hvala, termin je potvrđen. Vidimo se sutra! Ako vam nešto iskrsne, samo nam pišite ovde.<time>10:05</time></div>
-   </div>
-  </div></div>
- </div>
-</div></section>
-
-<section id="kontakt"><div class="wrap info">
- <div class="card"><h2>Radno vreme</h2><table><tr><td colspan="2">Po dogovoru, pozovite nas za slobodan termin.</td></tr></table></div>
- <div class="card"><h2>Kontakt</h2>
-  <p><b>Adresa:</b><br>Mažuranićeva 32, Beograd 11000</p>
-  <p><b>Telefon:</b><br><a href="tel:+381606466174">+381 60 646 6174</a></p>
-  <p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Ordinacija%20sportske%20medicine%20Sport%20Medico%2C%20Ma%C5%BEurani%C4%87eva%2032%2C%20Beograd%2011000" target="_blank" rel="noopener">Otvori u Google mapama</a></p>
- </div>
-</div></section>
-
-<footer class="foot"><div class="wrap">
- <span class="demo">Demo – izradio Rešeno IT</span>
- <p>Ordinacija sportske medicine Sport Medico</p>
- <p class="small" style="color:#cfd5de">Primer sajta za prezentaciju. Ocena, adresa, telefon i radno vreme su sa javnog Google profila ordinacije.</p>
- <p class="small" style="color:#cfd5de">Mi smo tim od 5 inženjera i 2 grafička dizajnera: mali, ali efikasan, sa apetitom da rastemo.</p>
-</div></footer>
-
-<div class="sticky"><a class="b2" href="tel:+381606466174">Pozovi</a><a class="b1" href="#zakazi">Zakaži online</a></div>
-
+.logo-txt b.script{font-family:"Segoe Script","Brush Script MT","Snell Roundhand","Apple Chancery",cursive;font-size:1.7rem;font-weight:400;letter-spacing:0}
+.logo-img{height:44px;width:auto;max-width:200px;object-fit:contain}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;min-width:0}
+@media(min-width:780px){.grid2{grid-template-columns:1fr 1fr}.remind{grid-template-columns:1fr 1fr}.sticky{display:none}.foot{padding-bottom:30px}}
+/* odvažan, sportski */
+body{background:#f1f2f4}.top{background:var(--dark);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:62px;gap:10px}.brand{color:#fff}.logo-ic{background:var(--a);color:var(--dark);clip-path:polygon(12% 0,100% 0,88% 100%,0 100%)}
+.call{flex:none;background:var(--a);color:var(--dark);text-decoration:none;font-weight:800;text-transform:uppercase;font-size:.82rem;padding:10px 14px;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+.hero{background:var(--dark);color:#fff;padding:26px 0 0;clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}.hero .wrap{display:grid;gap:20px;padding-bottom:60px}
+.kick{display:inline-block;background:var(--a);color:var(--dark);font-weight:800;text-transform:uppercase;font-size:.75rem;letter-spacing:.08em;padding:5px 10px}
+.hero h1{color:#fff;text-transform:uppercase;font-weight:800;font-size:clamp(2.1rem,10vw,4rem);line-height:.98;margin:14px 0 12px;letter-spacing:-.01em}.hero h1 span{color:var(--a)}.hero p{color:#c9d0da;margin:0 0 16px}
+.rate{display:inline-flex;gap:10px;align-items:center;font-weight:700;border:2px solid var(--a);padding:7px 12px}.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.btn{text-decoration:none;font-weight:800;text-transform:uppercase;font-size:.9rem;padding:15px 20px;display:inline-flex;gap:8px;align-items:center}.btn.main{background:var(--a);color:var(--dark)}.btn.sec{color:#fff;border:2px solid #fff}
+.hero .illus{aspect-ratio:16/10;clip-path:polygon(6% 0,100% 0,94% 100%,0 100%)}
+h2{text-transform:uppercase;font-weight:800;font-size:2rem;letter-spacing:-.01em}h2:after{content:"";display:block;width:56px;height:6px;background:var(--a);margin-top:8px}
+.svc{display:flex;gap:12px;overflow-x:auto;list-style:none;padding:4px 2px 14px;margin:0 -20px 0 0;scroll-snap-type:x mandatory}.svc li{flex:0 0 72%;scroll-snap-align:start;background:var(--dark);color:#fff;padding:22px 18px;font-weight:700;font-size:1.1rem;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}.svc .n{font-family:var(--fh);color:var(--a);font-size:2.2rem;font-weight:800;line-height:1}
+.hint{font-size:.8rem;color:var(--muted);margin-top:4px}
+.book{background:#fff;padding:22px 16px;border-left:8px solid var(--a)}.book input,.book select,.book textarea{border-radius:0}
+.dark{background:var(--dark);color:#fff}.dark h2{color:#fff}.dark .sub{color:#c9d0da}.points li{background:rgba(255,255,255,.07);padding:12px 14px;border-left:4px solid var(--a)}.dark .points b{color:var(--a)}
+.info{display:grid;gap:16px}.card{background:#fff;padding:20px;border-top:6px solid var(--dark)}
+.foot{background:#000;color:#cfd5de}.foot .tagd{background:var(--a);color:#000}
+.sticky a{text-transform:uppercase;font-weight:800;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%)}.sticky .b1{background:var(--a);color:var(--dark)}.sticky .b2{background:var(--dark);color:#fff}
+@media(min-width:780px){.hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}.svc li{flex-basis:30%}.info{grid-template-columns:1fr 1fr}}</style></head>
+<body class="lE"><div class="demo-top">Demo predlog koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo-ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="logo-txt"><b>SPORT MEDICO</b><small>Ordinacija sportske medicine</small></span></a><a class="call" href="tel:+381606466174">Pozovi</a></div></header><section class="hero"><div class="wrap"><div><span class="kick">Sportska medicina · Voždovac (Lekino brdo)</span><h1>Pregled za sport, brzo i <span>bez komplikacija</span></h1><p>Ordinacija sportske medicine za sportiste i rekreativce. Izaberite termin online.</p><span class="rate"><span class="stars">★★★★★</span> <b>4,9</b> · 56 recenzija na Google-u</span><div class="btns"><a class="btn main" href="#zakazi">Zakaži <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn sec" href="#usluge">Usluge</a></div></div><div class="illus"><svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustracija" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#07172a"/><path d="M-20 300C80 200 300 220 420 120V300z" fill="#0f2a47"/><path d="M40 110h70" stroke="#c6ff00" stroke-width="6" stroke-linecap="round" opacity="1"/><path d="M20 140h90" stroke="#c6ff00" stroke-width="6" stroke-linecap="round" opacity="0.7"/><path d="M50 170h60" stroke="#c6ff00" stroke-width="6" stroke-linecap="round" opacity="0.5"/><g stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M230 110l-30 60 40 30-10 60"/><path d="M200 170l-44 40"/><path d="M226 120l40 20 30-30"/><path d="M226 120l-40 0-24 26"/></g><circle cx="250" cy="78" r="20" fill="#c6ff00"/></svg></div></div></section><section id="usluge"><div class="wrap"><h2>Usluge</h2><p class="sub">Izaberite uslugu i zakažite termin za par sekundi.</p><ul class="svc"><li><span class="n">01</span>Sistematski pregled sportista</li><li><span class="n">02</span>Lekarsko uverenje za sport</li><li><span class="n">03</span>Pregled za rekreativce</li><li><span class="n">04</span>Kardiološka procena</li><li><span class="n">05</span>Sportske povrede</li><li><span class="n">06</span>Saveti za trening i oporavak</li></ul><p class="hint">Prevucite za još usluga →</p></div></section><section id="podsetnici" class="dark"><div class="wrap remind"><div><h2>Pacijenti ne zaboravljaju termine</h2><p class="sub">Dan pre termina pacijent automatski dobija poruku. Jednim odgovorom potvrđuje ili traži drugi termin.</p><ul class="points"><li><b>Manje praznih termina.</b> Podsetnik stiže sam, bez poziva sa recepcije.</li><li><b>Viber, WhatsApp ili SMS.</b> Kako pacijent izabere pri zakazivanju.</li><li><b>Otkazan termin se popunjava.</b> Sistem ga ponudi sledećem pacijentu.</li></ul></div><div><div class="tabs"><button type="button" class="on" data-c="#7360f2" data-n="Viber">Viber</button><button type="button" data-c="#128c4b" data-n="WhatsApp">WhatsApp</button></div>
+<div class="phone"><div class="screen"><div class="bar" id="bar"><span class="av">✚</span><span>SPORT MEDICO<small id="via">Viber · poslovni nalog</small></span></div><div class="msgs"><div class="m">Poštovani, podsetnik: <b>sutra u 17:00</b> imate termin u ordinaciji SPORT MEDICO.<br>Odgovorite <b>1</b> za potvrdu ili <b>2</b> za promenu termina.<time>10:02</time></div><div class="m me">1<time>10:05</time></div></div></div></div></div></div></section><section id="zakazi"><div class="wrap"><div class="book"><form id="f"><h2>Zakaži termin</h2><p class="sub">Bez čekanja na telefonu. Potvrdu i podsetnik dobijate na Viber ili WhatsApp.</p>
+<div class="grid2"><div><label for="ime">Ime i prezime</label><input id="ime" required autocomplete="name" placeholder="npr. Ana Petrović"></div>
+<div><label for="tel">Broj telefona</label><input id="tel" type="tel" required autocomplete="tel" placeholder="06x xxx xxxx"></div>
+<div><label for="usl">Usluga</label><select id="usl"><option>Sistematski pregled sportista</option><option>Lekarsko uverenje za sport</option><option>Pregled za rekreativce</option><option>Kardiološka procena</option><option>Sportske povrede</option><option>Saveti za trening i oporavak</option></select></div>
+<div><label for="dat">Datum</label><input id="dat" type="date" required></div>
+<div><label for="vr">Vreme</label><select id="vr"><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option></select></div>
+<div><label>Podsetnik želim na</label><div class="chan"><label><input type="radio" name="k" value="Viber" checked> Viber</label><label><input type="radio" name="k" value="WhatsApp"> WhatsApp</label><label><input type="radio" name="k" value="SMS"> SMS</label></div></div></div>
+<div style="margin-top:12px"><label for="nap">Napomena (nije obavezno)</label><textarea id="nap" rows="2" placeholder="Kratko opišite razlog dolaska"></textarea></div>
+<button class="submit" type="submit">Pošalji zahtev za termin</button><p class="small" style="text-align:center;margin:10px 0 0">Demo: podaci se ne šalju nigde.</p></form>
+<div class="ok" id="ok"><div class="check">✓</div><h2 id="okh">Hvala!</h2><p id="okt"></p><p class="small">Ovo je primer. U pravom sistemu ordinacija odmah vidi termin u kalendaru, a pacijent dobija potvrdu i podsetnik dan ranije.</p><button class="submit" type="button" id="again">Zakaži još jedan termin</button></div></div></div></section><section id="kontakt"><div class="wrap info"><div class="card"><h2>Radno vreme</h2><p>Po dogovoru, pozovite nas za slobodan termin.</p></div><div class="card"><h2>Kontakt</h2><p><b>Adresa:</b><br>Mažuranićeva 32, Beograd 11000</p><p><b>Telefon:</b><br><a href="tel:+381606466174">+381 60 646 6174</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Ordinacija%20sportske%20medicine%20Sport%20Medico%2C%20Ma%C5%BEurani%C4%87eva%2032%2C%20Beograd%2011000" target="_blank" rel="noopener">Otvori u Google mapama →</a></p></div></div></section><footer class="foot"><div class="wrap"><span class="tagd">Demo – izradio Rešeno</span><p><b>Ordinacija sportske medicine Sport Medico</b></p><p class="small">Primer sajta za prezentaciju, nije zvanični sajt ordinacije. Ocena, adresa, telefon i radno vreme su sa javnog Google profila ordinacije.</p><p class="small">Mi smo tim od 5 inženjera i 2 grafička dizajnera: mali, ali efikasan, sa apetitom da rastemo.</p><p class="small">Ilustracije su crtež napravljen za ovaj demo, ne fotografije ordinacije.</p></div></footer><div class="sticky"><a class="b2" href="tel:+381606466174">Pozovi</a><a class="b1" href="#zakazi">Zakaži online</a></div>
 <script>
 (function(){
  var d=document.getElementById('dat');var t=new Date();t.setDate(t.getDate()+1);
@@ -215,5 +82,4 @@ body{overflow-wrap:break-word}img,svg{max-width:100%}
   document.getElementById('bar').style.background=b.dataset.c;document.getElementById('via').textContent=b.dataset.n+' · poslovni nalog';});});
 })();
 </script>
-</body>
-</html>
+</body></html>
