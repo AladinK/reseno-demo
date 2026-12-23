@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Belliva · Dermatologija i laserski tretmani, Zemun (predlog redizajna)</title>
+<meta name="description" content="Predlog redizajna sajta za Belliva, dermatologija i laserski tretmani, Cara Dušana 63, Zemun.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f7f1e9; --cream2:#efe5da; --powder:#ead6cd; --blush:#d6b2a3; --rose:#b98a79; --taupe:#86716a; --ink:#3a2e2a; --sage:#7f8b6e; --white:#fffdfa;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter Tight",system-ui,-apple-system,sans-serif;
+  --arch:999px 999px 0 0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.demo{position:sticky;top:0;z-index:100;background:var(--ink);color:var(--cream);font:500 12px/1.35 var(--sans);text-align:center;padding:8px 14px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(2.2rem,8vw,4.4rem);line-height:1.02}
+h2 em,h1 em{font-style:italic;color:var(--rose)}
+/* header */
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:26px;height:32px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:1.65rem;letter-spacing:.01em;line-height:1}
+.logo small{display:block;font-family:var(--sans);font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:var(--taupe);margin-top:3px}
+.hd nav{display:none;gap:26px;font-size:.85rem}
+.hd nav a{text-decoration:none;color:var(--taupe)}
+.hd nav a:hover{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 20px;text-decoration:none;font-weight:500;font-size:.92rem;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-family:var(--sans);transition:background .4s,color .4s}
+.pill:hover{background:var(--ink);color:var(--cream)}
+.pill.solid{background:var(--ink);color:var(--cream)}
+.pill.solid:hover{background:var(--rose);border-color:var(--rose)}
+.hd .pill{padding:9px 14px;font-size:.82rem;white-space:nowrap}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr;gap:28px;padding:18px 0 40px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,11vw,7.4rem);line-height:.95}
+.hero p.lead{font-size:1.08rem;color:var(--taupe);max-width:40ch;margin:18px 0 24px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:8px 16px 8px 8px;border-radius:999px;background:var(--white);box-shadow:0 10px 30px -18px rgba(58,46,42,.5)}
+.rating b{width:42px;height:42px;border-radius:50%;background:var(--powder);display:grid;place-items:center;font-family:var(--serif);font-weight:500}
+.rating span{font-size:.85rem;color:var(--taupe)}
+.stars{color:var(--rose);letter-spacing:2px}
+.hero-art{position:relative;padding:0 8% 0 0}
+.arch{border-radius:var(--arch);overflow:hidden;margin:0;background:var(--powder)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.hero-art .a1{aspect-ratio:3/4.2}
+.hero-art .a2{position:absolute;right:0;bottom:-22px;width:40%;aspect-ratio:1;border-radius:50%;border:6px solid var(--cream);overflow:hidden}
+.hero-art .a2 img{width:100%;height:100%;object-fit:cover}
+.hero-art .ring{position:absolute;left:-14px;top:12%;width:70px;height:70px;border:1px solid var(--rose);border-radius:50%}
+/* marquee */
+.mq{border-top:1px solid var(--blush);border-bottom:1px solid var(--blush);overflow:hidden;background:var(--cream2);padding:16px 0;margin-top:20px}
+.mq-track{display:flex;width:max-content;animation:mq 46s linear infinite}
+.mq span{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.4rem,4.5vw,2.4rem);white-space:nowrap;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.mq span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose);display:inline-block}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq:hover .mq-track{animation-play-state:paused}
+/* tretmani */
+.sec{padding:70px 0}
+.sec-hd{max-width:640px;margin-bottom:34px}
+.sec-hd p{color:var(--taupe);margin:14px 0 0}
+.tr{display:grid;grid-template-columns:1fr;gap:16px;list-style:none;margin:0;padding:0}
+.tr li{background:var(--white);border-radius:180px 180px 22px 22px;padding:44px 24px 26px;text-align:center;position:relative;transition:transform .6s cubic-bezier(.2,.7,.2,1),background .6s}
+.tr li:hover{transform:translateY(-6px);background:var(--powder)}
+.tr .n{font-family:var(--serif);font-style:italic;color:var(--rose);font-size:1.1rem}
+.tr h3{font-size:1.6rem;line-height:1.12;margin:10px 0 14px}
+.tr a{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--rose);padding-bottom:2px;color:var(--taupe)}
+/* laser */
+.laser{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+.laser .arch{aspect-ratio:4/5;max-width:460px}
+.laser .arch img{object-position:50% 40%}
+.laser ul{list-style:none;padding:0;margin:22px 0 0}
+.laser li{padding:14px 0;border-top:1px solid var(--blush);display:flex;gap:14px}
+.laser li i{font-family:var(--serif);color:var(--rose)}
+.cap{font-size:.78rem;color:var(--taupe);margin-top:10px;font-style:italic;font-family:var(--serif)}
+/* prostor */
+.space{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.space figure{margin:0;overflow:hidden}
+.space .w{grid-column:1/-1;border-radius:28px}
+.space .w img{aspect-ratio:3/2;width:100%;object-fit:cover}
+.space .p{border-radius:var(--arch)}
+.space .p img{aspect-ratio:3/4.4;width:100%;object-fit:cover}
+.space .o{grid-column:1/-1;border-radius:28px}
+.space .o img{aspect-ratio:16/10;width:100%;object-fit:cover}
+/* recenzije */
+.rev{background:var(--powder);border-radius:36px;padding:44px 24px;text-align:center}
+.rev .big{font-family:var(--serif);font-weight:300;font-size:clamp(5rem,24vw,11rem);line-height:.9;letter-spacing:-.04em}
+.rev p{max-width:52ch;margin:12px auto 0;color:var(--ink)}
+.rev .docs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.rev .docs span{background:var(--cream);border-radius:999px;padding:7px 14px;font-size:.88rem}
+/* forma */
+.book{display:grid;grid-template-columns:1fr;gap:30px}
+.card{background:var(--white);border-radius:30px;padding:26px 20px;box-shadow:0 30px 60px -40px rgba(58,46,42,.45)}
+.grid2{display:grid;grid-template-columns:1fr;gap:16px}
+label,legend{display:block;font-size:.78rem;font-weight:500;color:var(--taupe);margin-bottom:6px;padding:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+input,select,textarea{width:100%;font:400 16px/1.4 var(--sans);color:var(--ink);background:var(--cream);border:1px solid transparent;border-radius:14px;padding:13px 14px;-webkit-appearance:none;appearance:none;transition:border-color .3s,background .3s}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--taupe) 50%),linear-gradient(135deg,var(--taupe) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 12px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:34px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rose);background:var(--white)}
+textarea{min-height:80px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:6px;background:var(--cream);border-radius:999px;padding:9px 16px;cursor:pointer;color:var(--ink);font-size:.92rem;margin:0;border:1px solid transparent}
+.chips input{width:auto;accent-color:var(--rose);margin:0}
+.chips label:has(input:checked){border-color:var(--rose);background:var(--powder)}
+.hint{font-size:.8rem;color:var(--rose);margin:6px 0 0;min-height:1em}
+.send{width:100%;margin-top:20px;padding:16px}
+.demo-note{text-align:center;font-size:.8rem;color:var(--taupe);margin:10px 0 0}
+.ok{display:none;text-align:center;padding:24px 8px}
+.ok.show{display:block}
+.ok .seal{width:76px;height:96px;border-radius:var(--arch);background:var(--powder);margin:0 auto 14px;display:grid;place-items:center;font-family:var(--serif);font-size:2rem;color:var(--rose)}
+.ok b{display:block;font-family:var(--serif);font-weight:300;font-size:2.4rem}
+.ok button{background:none;border:0;border-bottom:1px solid var(--rose);font:inherit;color:var(--ink);cursor:pointer;padding:0}
+/* podsetnik */
+.rem{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+.rem ul{list-style:none;padding:0;margin:20px 0 0}
+.rem li{padding:14px 0;border-top:1px solid var(--blush)}
+.rem li b{font-family:var(--serif);font-weight:400;font-size:1.2rem;display:block}
+.tabs{display:flex;justify-content:center;gap:6px;margin-bottom:16px}
+.tabs button{font:500 .85rem var(--sans);border:1px solid var(--ink);background:transparent;border-radius:999px;padding:8px 16px;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--ink);color:var(--cream)}
+.phone{width:100%;max-width:310px;margin:0 auto;background:#2b2321;border-radius:40px;padding:10px;box-shadow:0 40px 70px -30px rgba(58,46,42,.6)}
+.scr{background:#f1ebe4;border-radius:31px;overflow:hidden}
+.pbar{display:flex;align-items:center;gap:10px;padding:14px;color:#fff;background:#7360f2;transition:background .4s}
+.pbar .av{width:34px;height:42px;border-radius:999px 999px 6px 6px;background:var(--powder);color:var(--ink);display:grid;place-items:center;font-family:var(--serif);font-style:italic;flex:none}
+.pbar small{display:block;font-weight:400;opacity:.85;font-size:.7rem}
+.msgs{padding:14px 12px 22px;display:flex;flex-direction:column;gap:8px;min-height:270px}
+.m{max-width:85%;background:#fff;padding:9px 12px;border-radius:16px;font-size:.88rem;line-height:1.38;box-shadow:0 1px 1px rgba(0,0,0,.06)}
+.m.me{align-self:flex-end;background:#dcf5c8}
+.m time{display:block;text-align:right;font-size:.64rem;color:#8b817b;margin-top:2px}
+/* info */
+.info{display:grid;grid-template-columns:1fr;gap:16px}
+.info>div{background:var(--white);border-radius:26px;padding:26px 22px}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:8px 0;border-bottom:1px solid var(--cream2)}
+.hours td:last-child{text-align:right}
+.hours tr.off td{color:var(--taupe)}
+.hours tr.today td{color:var(--rose);font-weight:600}
+.addr{font-family:var(--serif);font-weight:300;font-size:1.7rem;line-height:1.2;margin:8px 0 14px}
+.tel{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,7vw,2.5rem);text-decoration:none;line-height:1.1;margin:8px 0 12px}
+.lnk{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rose);padding-bottom:2px;font-weight:500}
+/* footer */
+.ft{background:var(--ink);color:var(--cream2);padding:50px 0 110px;margin-top:70px;border-radius:40px 40px 0 0}
+.ft .word{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(4rem,20vw,12rem);line-height:.9;color:var(--powder);margin:0 0 24px;letter-spacing:-.03em}
+.ft p{margin:6px 0;max-width:70ch;font-size:.9rem}
+.ft .tag{display:inline-block;border:1px solid var(--blush);border-radius:999px;padding:5px 12px;font-size:.78rem;margin-bottom:12px;color:var(--powder)}
+/* mobilna traka */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;display:flex;gap:8px;background:rgba(247,241,233,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:6px;border-radius:999px;box-shadow:0 10px 30px -10px rgba(58,46,42,.45)}
+.mbar a{flex:1;text-align:center;padding:13px 8px;border-radius:999px;text-decoration:none;font-weight:600;color:var(--ink)}
+.mbar a+a{background:var(--ink);color:var(--cream)}
+/* animacije: mirni fade */
+.fade{opacity:0;transform:translateY(14px);transition:opacity 1.4s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.fade.in{opacity:1;transform:none}
+.soft img{transform:scale(1.05);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.soft.in img{transform:none}
+@media (min-width:820px){
+  .wrap{padding:0 40px}
+  .hd nav{display:flex}
+  .hero{grid-template-columns:1.1fr .9fr;gap:60px;padding:30px 0 70px}
+  .hero h1{font-size:clamp(2.8rem,5.6vw,5.2rem)}
+  .tr{grid-template-columns:repeat(3,1fr);gap:20px}
+  .tr li:nth-child(3n+2){transform:translateY(34px)}
+  .tr li:nth-child(3n+2):hover{transform:translateY(28px)}
+  .laser{grid-template-columns:1fr 1fr;gap:70px}
+  .space{grid-template-columns:repeat(12,1fr);gap:18px;align-items:end}
+  .space .w{grid-column:1/8}
+  .space .p{grid-column:8/-1}
+  .space .o{grid-column:3/11}
+  .rev{padding:70px 40px}
+  .book{grid-template-columns:5fr 7fr;gap:50px;align-items:start}
+  .card{padding:38px}
+  .grid2{grid-template-columns:1fr 1fr}
+  .full{grid-column:1/-1}
+  .rem{grid-template-columns:1fr 1fr;gap:70px}
+  .info{grid-template-columns:repeat(3,1fr)}
+  .mbar{display:none}
+  .ft{padding-bottom:50px}
+  .sec{padding:110px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .fade{opacity:1;transform:none}.soft img{transform:none}
+  .mq-track{flex-wrap:wrap;width:auto}
+}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Predlog redizajna koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div>
+
+<header class="wrap hd">
+  <a class="logo" href="#top" aria-label="Belliva, početak">
+    <svg viewBox="0 0 26 32" aria-hidden="true"><path d="M1 31V13a12 12 0 0 1 24 0v18" fill="none" stroke="#b98a79" stroke-width="1.4"/><path d="M7 31V15a6 6 0 0 1 12 0v16" fill="#ead6cd"/></svg>
+    <span><b>Belliva</b><small>Dermatologija · estetika</small></span>
+  </a>
+  <nav aria-label="Glavna navigacija"><a href="#tretmani">Tretmani</a><a href="#laser">Laser</a><a href="#prostor">Prostor</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="pill" href="#zakazi">Zakažite</a>
+</header>
+
+<main id="top">
+  <section class="wrap hero" aria-label="Uvod">
+    <div>
+      <span class="eyebrow fade">Dermatologija i laser · Zemun</span>
+      <h1 class="fade">Zdrava koža, <em>personalizovan</em> pristup</h1>
+      <p class="lead fade">Dermatološki pregledi, laserska epilacija i tretmani kože u Cara Dušana 63. Radimo i subotom.</p>
+      <div class="acts fade"><a class="pill solid" href="#zakazi">Zakažite termin</a><a class="pill" href="tel:+381621729881">062 172 9881</a></div>
+      <div class="rating fade"><b>5,0</b><div><span class="stars" aria-hidden="true">★★★★★</span><br><span>93 recenzije na Google-u, sve petice</span></div></div>
+    </div>
+    <div class="hero-art fade">
+      <span class="ring" aria-hidden="true"></span>
+      <figure class="arch a1 soft"><img src="assets/salon-biljka.jpg" alt="Svetao enterijer Belliva ordinacije sa biljkom i sofom" width="511" height="812"></figure>
+      <figure class="a2 soft" style="margin:0"><img src="assets/ordinacija.jpg" alt="Radni sto u ordinaciji Belliva" width="484" height="860"></figure>
+    </div>
+  </section>
+
+  <div class="mq" aria-label="Tretmani">
+    <div class="mq-track" aria-hidden="true">
+      <span>Dermatološki pregled</span><span>Laserska epilacija</span><span>Laserski tretmani</span><span>Hronična stanja kože</span><span>Personalizovani tretmani kože</span><span>Uklanjanje kožnih promena</span>
+      <span>Dermatološki pregled</span><span>Laserska epilacija</span><span>Laserski tretmani</span><span>Hronična stanja kože</span><span>Personalizovani tretmani kože</span><span>Uklanjanje kožnih promena</span>
+    </div>
+  </div>
+
+  <section class="wrap sec" id="tretmani" aria-labelledby="h-tr">
+    <div class="sec-hd fade"><span class="eyebrow">Tretmani</span><h2 id="h-tr">Nega po meri <em>vaše kože</em></h2><p>Izaberite tretman i zakažite termin za nekoliko sekundi.</p></div>
+    <ul class="tr">
+      <li class="fade"><span class="n">I</span><h3>Dermatološki pregled</h3><a href="#zakazi" data-svc="Dermatološki pregled">Zakaži</a></li>
+      <li class="fade"><span class="n">II</span><h3>Lečenje hroničnih kožnih stanja</h3><a href="#zakazi" data-svc="Lečenje hroničnih kožnih stanja">Zakaži</a></li>
+      <li class="fade"><span class="n">III</span><h3>Laserska epilacija</h3><a href="#zakazi" data-svc="Laserska epilacija">Zakaži</a></li>
+      <li class="fade"><span class="n">IV</span><h3>Laserski tretmani</h3><a href="#zakazi" data-svc="Laserski tretmani">Zakaži</a></li>
+      <li class="fade"><span class="n">V</span><h3>Personalizovani tretmani kože</h3><a href="#zakazi" data-svc="Personalizovani tretmani kože">Zakaži</a></li>
+      <li class="fade"><span class="n">VI</span><h3>Uklanjanje kožnih promena</h3><a href="#zakazi" data-svc="Uklanjanje kožnih promena">Zakaži</a></li>
+    </ul>
+  </section>
+
+  <section class="wrap sec laser" id="laser" aria-labelledby="h-l">
+    <div class="fade">
+      <figure class="arch soft"><img src="assets/fotona-laser.jpg" alt="Ekran Fotona laserskog uređaja u ordinaciji Belliva" loading="lazy" width="625" height="714"></figure>
+      <p class="cap">Laserski uređaj u ordinaciji. Fotografija sa Google profila.</p>
+    </div>
+    <div class="fade">
+      <span class="eyebrow">Laser</span>
+      <h2 id="h-l">Tretmani <em>u serijama</em></h2>
+      <p style="color:var(--taupe)">Laserska epilacija i laserski tretmani rade se u više termina. Zato je ovde važno da sledeći termin bude zakazan na vreme.</p>
+      <ul>
+        <li><i>01</i><span>Pacijent zakazuje sledeći tretman online, u bilo koje doba.</span></li>
+        <li><i>02</i><span>Dan pre termina stiže podsetnik na Viber, WhatsApp ili SMS.</span></li>
+        <li><i>03</i><span>Kad dođe vreme za sledeći tretman iz serije, sistem šalje poziv.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="prostor" aria-labelledby="h-p" style="padding-top:0">
+    <div class="sec-hd fade"><span class="eyebrow">Prostor</span><h2 id="h-p">Svetlo, mirno, <em>belo</em></h2><p>Fotografije sa Google profila ordinacije.</p></div>
+    <div class="space">
+      <figure class="w soft fade"><img src="assets/enterijer-1.jpg" alt="Enterijer Belliva: čekaonica, pregrada od belih letvica i biljka" loading="lazy" width="1280" height="855"></figure>
+      <figure class="p soft fade"><img src="assets/ordinacija.jpg" alt="Ordinacija sa radnim stolom i foteljom" loading="lazy" width="484" height="860"></figure>
+      <figure class="o soft fade"><img src="assets/spolja.jpg" alt="Ulaz u Belliva ordinaciju spolja, Cara Dušana 63" loading="lazy" width="822" height="600"></figure>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-rv">
+    <div class="rev fade">
+      <span class="eyebrow" id="h-rv">Google recenzije</span>
+      <div class="big">5,0</div>
+      <p><span class="stars" aria-hidden="true">★★★★★</span><br>93 recenzije, sve sa pet zvezdica. Pacijenti u recenzijama pominju lasere, lečenje hroničnih stanja kože i lekarke:</p>
+      <div class="docs"><span>dr Natalija Valjić</span><span>dr Branka Petrović</span></div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="zakazi" aria-labelledby="h-z">
+    <div class="book">
+      <div class="fade">
+        <span class="eyebrow">Zakazivanje</span>
+        <h2 id="h-z">Vaš termin, <em>bez poziva</em></h2>
+        <p style="color:var(--taupe)">Izaberite tretman, dan i vreme. Potvrdu i podsetnik dobijate na Viber, WhatsApp ili SMS.</p>
+        <p class="cap">Pon–pet 10:00–20:00 · subota 10:00–15:00</p>
+      </div>
+      <div class="card fade">
+        <form id="forma" novalidate>
+          <div class="grid2">
+            <div><label for="f-ime">Ime i prezime</label><input id="f-ime" name="ime" autocomplete="name" required></div>
+            <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="06x xxx xxxx" required></div>
+            <div class="full"><label for="f-usl">Tretman</label>
+              <select id="f-usl" name="usluga"><option>Dermatološki pregled</option><option>Lečenje hroničnih kožnih stanja</option><option>Laserska epilacija</option><option>Laserski tretmani</option><option>Personalizovani tretmani kože</option><option>Uklanjanje kožnih promena</option></select></div>
+            <div><label for="f-dat">Datum</label><input id="f-dat" name="datum" type="date" required><p class="hint" id="f-hint" aria-live="polite"></p></div>
+            <div><label for="f-vr">Vreme</label>
+              <select id="f-vr" name="vreme"><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option></select></div>
+            <fieldset class="full"><legend>Podsetnik želim na</legend>
+              <div class="chips"><label><input type="radio" name="kanal" value="Viber" checked> Viber</label><label><input type="radio" name="kanal" value="WhatsApp"> WhatsApp</label><label><input type="radio" name="kanal" value="SMS"> SMS</label></div></fieldset>
+            <div class="full"><label for="f-nap">Napomena (nije obavezno)</label><textarea id="f-nap" name="napomena"></textarea></div>
+          </div>
+          <button class="pill solid send" type="submit">Pošalji zahtev za termin</button>
+          <p class="demo-note">Demo: podaci se ne šalju nigde.</p>
+        </form>
+        <div class="ok" id="ok" role="status" aria-live="polite">
+          <div class="seal" aria-hidden="true">✓</div>
+          <b>Hvala</b>
+          <p id="ok-txt"></p>
+          <p class="cap">Ovo je primer. U pravom sistemu ordinacija odmah vidi zahtev u kalendaru, a pacijent dobija potvrdu i podsetnik dan ranije.</p>
+          <button type="button" id="ok-back">Zakaži još jedan termin</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec rem" aria-labelledby="h-rm" style="padding-top:0">
+    <div class="fade">
+      <span class="eyebrow">Podsetnici</span>
+      <h2 id="h-rm">Nijedan tretman <em>ne propada</em></h2>
+      <ul>
+        <li><b>Dan pre termina.</b>Poruka stiže automatski, bez poziva sa recepcije.</li>
+        <li><b>Odgovor 1 ili 2.</b>Pacijent potvrđuje termin ili traži drugi.</li>
+        <li><b>Viber, WhatsApp ili SMS.</b>Kako pacijent izabere pri zakazivanju.</li>
+      </ul>
+    </div>
+    <div class="fade">
+      <div class="tabs" role="tablist"><button type="button" class="on" data-app="viber" role="tab" aria-selected="true">Viber</button><button type="button" data-app="wa" role="tab" aria-selected="false">WhatsApp</button></div>
+      <div class="phone" aria-label="Primer podsetnika na telefonu">
+        <div class="scr">
+          <div class="pbar" id="pbar"><span class="av">B</span><div>Belliva<small id="papp">Viber · poslovni nalog</small></div></div>
+          <div class="msgs">
+            <div class="m">Poštovani, podsetnik: sutra u 17:00 imate termin u ordinaciji Belliva. Odgovorite 1 za potvrdu ili 2 za promenu termina.<time>10:02</time></div>
+            <div class="m me">1<time>10:05</time></div>
+            <div class="m">Hvala, termin je potvrđen. Vidimo se sutra u 17:00.<time>10:05</time></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="kontakt" aria-labelledby="h-k">
+    <div class="sec-hd fade"><span class="eyebrow">Kontakt</span><h2 id="h-k">Dođite <em>u Zemun</em></h2></div>
+    <div class="info">
+      <div class="fade">
+        <span class="eyebrow">Radno vreme</span>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Ponedeljak</td><td>10:00–20:00</td></tr>
+          <tr data-d="2"><td>Utorak</td><td>10:00–20:00</td></tr>
+          <tr data-d="3"><td>Sreda</td><td>10:00–20:00</td></tr>
+          <tr data-d="4"><td>Četvrtak</td><td>10:00–20:00</td></tr>
+          <tr data-d="5"><td>Petak</td><td>10:00–20:00</td></tr>
+          <tr data-d="6"><td>Subota</td><td>10:00–15:00</td></tr>
+          <tr data-d="0" class="off"><td>Nedelja</td><td>Zatvoreno</td></tr>
+        </table>
+      </div>
+      <div class="fade">
+        <span class="eyebrow">Adresa</span>
+        <p class="addr">Cara Dušana 63, lokal 1<br>11080 Beograd, Zemun</p>
+        <a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=Belliva+Cara+Du%C5%A1ana+63+Zemun+Beograd">Otvori u Google mapama ↗</a>
+      </div>
+      <div class="fade">
+        <span class="eyebrow">Telefon</span>
+        <a class="tel" href="tel:+381621729881">062 172 9881</a>
+        <p style="margin:0"><span class="stars" aria-hidden="true">★★★★★</span> 5,0 · 93 recenzije na Google-u</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <p class="word" aria-hidden="true">Belliva</p>
+    <span class="tag">Demo – izradio Rešeno</span>
+    <p><b>Belliva</b> · dermatologija i estetika · Cara Dušana 63, lokal 1, Zemun</p>
+    <p>Rešeno: tim od 5 inženjera i 2 grafička dizajnera, mali, ali efikasan, sa apetitom da raste.</p>
+    <p>Fotografije i logo pripadaju ordinaciji; korišćeni su samo za ovaj predlog.</p>
+    <p>Ocena, adresa, telefon i radno vreme su sa javnog Google profila ordinacije. Logo na ovoj stranici je tekstualni, napravljen za predlog.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Brze akcije"><a href="tel:+381621729881">Pozovi</a><a href="#zakazi">Zakaži</a></nav>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.fade,.soft');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+  }else{els.forEach(function(el){el.classList.add('in');});}
+  var row=document.querySelector('#hours tr[data-d="'+new Date().getDay()+'"]'); if(row) row.classList.add('today');
+  var d=document.getElementById('f-dat'), hint=document.getElementById('f-hint'), vr=document.getElementById('f-vr');
+  var iso=function(x){return new Date(x.getTime()-x.getTimezoneOffset()*6e4).toISOString().slice(0,10);};
+  var t=new Date(); d.min=iso(t); var n=new Date(t); n.setDate(n.getDate()+1); if(n.getDay()===0){n.setDate(n.getDate()+1);} d.value=iso(n);
+  function upd(){var w=new Date(d.value+'T12:00').getDay(); var sat=w===6;
+    Array.prototype.forEach.call(vr.options,function(o){o.disabled=sat&&o.value>='15:00';});
+    if(sat&&vr.value>='15:00'){vr.value='14:30';}
+    hint.textContent=w===0?'Nedeljom ordinacija ne radi. Izaberite drugi dan.':(sat?'Subotom do 15:00.':'');}
+  d.addEventListener('change',upd); upd();
+  document.querySelectorAll('[data-svc]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-usl').value=a.getAttribute('data-svc');});});
+  var f=document.getElementById('forma'), ok=document.getElementById('ok');
+  f.addEventListener('submit',function(e){e.preventDefault();
+    var ime=f.ime.value.trim()||'Pacijent'; var k=f.querySelector('input[name=kanal]:checked').value;
+    var ds=d.value?new Date(d.value+'T12:00').toLocaleDateString('sr-Latn-RS',{weekday:'long',day:'numeric',month:'long'}):'';
+    document.getElementById('ok-txt').textContent=ime+', zahtev za „'+f.usluga.value+'” ('+ds+' u '+f.vreme.value+') je zabeležen. Podsetnik bi stigao na '+k+'.';
+    f.style.display='none'; ok.classList.add('show');
+  });
+  document.getElementById('ok-back').addEventListener('click',function(){ok.classList.remove('show');f.style.display='';f.reset();upd();});
+  var bar=document.getElementById('pbar'), app=document.getElementById('papp');
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-selected','false');});
+    b.classList.add('on');b.setAttribute('aria-selected','true');
+    var wa=b.getAttribute('data-app')==='wa'; bar.style.background=wa?'#075e54':'#7360f2'; app.textContent=wa?'WhatsApp · poslovni nalog':'Viber · poslovni nalog';
+  });});
+})();
+</script>
+</body>
+</html>

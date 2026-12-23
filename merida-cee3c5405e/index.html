@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Ginekološka ordinacija Merida · Banovo brdo (predlog redizajna)</title>
+<meta name="description" content="Predlog redizajna sajta: Ginekološka ordinacija Merida, Lješka 5, Banovo brdo, Beograd.">
+<meta name="theme-color" content="#f6eee3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6eee3; --paper2:#fbf6ef; --ink:#2f1c25; --ink2:#5b4450; --terra:#c0543a; --terra2:#a3412b; --blush:#efc8b6; --blush2:#f6dfd3; --ochre:#d9973a; --sage:#8f9b6c; --plum:#6d2f4a;
+  --rule:rgba(47,28,37,.2); --pad:clamp(18px,4.5vw,64px);
+  --serif:"Libre Caslon Text",Georgia,"Times New Roman",serif; --sans:"Karla",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17.5px;line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background-image:radial-gradient(rgba(47,28,37,.08) 1px,transparent 1px);background-size:5px 5px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad);position:relative;z-index:1}
+.serif{font-family:var(--serif)}
+
+.demo{position:sticky;top:0;z-index:100;background:var(--ink);color:var(--paper2);font:500 13.5px/1.35 var(--sans);text-align:center;padding:8px 14px}
+
+/* masthead */
+.mast{position:relative;z-index:2;padding-top:18px}
+.mast-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;font:600 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);border-bottom:1px solid var(--ink);padding-bottom:10px}
+.mast-name{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:10px 0 8px;border-bottom:3px double var(--ink)}
+.logo{font-family:var(--serif);font-weight:400;font-size:clamp(66px,17vw,230px);line-height:.82;letter-spacing:-.045em;text-decoration:none;display:block}
+.logo i{color:var(--terra)}
+.mast-side{text-align:right;font:500 13px/1.4 var(--sans);color:var(--ink2);padding-bottom:10px;display:none}
+.mast-side b{display:block;font:italic 400 20px var(--serif);color:var(--ink)}
+.toc-inline{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:12px 0;border-bottom:1px solid var(--rule)}
+.toc-inline::-webkit-scrollbar{display:none}
+.toc-inline a{text-decoration:none;white-space:nowrap;color:var(--ink2)}
+.toc-inline a span{color:var(--terra);margin-right:6px;font-family:var(--serif);font-style:italic;letter-spacing:0;text-transform:none;font-size:14px}
+.toc-inline a:hover{color:var(--terra)}
+@media(min-width:900px){.mast-side{display:block}}
+
+/* naslovna strana */
+.cover{position:relative;padding:clamp(30px,6vw,90px) 0 clamp(40px,7vw,110px);overflow:hidden}
+.blobs{position:absolute;inset:-10% -20% -10% 30%;z-index:0;pointer-events:none}
+.blobs svg{width:100%;height:100%}
+.blob{transform-box:fill-box;transform-origin:center;animation:drift 22s ease-in-out infinite alternate}
+.blob.b2{animation-duration:28s;animation-direction:alternate-reverse}
+.blob.b3{animation-duration:34s}
+@keyframes drift{0%{transform:rotate(0) scale(1) translate(0,0)}50%{transform:rotate(8deg) scale(1.05) translate(2%,-2%)}100%{transform:rotate(-6deg) scale(.97) translate(-2%,2%)}}
+.cover-grid{display:grid;gap:clamp(24px,4vw,50px);position:relative;z-index:1}
+.kicker{font:700 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--terra)}
+.cover h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,8.4vw,128px);line-height:.98;letter-spacing:-.03em;margin:14px 0 0;max-width:12ch}
+.cover h1 i{color:var(--plum)}
+.deck{font:italic 400 clamp(19px,2.2vw,25px)/1.45 var(--serif);color:var(--ink2);max-width:36ch;margin-top:22px}
+.lines{display:grid;gap:0;border-top:1px solid var(--ink);align-self:end}
+.line{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.line .pg{font:italic 400 15px var(--serif);color:var(--terra);min-width:2.2em}
+.line b{font:400 clamp(21px,2.4vw,28px)/1.2 var(--serif);display:block}
+.line small{display:block;font-size:14.5px;color:var(--ink2);margin-top:2px}
+a.line:hover b{color:var(--terra)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 15.5px/1 var(--sans);letter-spacing:.02em;padding:16px 24px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper2);text-decoration:none;cursor:pointer;transition:background .3s,color .3s,transform .3s}
+.btn:hover{background:var(--terra);border-color:var(--terra);transform:translateY(-2px)}
+.btn.out{background:transparent;color:var(--ink)}
+.btn.out:hover{background:var(--ink);color:var(--paper2);border-color:var(--ink)}
+@media(min-width:980px){.cover-grid{grid-template-columns:1.35fr .65fr}}
+
+/* sekcije */
+.sec{padding:clamp(70px,10vw,140px) 0;position:relative}
+.sec-hd{display:flex;align-items:baseline;gap:16px;border-top:3px double var(--ink);padding-top:14px;margin-bottom:clamp(28px,5vw,56px)}
+.sec-hd .no{font:italic 400 clamp(36px,5vw,64px)/1 var(--serif);color:var(--terra)}
+.sec-hd .rub{font:700 12px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.sec-hd .rub small{display:block;font:italic 400 15px var(--serif);letter-spacing:0;text-transform:none;color:var(--ink2);margin-top:2px}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,6vw,84px);line-height:1;letter-spacing:-.025em;max-width:16ch}
+.h2 i{color:var(--terra)}
+
+/* uvodnik */
+.edit{display:grid;gap:clamp(30px,5vw,70px)}
+.body-cols{font-size:18px;color:var(--ink)}
+.body-cols p+p{margin-top:1em}
+.drop::first-letter{float:left;font-family:var(--serif);font-size:5.6em;line-height:.78;padding:.08em .1em 0 0;color:var(--terra)}
+.byline{font:600 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin-top:26px;padding-top:14px;border-top:1px solid var(--rule)}
+.aside{position:relative;background:var(--blush2);border-radius:48% 52% 46% 54% / 38% 44% 56% 62%;padding:clamp(40px,7vw,80px) clamp(30px,5vw,60px);align-self:start}
+.aside p{font:italic 400 clamp(22px,2.6vw,30px)/1.3 var(--serif)}
+.aside small{display:block;font:600 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--terra2);margin-top:16px}
+@media(min-width:900px){.edit{grid-template-columns:1.3fr .7fr}.body-cols{columns:2;column-gap:44px}.body-cols p{break-inside:avoid-column}}
+
+/* pregledi */
+.svc{display:grid;gap:0;border-top:1px solid var(--ink)}
+.item{display:grid;grid-template-columns:52px 1fr;gap:6px 18px;padding:24px 0;border-bottom:1px solid var(--rule);position:relative;overflow:hidden}
+.item .n{font:italic 400 30px/1 var(--serif);color:var(--terra);padding-top:6px}
+.item h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.6vw,46px);line-height:1.08;letter-spacing:-.015em;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.item p{grid-column:2;font-size:15.5px;color:var(--ink2);font-weight:500;letter-spacing:.02em}
+.item::after{content:"";position:absolute;right:-40px;top:50%;width:120px;height:120px;border-radius:50%;background:var(--blush);transform:translate(40px,-50%) scale(.2);opacity:0;transition:.6s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.item:hover::after{opacity:1;transform:translate(0,-50%) scale(1)}
+.item:hover h3{transform:translateX(10px)}
+@media(min-width:900px){.svc{grid-template-columns:1fr 1fr;column-gap:56px}.item:nth-child(-n+2){border-top:0}}
+
+/* ocena */
+.score{background:var(--plum);color:var(--paper2);overflow:hidden}
+.score .blobs{inset:-30% -10% -30% 40%;opacity:.45}
+.score-grid{display:grid;gap:30px;align-items:end;position:relative;z-index:1}
+.num{font-family:var(--serif);font-size:clamp(150px,30vw,400px);line-height:.78;letter-spacing:-.06em}
+.num sup{font-size:.22em;vertical-align:top;color:var(--ochre);margin-left:.05em;letter-spacing:0}
+.score h2{color:var(--paper2)}
+.score h2 i{color:var(--blush)}
+.score p{max-width:44ch;margin-top:16px;color:#ecd6dd}
+.dist{display:grid;gap:8px;margin-top:22px;max-width:420px}
+.dist div{display:grid;grid-template-columns:28px 1fr 30px;gap:12px;align-items:center;font:600 13px var(--sans)}
+.dist i{height:8px;border-radius:8px;background:rgba(255,255,255,.14);position:relative;overflow:hidden}
+.dist i::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--ochre);border-radius:8px;transform:scaleX(0);transform-origin:left;transition:transform 1.5s cubic-bezier(.2,.7,.2,1)}
+.in .dist i::after{transform:scaleX(1)}
+@media(min-width:900px){.score-grid{grid-template-columns:auto 1fr;gap:70px}}
+
+/* rubrika blog */
+.blog{display:grid;gap:18px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:22px;padding:24px;display:grid;gap:14px;position:relative;overflow:hidden}
+.card .shape{height:140px;border-radius:16px;overflow:hidden}
+.card .shape svg{width:100%;height:100%}
+.card .cat{font:700 11.5px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--terra)}
+.sk{height:14px;border-radius:7px;background:rgba(47,28,37,.08)}
+.sk.t{height:22px;width:85%;background:rgba(47,28,37,.14)}
+.sk.s{width:60%}
+.blog-note{font:italic 400 18px/1.5 var(--serif);color:var(--ink2);max-width:56ch;margin-top:26px}
+@media(min-width:820px){.blog{grid-template-columns:repeat(3,1fr)}}
+
+/* kupon i telefon */
+.book{display:grid;gap:clamp(36px,5vw,70px)}
+.coupon{position:relative;border:2px dashed var(--ink);border-radius:6px;padding:clamp(20px,4vw,40px);background:var(--paper2)}
+.coupon .scis{position:absolute;top:-15px;left:28px;background:var(--paper);padding:0 8px;font-size:20px;line-height:1;color:var(--ink)}
+.coupon h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.05}
+.coupon .lead{font-size:16px;color:var(--ink2);margin:8px 0 22px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f{display:flex;flex-direction:column;gap:6px;grid-column:span 2;min-width:0}
+.f.h{grid-column:span 1}
+@media(max-width:560px){.f.h{grid-column:span 2}}
+label,.lb{font:700 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+input,select,textarea{font:400 18px var(--serif);color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--ink);border-radius:0;padding:10px 2px;width:100%;min-width:0;-webkit-appearance:none;appearance:none}
+input[type=date]{min-height:46px}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 14px) 55%,calc(100% - 8px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:28px}
+textarea{border:1.5px solid var(--rule);border-radius:12px;padding:12px;font-size:17px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--terra);box-shadow:0 2px 0 var(--terra)}
+textarea:focus{box-shadow:none}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--ink);border-radius:999px;padding:9px 16px;cursor:pointer;color:var(--ink);font-size:12px}
+.opts input{width:16px;height:16px;padding:0;accent-color:var(--terra);-webkit-appearance:auto;appearance:auto;border:0}
+.opts label:has(input:checked){background:var(--ink);color:var(--paper2)}
+.hint{grid-column:span 2;font:italic 400 15px var(--serif);color:var(--ink2)}
+.demo-note{grid-column:span 2;font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--terra2)}
+.ok{display:none;grid-column:span 2;background:var(--blush2);border-radius:18px;padding:22px}
+.ok h4{font:400 28px var(--serif);margin-bottom:6px}
+.ok.show{display:block;animation:pop .5s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.phone-col{display:flex;flex-direction:column;align-items:center;gap:18px}
+.tabs{display:flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px}
+.tabs button{font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border:0;border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--paper2)}
+.phone{width:min(300px,100%);aspect-ratio:9/18.5;border:9px solid var(--ink);border-radius:42px;background:#ecebf5;overflow:hidden;position:relative;box-shadow:16px 18px 0 var(--blush)}
+.phone::before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:84px;height:20px;border-radius:12px;background:var(--ink);z-index:3}
+.ph-h{background:#7360f2;color:#fff;padding:40px 14px 12px;display:flex;align-items:center;gap:10px}
+.ph-av{width:36px;height:36px;border-radius:50%;background:var(--paper2);color:var(--terra);display:grid;place-items:center;font:italic 400 20px var(--serif);flex:none}
+.ph-h b{display:block;font-size:14.5px;line-height:1.15}.ph-h small{font-size:11px;opacity:.85}
+.ph-b{padding:16px 12px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:86%;background:#fff;color:#111;padding:10px 12px;border-radius:14px 14px 14px 4px;font-size:14px;line-height:1.42;box-shadow:0 1px 1px rgba(0,0,0,.07);opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{align-self:flex-end;background:#d9d0ff;border-radius:14px 14px 4px 14px}
+.msg time{display:block;text-align:right;font-size:10px;color:#777;margin-top:3px}
+.phone.on .msg{opacity:1;transform:none}.phone.on .msg:nth-child(2){transition-delay:.9s}.phone.on .msg:nth-child(3){transition-delay:1.7s}
+.phone.wa{background:#ece5dd}.phone.wa .ph-h{background:#075e54}.phone.wa .msg.me{background:#dcf8c6}
+.ph-cap{font:italic 400 16px/1.45 var(--serif);text-align:center;max-width:30ch;color:var(--ink2)}
+@media(min-width:980px){.book{grid-template-columns:1.2fr .8fr;align-items:start}}
+
+/* kalendar i kontakt */
+.cal{display:grid;gap:clamp(30px,5vw,60px)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.day{border:1px solid var(--rule);border-radius:14px;padding:12px 6px;text-align:center;background:var(--paper2);min-width:0}
+.day b{display:block;font:700 11px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.day span{display:block;font:400 clamp(13px,1.6vw,18px)/1.25 var(--serif);margin-top:8px}
+.day.open{background:var(--blush2);border-color:transparent}
+.day.closed span{font-style:italic;color:var(--ink2)}
+.day.today{outline:2px solid var(--terra);outline-offset:2px}
+.addr{font-family:var(--serif);font-size:clamp(32px,5vw,64px);line-height:1.02;letter-spacing:-.02em}
+.addr i{color:var(--terra)}
+.meta{display:grid;gap:0;border-top:1px solid var(--ink);margin-top:24px}
+.meta div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--rule)}
+.meta span{font:700 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.meta a,.meta b{font:400 clamp(20px,2.4vw,26px) var(--serif);text-decoration:none}
+.meta a:hover{color:var(--terra)}
+@media(max-width:520px){.week{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:980px){.cal{grid-template-columns:1fr 1fr;align-items:start}}
+
+/* impresum */
+footer{background:var(--ink);color:#d9c6cd;padding:56px 0 130px;font-size:15px;position:relative;z-index:1}
+.colo{display:grid;gap:26px}
+.f-big{font-family:var(--serif);font-size:clamp(60px,15vw,200px);line-height:.82;letter-spacing:-.045em;color:var(--paper2)}
+.f-big i{color:var(--terra)}
+footer p{max-width:70ch;margin-bottom:8px}
+footer strong{color:var(--paper2)}
+.colo .tag{font:700 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--blush)}
+@media(min-width:900px){footer{padding-bottom:60px}}
+
+/* mobilno dno */
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:95;display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--ink);padding:6px;border-radius:999px;box-shadow:0 18px 40px -18px rgba(47,28,37,.7)}
+.mbar a{display:flex;align-items:center;justify-content:center;padding:14px 10px;border-radius:999px;font:700 15px var(--sans);letter-spacing:.04em;text-decoration:none;color:var(--paper2)}
+.mbar a+a{background:var(--terra)}
+@media(min-width:900px){.mbar{display:none}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+  .msg{opacity:1;transform:none}
+  .dist i::after{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Predlog redizajna koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-top"><span>Ginekološka ordinacija</span><span>Banovo brdo · Beograd</span><span>Lješka 5</span></div>
+    <div class="mast-name">
+      <a class="logo" href="#top" aria-label="Merida, početak">Merid<i>a</i></a>
+      <div class="mast-side"><b>Ginekološka ordinacija</b>Radnim danima 10–20 h<br><a href="tel:+381113545262">011 354 5262</a></div>
+    </div>
+    <nav class="toc-inline" aria-label="Sadržaj"><a href="#uvodnik"><span>02</span>Uvodnik</a><a href="#pregledi"><span>03</span>Pregledi</a><a href="#ocena"><span>04</span>Ocena</a><a href="#rubrika"><span>05</span>Žene i zdravlje</a><a href="#zakazi"><span>06</span>Zakazivanje</a><a href="#kontakt"><span>07</span>Kontakt</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="cover" aria-labelledby="h1">
+  <div class="blobs" aria-hidden="true">
+    <svg viewBox="0 0 800 700" preserveAspectRatio="xMidYMid slice">
+      <path class="blob" fill="#efc8b6" d="M455 92c88 12 168 74 186 162 19 90-26 162-96 214-72 54-170 92-254 58-86-35-132-128-118-214 14-88 82-140 152-180 42-24 84-46 130-40z"/>
+      <path class="blob b2" fill="#c0543a" opacity=".88" d="M560 330c52 34 82 98 62 156-21 61-88 92-150 98-58 6-122-14-148-66-27-55 0-118 44-158 52-48 132-68 192-30z"/>
+      <path class="blob b3" fill="#d9973a" opacity=".85" d="M300 420c34-6 70 14 82 46 13 34-4 74-36 92-33 19-78 14-100-16-23-30-16-76 12-102 12-11 27-18 42-20z"/>
+      <path class="blob b2" fill="none" stroke="#2f1c25" stroke-width="1.4" d="M240 160c120-80 330-60 410 70 80 132 10 300-150 350-150 48-300-20-340-150-30-100 10-200 80-270z"/>
+    </svg>
+  </div>
+  <div class="wrap cover-grid">
+    <div>
+      <span class="kicker rv">Broj 01 · Naslovna tema</span>
+      <h1 class="rv" id="h1">Ginekologija na <i>Banovom brdu.</i></h1>
+      <p class="deck rv">Ginekološka ordinacija u Lješkoj 5. Radnim danima od 10 do 20 časova, a termin možete zatražiti i online.</p>
+      <div class="btns rv"><a class="btn" href="#zakazi">Zakaži pregled</a><a class="btn out" href="tel:+381113545262">011 354 5262</a></div>
+    </div>
+    <div class="lines rv" aria-label="U ovom broju">
+      <a class="line" href="#ocena"><span class="pg">str. 04</span><span><b>4,9 iz 57 recenzija</b><small>Ocena ordinacije na Google-u</small></span></a>
+      <a class="line" href="#pregledi"><span class="pg">str. 03</span><span><b>Pregledi u ordinaciji</b><small>Ginekološki i ultrazvučni pregled, preventiva</small></span></a>
+      <a class="line" href="#kontakt"><span class="pg">str. 07</span><span><b>Pon–pet, 10–20 h</b><small>Vikendom ordinacija ne radi</small></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="uvodnik" aria-labelledby="h-uv" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-hd rv"><span class="no">02</span><span class="rub">Uvodnik<small>O ordinaciji</small></span></div>
+    <div class="edit">
+      <div>
+        <h2 class="h2 rv" id="h-uv">Ordinacija <i>u Lješkoj 5.</i></h2>
+        <div class="body-cols rv" style="margin-top:clamp(24px,3vw,40px)">
+          <p class="drop">Ginekološka ordinacija Merida nalazi se na Banovom brdu, u Lješkoj 5, na Čukarici. Radi svakog radnog dana od 10 do 20 časova, pa se pregled može zakazati i posle posla. Vikendom je ordinacija zatvorena.</p>
+          <p>U ordinaciji se rade ginekološki i ultrazvučni pregledi. Na Google-u ordinacija ima ocenu 4,9 iz 57 recenzija, a pacijentkinje u njima najčešće pominju dr Gordanu, dr Slavicu i medicinske sestre.</p>
+          <p>Ordinacija na Facebooku piše i blog „Žene i zdravlje”. Na sopstvenom sajtu, ti tekstovi bi imali svoju rubriku, kao na petoj strani ovog predloga.</p>
+        </div>
+        <p class="byline rv">Ginekološka ordinacija Merida · Lješka 5 · Beograd 11030</p>
+      </div>
+      <aside class="aside rv" aria-label="Izdvojeno">
+        <p>Pregled zakazujete online kad vama odgovara, a podsetnik stiže dan ranije.</p>
+        <small>Predlog: online zakazivanje</small>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pregledi" aria-labelledby="h-pr" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-hd rv"><span class="no">03</span><span class="rub">Pregledi<small>Izaberite i zakažite</small></span></div>
+    <h2 class="h2 rv" id="h-pr" style="margin-bottom:clamp(28px,4vw,50px)">Šta se radi <i>u ordinaciji.</i></h2>
+    <div class="svc">
+      <div class="item rv"><span class="n">i.</span><h3>Ginekološki pregled</h3><p>Pregled</p></div>
+      <div class="item rv"><span class="n">ii.</span><h3>Ultrazvučni pregled</h3><p>Dijagnostika</p></div>
+      <div class="item rv"><span class="n">iii.</span><h3>Papanikolau test</h3><p>Prevencija</p></div>
+      <div class="item rv"><span class="n">iv.</span><h3>Preventivni pregledi</h3><p>Prevencija</p></div>
+      <div class="item rv"><span class="n">v.</span><h3>Savetovanje o zdravlju žene</h3><p>Razgovor</p></div>
+      <div class="item rv"><span class="n">vi.</span><h3>Holistički pristup ginekologiji</h3><p>Tema bloga „Žene i zdravlje”</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec score" id="ocena" aria-labelledby="h-oc">
+  <div class="blobs" aria-hidden="true">
+    <svg viewBox="0 0 800 700" preserveAspectRatio="xMidYMid slice"><path class="blob" fill="#c0543a" d="M455 92c88 12 168 74 186 162 19 90-26 162-96 214-72 54-170 92-254 58-86-35-132-128-118-214 14-88 82-140 152-180 42-24 84-46 130-40z"/><path class="blob b3" fill="#d9973a" opacity=".7" d="M300 420c34-6 70 14 82 46 13 34-4 74-36 92-33 19-78 14-100-16-23-30-16-76 12-102 12-11 27-18 42-20z"/></svg>
+  </div>
+  <div class="wrap">
+    <div class="sec-hd rv" style="border-color:var(--paper2)"><span class="no" style="color:var(--blush)">04</span><span class="rub">Ocena<small style="color:#ecd6dd">Google recenzije</small></span></div>
+    <div class="score-grid">
+      <div class="num rv" aria-label="Ocena 4,9 od 5">4,9<sup>★</sup></div>
+      <div class="rv" id="distbox">
+        <h2 class="h2" id="h-oc">52 od 57 recenzija <i>sa pet zvezdica.</i></h2>
+        <p>U recenzijama pacijentkinje pominju dr Gordanu, dr Slavicu i medicinske sestre.</p>
+        <div class="dist" aria-label="Raspodela ocena">
+          <div><span>5★</span><i style="--w:91.2%"></i><span>52</span></div>
+          <div><span>4★</span><i style="--w:7%"></i><span>4</span></div>
+          <div><span>3★</span><i style="--w:0%"></i><span>0</span></div>
+          <div><span>2★</span><i style="--w:1.8%"></i><span>1</span></div>
+          <div><span>1★</span><i style="--w:0%"></i><span>0</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="rubrika" aria-labelledby="h-ru">
+  <div class="wrap">
+    <div class="sec-hd rv"><span class="no">05</span><span class="rub">Rubrika<small>Žene i zdravlje</small></span></div>
+    <h2 class="h2 rv" id="h-ru" style="margin-bottom:clamp(28px,4vw,50px)">Mesto za <i>vaš blog.</i></h2>
+    <div class="blog">
+      <article class="card rv" aria-label="Mesto za tekst sa bloga">
+        <div class="shape"><svg viewBox="0 0 300 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="140" fill="#f6dfd3"/><path d="M40 120c10-60 60-100 120-90s100 50 110 110z" fill="#c0543a"/><circle cx="230" cy="40" r="22" fill="#d9973a"/></svg></div>
+        <span class="cat">Žene i zdravlje</span><span class="sk t"></span><span class="sk"></span><span class="sk s"></span>
+      </article>
+      <article class="card rv" aria-label="Mesto za tekst sa bloga">
+        <div class="shape"><svg viewBox="0 0 300 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="140" fill="#efc8b6"/><path d="M0 90c60-40 120 20 180-10s90-50 120-20v80H0z" fill="#6d2f4a"/><circle cx="80" cy="44" r="26" fill="#f6eee3"/></svg></div>
+        <span class="cat">Žene i zdravlje</span><span class="sk t"></span><span class="sk"></span><span class="sk s"></span>
+      </article>
+      <article class="card rv" aria-label="Mesto za tekst sa bloga">
+        <div class="shape"><svg viewBox="0 0 300 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="140" fill="#e9dcc4"/><path d="M150 20c50 0 90 30 90 60s-40 50-90 50-90-20-90-50 40-60 90-60z" fill="#8f9b6c"/><path d="M150 46c22 0 40 12 40 28s-18 26-40 26-40-10-40-26 18-28 40-28z" fill="#d9973a"/></svg></div>
+        <span class="cat">Žene i zdravlje</span><span class="sk t"></span><span class="sk"></span><span class="sk s"></span>
+      </article>
+    </div>
+    <p class="blog-note rv">Ovde bi stajali tekstovi koje ordinacija već piše na Facebooku, u rubrici „Žene i zdravlje”. Na sajtu ih pronalazi i Google pretraga, pa vode do zakazivanja.</p>
+  </div>
+</section>
+
+<section class="sec" id="zakazi" aria-labelledby="h-za" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-hd rv"><span class="no">06</span><span class="rub">Zakazivanje<small>Kupon za termin</small></span></div>
+    <div class="book">
+      <div class="coupon rv">
+        <span class="scis" aria-hidden="true">✂</span>
+        <h3 id="h-za">Zakaži termin</h3>
+        <p class="lead">Popunite kupon. Ordinacija potvrđuje termin, a podsetnik stiže dan ranije.</p>
+        <form id="forma" novalidate>
+          <div class="f h"><label for="ime">Ime i prezime</label><input id="ime" name="ime" autocomplete="name" required></div>
+          <div class="f h"><label for="tel">Telefon</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required></div>
+          <div class="f"><label for="usl">Pregled</label>
+            <select id="usl" name="usluga"><option>Ginekološki pregled</option><option>Ultrazvučni pregled</option><option>Papanikolau test</option><option>Preventivni pregledi</option><option>Savetovanje o zdravlju žene</option><option>Holistički pristup ginekologiji</option></select></div>
+          <div class="f h"><label for="dat">Datum</label><input id="dat" name="datum" type="date" required></div>
+          <div class="f h"><label for="vr">Vreme</label><select id="vr" name="vreme"></select></div>
+          <p class="hint" id="hint">Ponedeljak–petak, 10:00–20:00</p>
+          <div class="f"><span class="lb">Podsetnik želim na</span>
+            <div class="opts" role="radiogroup" aria-label="Podsetnik">
+              <label><input type="radio" name="pod" value="Viber" checked> Viber</label>
+              <label><input type="radio" name="pod" value="WhatsApp"> WhatsApp</label>
+              <label><input type="radio" name="pod" value="SMS"> SMS</label>
+            </div></div>
+          <div class="f"><label for="nap">Napomena (nije obavezno)</label><textarea id="nap" name="napomena" rows="3" placeholder="Npr. prvi dolazak, kontrola"></textarea></div>
+          <div class="f"><button class="btn" type="submit">Pošalji zahtev za termin</button></div>
+          <p class="demo-note">Demo: podaci se ne šalju nigde.</p>
+          <div class="ok" id="ok" role="status" aria-live="polite"><h4>Hvala, zahtev je primljen.</h4><p id="okt">Ovo je primer. U pravom sistemu ordinacija odmah vidi termin u kalendaru, a pacijentkinja dobija potvrdu i podsetnik dan ranije.</p></div>
+        </form>
+      </div>
+      <div class="phone-col rv">
+        <div class="tabs" role="group" aria-label="Kanal podsetnika"><button type="button" aria-pressed="true" data-ch="vb">Viber</button><button type="button" aria-pressed="false" data-ch="wa">WhatsApp</button></div>
+        <div class="phone" id="phone" role="img" aria-label="Primer podsetnika: Poštovani, podsetnik: sutra u 17:00 imate termin u ordinaciji Merida. Odgovorite 1 za potvrdu ili 2 za promenu termina.">
+          <div class="ph-h"><span class="ph-av">M</span><div><b>Ordinacija Merida</b><small id="phs">Viber · poslovni nalog</small></div></div>
+          <div class="ph-b">
+            <div class="msg">Poštovani, podsetnik: sutra u 17:00 imate termin u ordinaciji Merida. Odgovorite 1 za potvrdu ili 2 za promenu termina.<time>10:02</time></div>
+            <div class="msg me">1<time>10:05</time></div>
+            <div class="msg">Hvala, termin je potvrđen. Vidimo se sutra u Lješkoj 5.<time>10:05</time></div>
+          </div>
+        </div>
+        <p class="ph-cap">Prilog: podsetnik stiže sam, dan pre termina. Odgovor 1 potvrđuje, 2 traži drugi termin.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="kontakt" aria-labelledby="h-ko" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-hd rv"><span class="no">07</span><span class="rub">Kontakt<small>Radno vreme i adresa</small></span></div>
+    <div class="cal">
+      <div class="rv">
+        <div class="week" id="week">
+          <div class="day open" data-d="1"><b>Pon</b><span>10–20</span></div>
+          <div class="day open" data-d="2"><b>Uto</b><span>10–20</span></div>
+          <div class="day open" data-d="3"><b>Sre</b><span>10–20</span></div>
+          <div class="day open" data-d="4"><b>Čet</b><span>10–20</span></div>
+          <div class="day open" data-d="5"><b>Pet</b><span>10–20</span></div>
+          <div class="day closed" data-d="6"><b>Sub</b><span>ne radi</span></div>
+          <div class="day closed" data-d="0"><b>Ned</b><span>ne radi</span></div>
+        </div>
+        <p class="hint" style="margin-top:16px">Ponedeljak–petak 10:00–20:00 · subota i nedelja zatvoreno</p>
+      </div>
+      <div class="rv">
+        <h2 class="addr" id="h-ko">Lješka 5,<br><i>Banovo brdo.</i></h2>
+        <div class="meta">
+          <div><span>Adresa</span><b>Lješka 5, Beograd 11030</b></div>
+          <div><span>Telefon</span><a href="tel:+381113545262">011 354 5262</a></div>
+          <div><span>Google</span><b>4,9 · 57 recenzija</b></div>
+        </div>
+        <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ginekolo%C5%A1ka%20ordinacija%20Merida%2C%20Lje%C5%A1ka%205%2C%20Beograd%2011030">Otvori u Google mapama</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap colo">
+    <div class="f-big">Merid<i>a</i></div>
+    <div>
+      <p class="tag">Impresum</p>
+      <p><strong>Demo – izradio Rešeno</strong></p>
+      <p>Ginekološka ordinacija Merida · Lješka 5, Beograd 11030 · <a href="tel:+381113545262">011 354 5262</a></p>
+      <p>Rešeno: tim od 5 inženjera i 2 grafička dizajnera, mali, ali efikasan, sa apetitom da raste.</p>
+      <p>Fotografije i logo pripadaju ordinaciji; korišćeni su samo za ovaj predlog.</p>
+      <p style="font-size:13px;opacity:.8">Ordinacija na Google profilu nema svojih fotografija ni logoa, pa ovaj predlog koristi samo tipografiju i grafičke oblike napravljene za njega. Ocena, adresa, telefon i radno vreme su sa javnog Google profila ordinacije.</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Brze akcije"><a href="tel:+381113545262">Pozovi</a><a href="#zakazi">Zakaži</a></nav>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io='IntersectionObserver' in window&&!reduce?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15}):null;
+  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+
+  var ph=document.getElementById('phone');
+  if(io){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ph.classList.add('on')})},{threshold:.35}).observe(ph)}else ph.classList.add('on');
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');var wa=b.dataset.ch==='wa';ph.classList.toggle('wa',wa);
+    document.getElementById('phs').textContent=wa?'WhatsApp Business':'Viber · poslovni nalog';
+    if(!reduce){ph.classList.remove('on');void ph.offsetWidth;ph.classList.add('on')}
+  })});
+
+  try{var wd=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Belgrade',weekday:'short'}).format(new Date());
+    var m={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[wd];var d=document.querySelector('#week .day[data-d="'+m+'"]');if(d)d.classList.add('today')}catch(e){}
+
+  var dat=document.getElementById('dat'),vr=document.getElementById('vr'),hint=document.getElementById('hint');
+  var t=new Date();t.setDate(t.getDate()+1);dat.min=t.toISOString().slice(0,10);
+  function slots(){vr.innerHTML='';for(var mm=10*60;mm<20*60;mm+=30){var o=document.createElement('option');o.textContent=String(Math.floor(mm/60)).padStart(2,'0')+':'+String(mm%60).padStart(2,'0');vr.appendChild(o)}}
+  function upd(){var d=dat.value?new Date(dat.value+'T12:00:00').getDay():1;
+    if(d===0||d===6){vr.innerHTML='<option>Vikendom ordinacija ne radi</option>';hint.textContent='Vikendom ordinacija ne radi. Izaberite radni dan.';}
+    else{slots();hint.textContent='Ponedeljak–petak, 10:00–20:00';}}
+  dat.addEventListener('change',upd);upd();
+
+  document.getElementById('forma').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,ime=(f.ime.value||'').trim(),pod=f.querySelector('input[name=pod]:checked').value;
+    document.getElementById('okt').textContent=(ime?ime+', o':'O')+'vo je primer. U pravom sistemu ordinacija odmah vidi zahtev za „'+f.usluga.value+'” u kalendaru, a podsetnik stiže na '+pod+' dan pre termina.';
+    var ok=document.getElementById('ok');ok.classList.remove('show');void ok.offsetWidth;ok.classList.add('show');
+    ok.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  });
+})();
+</script>
+</body>
+</html>

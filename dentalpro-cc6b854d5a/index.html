@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DentalPro · Stomatološka ordinacija kod Slavije (predlog redizajna)</title>
+<meta name="description" content="Predlog redizajna sajta za Stomatološku ordinaciju DentalPro, Kralja Milutina 48, Beograd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --navy:#0a1a33; --navy-2:#10264a; --navy-3:#1a3563; --ink:#0d1626;
+  --gold:#f0b52a; --gold-2:#ffd36b; --paper:#f4f5f7; --line:rgba(255,255,255,.12);
+  --muted:#8b97ab; --radius:22px; --bar:34px; --hdr:64px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--navy);color:#fff;line-height:1.55;overflow-x:hidden;padding-bottom:74px}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 20px}
+
+/* --- top --- */
+.top{position:sticky;top:0;z-index:50}
+.demo-bar{height:var(--bar);display:flex;align-items:center;justify-content:center;background:var(--gold);color:var(--ink);font-size:12px;font-weight:600;text-align:center;padding:0 12px;line-height:1.2}
+.hdr{height:var(--hdr);display:flex;align-items:center;background:rgba(10,26,51,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.02em;font-size:20px}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:var(--gold);display:grid;place-items:center}
+.logo-mark svg{width:20px;height:20px}
+.logo b{color:var(--gold);font-weight:800}
+.logo small{display:block;font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1}
+.nav{display:none;gap:28px;font-size:14px;font-weight:500}
+.nav a{text-decoration:none;opacity:.78;transition:opacity .2s}
+.nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 22px;border-radius:999px;font:600 15px/1 inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer;transition:transform .3s var(--ease),background .3s,color .3s}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-2);transform:translateY(-2px)}
+.btn-line{border:1px solid rgba(255,255,255,.3);color:#fff;background:transparent}
+.btn-line:hover{border-color:#fff}
+.hdr .btn{height:40px;padding:0 16px;font-size:14px}
+.hdr .btn span{display:none}
+
+/* --- hero --- */
+.hero{position:relative;padding:40px 0 56px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -30% auto auto;width:80vw;height:80vw;max-width:900px;max-height:900px;background:radial-gradient(circle,rgba(240,181,42,.16),transparent 60%);pointer-events:none}
+.hero-grid{display:grid;gap:36px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
+h1{font-size:clamp(40px,9.6vw,104px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:18px 0 22px}
+h1 em{font-style:italic;font-weight:300;color:var(--gold)}
+.lead{font-size:clamp(16px,2vw,19px);color:#c9d2e0;max-width:520px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-media{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;max-height:640px}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.08);transition:transform 1.6s var(--ease)}
+.loaded .hero-media img{transform:scale(1)}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,26,51,.75))}
+.hero-tag{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;font-size:13px}
+.hero-tag strong{display:block;font-size:15px}
+.rating-chip{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.95);color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;white-space:nowrap}
+.rating-chip i{color:var(--gold);font-style:normal;letter-spacing:1px}
+
+/* --- figures --- */
+.figs{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.figs .wrap{display:grid;grid-template-columns:1fr 1fr}
+.fig{padding:26px 0 24px;border-bottom:1px solid var(--line)}
+.fig:nth-child(odd){border-right:1px solid var(--line);padding-right:16px}
+.fig:nth-child(even){padding-left:16px}
+.fig:nth-child(n+3){border-bottom:0}
+.fig-n{font-size:clamp(40px,8vw,76px);font-weight:800;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.fig-n sup{font-size:.4em;color:var(--gold);vertical-align:top;margin-left:4px}
+.fig-l{font-size:13px;color:var(--muted);margin-top:8px;max-width:200px}
+
+/* --- section heads --- */
+section{position:relative}
+.sec{padding:80px 0}
+.sec-head{display:grid;gap:16px;margin-bottom:40px}
+h2{font-size:clamp(32px,6vw,64px);line-height:1.02;letter-spacing:-.04em;font-weight:800}
+h2 em{font-style:italic;font-weight:300;color:var(--gold)}
+.sec-head p{color:#b9c3d3;max-width:520px}
+
+/* --- sticky stack --- */
+.stack{position:relative;padding-bottom:4vh}
+.st-card{position:sticky;top:calc(var(--bar) + var(--hdr) + 14px + var(--i) * 10px);height:min(76vh,640px);margin-bottom:9vh}
+.st-card:last-child{margin-bottom:0}
+.st-in{height:100%;border-radius:var(--radius);overflow:hidden;display:grid;grid-template-rows:1fr auto;background:var(--navy-2);border:1px solid var(--line);transform-origin:50% 0;transform:scale(calc(1 - var(--p,0) * .07));filter:brightness(calc(1 - var(--p,0) * .5));will-change:transform;box-shadow:0 -20px 60px rgba(0,0,0,.35)}
+.st-img{position:relative;overflow:hidden;min-height:0}
+.st-img img{width:100%;height:100%;object-fit:cover}
+.st-txt{padding:20px 22px 22px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.st-num{font-size:12px;font-weight:600;letter-spacing:.16em;color:var(--gold)}
+.st-txt h3{font-size:clamp(22px,3.4vw,38px);letter-spacing:-.03em;line-height:1.05;margin-top:6px;font-weight:700}
+.st-txt p{font-size:14px;color:#a9b5c8;margin-top:6px;max-width:360px}
+.st-count{font-size:13px;color:var(--muted);white-space:nowrap}
+
+/* --- services --- */
+.light{background:var(--paper);color:var(--ink)}
+.light .sec-head p{color:#56627a}
+.light h2 em{color:#c58f0c}
+.svc-list{list-style:none;border-top:1px solid #d6dbe3}
+.svc{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding:26px 0;border-bottom:1px solid #d6dbe3;cursor:pointer;position:relative}
+.svc::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.svc:hover::before{transform:scaleX(1)}
+.svc-i{font-size:13px;font-weight:600;color:#8a93a3;font-variant-numeric:tabular-nums}
+.svc h3{font-size:clamp(24px,4.6vw,48px);letter-spacing:-.035em;font-weight:700;line-height:1.05;transition:transform .5s var(--ease)}
+.svc:hover h3{transform:translateX(8px)}
+.svc-a{width:44px;height:44px;border-radius:50%;border:1px solid #c7ced9;display:grid;place-items:center;transition:background .3s,border-color .3s,transform .5s var(--ease)}
+.svc:hover .svc-a{background:var(--gold);border-color:var(--gold);transform:rotate(-45deg)}
+.svc-a svg{width:18px;height:18px}
+.quote{margin-top:56px;display:grid;gap:22px;align-items:start}
+.quote blockquote{font-size:clamp(22px,3.6vw,40px);line-height:1.2;letter-spacing:-.03em;font-weight:300}
+.quote blockquote b{font-weight:700}
+.quote cite{font-style:normal;font-size:13px;color:#6b7690}
+
+/* --- praise --- */
+.praise{display:grid;gap:14px}
+.pr{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:linear-gradient(160deg,var(--navy-2),var(--navy))}
+.pr-k{font-size:12px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.pr h3{font-size:24px;letter-spacing:-.03em;margin-top:12px;line-height:1.15}
+.pr p{color:#a9b5c8;font-size:14px;margin-top:10px}
+.pr-big{display:flex;flex-direction:column;justify-content:space-between;min-height:240px;background:var(--gold);color:var(--ink);border:0}
+.pr-big .pr-k{color:var(--ink)}
+.pr-big .n{font-size:clamp(72px,14vw,140px);font-weight:800;letter-spacing:-.06em;line-height:.9}
+.pr-big p{color:#3c3418}
+
+/* --- booking --- */
+.book{display:grid;gap:40px}
+.card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:24px}
+.card h3{font-size:26px;letter-spacing:-.03em}
+.card .sub{color:#5a6478;font-size:14px;margin-top:6px}
+form{display:grid;gap:14px;margin-top:22px}
+.row2{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:13px;font-weight:600;color:#33405a}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#f3f5f8;border:1px solid #dde2ea;border-radius:12px;padding:12px 14px;transition:border-color .2s,background .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy-3);background:#fff}
+textarea{min-height:84px;resize:vertical}
+fieldset{border:0;display:grid;gap:8px}
+legend{font-size:13px;font-weight:600;color:#33405a;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:block}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid #d2d8e2;font-weight:600;font-size:14px;cursor:pointer;transition:all .2s}
+.chips input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chips input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+form .btn{width:100%;margin-top:4px;background:var(--navy);color:#fff}
+form .btn:hover{background:var(--navy-3)}
+.demo-note{font-size:13px;color:#6b7690;text-align:center}
+.ok{display:none;text-align:center;padding:30px 6px}
+.ok.show{display:block}
+.ok .tick{width:64px;height:64px;border-radius:50%;background:var(--gold);display:grid;place-items:center;margin:0 auto 18px}
+.ok p{color:#4b566c;margin-top:8px;font-size:15px}
+
+/* phone */
+.phone-side{display:grid;gap:26px;align-content:start}
+.phone-side h3{font-size:clamp(26px,4vw,40px);letter-spacing:-.035em;line-height:1.08}
+.phone-side p{color:#b9c3d3}
+.phone{width:min(300px,82vw);margin:0 auto;border-radius:44px;padding:10px;background:#050c18;box-shadow:0 40px 80px rgba(0,0,0,.45),inset 0 0 0 2px #24324d}
+.screen{border-radius:36px;overflow:hidden;background:#eceef3;color:var(--ink);font-size:13px}
+.p-top{background:#7360f2;color:#fff;padding:30px 16px 12px;display:flex;align-items:center;gap:10px}
+.p-av{width:34px;height:34px;border-radius:50%;background:var(--navy);display:grid;place-items:center;font-weight:800;color:var(--gold);font-size:13px}
+.p-top b{display:block;font-size:14px}
+.p-top small{opacity:.85;font-size:11px}
+.p-body{padding:16px 12px 22px;display:grid;gap:10px;min-height:300px;align-content:start}
+.msg{max-width:84%;padding:10px 12px;border-radius:16px;line-height:1.4;opacity:0;transform:translateY(10px);transition:all .6s var(--ease)}
+.msg time{display:block;font-size:10px;opacity:.55;margin-top:4px;text-align:right}
+.in-v .msg{opacity:1;transform:none}
+.in-v .msg:nth-child(2){transition-delay:.7s}
+.in-v .msg:nth-child(3){transition-delay:1.4s}
+.in-v .msg:nth-child(4){transition-delay:2.1s}
+.m-l{background:#fff;border-bottom-left-radius:4px}
+.m-r{background:#d9d3ff;justify-self:end;border-bottom-right-radius:4px;font-weight:700}
+.m-day{justify-self:center;font-size:11px;color:#7a8396;background:#dfe2e9;padding:3px 10px;border-radius:999px;max-width:none}
+.apps{display:flex;gap:8px;flex-wrap:wrap}
+.apps span{font-size:12px;font-weight:600;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:#c9d2e0}
+
+/* --- contact --- */
+.contact{display:grid;gap:14px}
+.c-box{border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.c-box h3{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:16px}
+.hours{list-style:none;display:grid;gap:2px}
+.hours li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.hours li span:last-child{font-variant-numeric:tabular-nums}
+.hours li.off span:last-child{color:var(--muted)}
+.hours li.today{color:var(--gold);font-weight:700}
+.big-link{display:block;font-size:clamp(22px,3.4vw,32px);font-weight:700;letter-spacing:-.03em;text-decoration:none;line-height:1.25;margin-bottom:6px}
+.big-link:hover{color:var(--gold)}
+.c-box p{color:#b9c3d3;font-size:15px}
+.maplink{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px}
+.maplink:hover{color:var(--gold)}
+
+/* --- footer --- */
+footer{border-top:1px solid var(--line);padding:56px 0 36px;color:#a9b5c8;font-size:14px}
+.f-name{font-size:clamp(34px,8vw,96px);font-weight:800;letter-spacing:-.05em;color:#fff;line-height:1;margin-bottom:28px}
+.f-name b{color:var(--gold)}
+footer p{margin-top:8px;max-width:680px}
+footer .f-demo{color:var(--gold);font-weight:700}
+
+/* --- mobile cta --- */
+.mcta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,26,51,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mcta .btn{height:50px;width:100%}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv-d1{transition-delay:.1s}.js .rv-d2{transition-delay:.2s}.js .rv-d3{transition-delay:.3s}
+
+@media (min-width:700px){
+  .wrap{padding:0 32px}
+  .row2{grid-template-columns:1fr 1fr}
+  .figs .wrap{grid-template-columns:repeat(4,1fr)}
+  .fig{border-bottom:0;border-right:1px solid var(--line);padding:34px 20px 30px!important}
+  .fig:first-child{padding-left:0!important}
+  .fig:last-child{border-right:0}
+  .praise{grid-template-columns:1.1fr 1fr 1fr}
+  .pr-big{grid-row:span 2;min-height:0}
+  .contact{grid-template-columns:1.2fr 1fr 1fr}
+  .card{padding:36px}
+  .hdr .btn span{display:inline}
+}
+@media (min-width:960px){
+  body{padding-bottom:0}
+  .mcta{display:none}
+  .nav{display:flex}
+  .hero{padding:72px 0 88px}
+  .hero-grid{grid-template-columns:1.25fr .85fr;align-items:end;gap:56px}
+  .sec{padding:120px 0}
+  .sec-head{grid-template-columns:1fr 1fr;align-items:end;margin-bottom:64px}
+  .st-in{grid-template-rows:none;grid-template-columns:1.6fr 1fr}
+  .st-txt{flex-direction:column;align-items:flex-start;justify-content:space-between;padding:36px}
+  .st-txt h3{font-size:clamp(30px,3vw,44px)}
+  .quote{grid-template-columns:1fr 2fr}
+  .book{grid-template-columns:1.1fr .9fr;gap:72px;align-items:start}
+  .phone-side{position:sticky;top:calc(var(--bar) + var(--hdr) + 32px)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .js .rv{opacity:1;transform:none}
+  .st-in{transform:none!important;filter:none!important}
+  .hero-media img{transform:none}
+  .msg{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="demo-bar">Predlog redizajna koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div>
+  <header class="hdr">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="DentalPro, početak">
+        <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5.2c-1.6-1.4-4.4-2-6.1-.4-1.9 1.8-1.4 5 .1 8 .9 1.9 1.1 4.2 1.6 6.1.3 1.2 1.8 1.3 2.2.1l1.1-3.4c.3-.9 1.9-.9 2.2 0l1.1 3.4c.4 1.2 1.9 1.1 2.2-.1.5-1.9.7-4.2 1.6-6.1 1.5-3 2-6.2.1-8-1.7-1.6-4.5-1-6.1.4Z" fill="#0a1a33"/></svg></span>
+        <span>Dental<b>Pro</b><small>Stomatološka ordinacija</small></span>
+      </a>
+      <nav class="nav" aria-label="Glavna navigacija">
+        <a href="#prostor">Prostor</a><a href="#usluge">Usluge</a><a href="#zakazivanje">Zakazivanje</a><a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="btn btn-gold" href="#zakazivanje">Zakaži <span>termin</span></a>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow rv">Kralja Milutina 48 · kod Slavije</span>
+        <h1 class="rv rv-d1">Stomatologija<br>u srcu grada, <em>opušteno.</em></h1>
+        <p class="lead rv rv-d2">Stomatološka ordinacija DentalPro, dr Milka Živadinović. Zakažite pregled online i dobijte podsetnik dan ranije na Viber ili WhatsApp.</p>
+        <div class="hero-cta rv rv-d3">
+          <a class="btn btn-gold" href="#zakazivanje">Zakaži termin
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-line" href="tel:+381113616150">011 3616 150</a>
+        </div>
+      </div>
+      <figure class="hero-media rv rv-d1">
+        <img src="assets/ordinacija-stolica.jpg" alt="Stomatološka stolica u ordinaciji DentalPro" width="800" height="599">
+        <figcaption class="hero-tag">
+          <span><strong>Ordinacija</strong>Kralja Milutina 48</span>
+          <span class="rating-chip"><i aria-hidden="true">★★★★★</i> 5,0 · 39</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="figs" aria-label="Činjenice o ordinaciji">
+    <div class="wrap">
+      <div class="fig rv"><div class="fig-n"><span data-count="5" data-dec="1">5,0</span></div><div class="fig-l">Google ocena, sve recenzije sa pet zvezdica</div></div>
+      <div class="fig rv rv-d1"><div class="fig-n"><span data-count="39">39</span></div><div class="fig-l">recenzija na Google profilu</div></div>
+      <div class="fig rv rv-d2"><div class="fig-n"><span data-count="2011" data-from="1990">2011</span></div><div class="fig-l">godina registracije ordinacije</div></div>
+      <div class="fig rv rv-d3"><div class="fig-n">11–19<sup>h</sup></div><div class="fig-l">radnim danima, od ponedeljka do petka</div></div>
+    </div>
+  </div>
+
+  <section class="sec" id="prostor">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="rv">Prostor koji<br><em>govori sam.</em></h2>
+        <p class="rv rv-d1">Fotografije ordinacije sa njenog Google profila. Skrolujte: svaka sledeća slika se slaže preko prethodne.</p>
+      </div>
+      <div class="stack">
+        <article class="st-card" style="--i:0"><div class="st-in">
+          <div class="st-img"><img src="assets/reflektor-i-instrumenti.jpg" alt="Operativni reflektor i stomatološki instrumenti" width="800" height="599" loading="lazy"></div>
+          <div class="st-txt"><div><div class="st-num">01</div><h3>Radno mesto</h3><p>Reflektor, instrumenti i ekran pored stolice.</p></div><span class="st-count">01 / 06</span></div>
+        </div></article>
+        <article class="st-card" style="--i:1"><div class="st-in">
+          <div class="st-img"><img src="assets/lampa-za-polimerizaciju.jpg" alt="Lampa za polimerizaciju ispred stomatološke stolice" width="800" height="599" loading="lazy"></div>
+          <div class="st-txt"><div><div class="st-num">02</div><h3>Lampa za polimerizaciju</h3><p>Deo opreme za popravku zuba.</p></div><span class="st-count">02 / 06</span></div>
+        </div></article>
+        <article class="st-card" style="--i:2"><div class="st-in">
+          <div class="st-img"><img src="assets/sterilizacija-autoklav.jpg" alt="Autoklav i oprema za sterilizaciju" width="668" height="500" loading="lazy"></div>
+          <div class="st-txt"><div><div class="st-num">03</div><h3>Sterilizacija</h3><p>Autoklav i oprema za pakovanje instrumenata.</p></div><span class="st-count">03 / 06</span></div>
+        </div></article>
+        <article class="st-card" style="--i:3"><div class="st-in">
+          <div class="st-img"><img src="assets/rtg-snimci.jpg" alt="Rendgen snimci zuba i stomatološko ogledalce" width="668" height="446" loading="lazy"></div>
+          <div class="st-txt"><div><div class="st-num">04</div><h3>Rendgen snimci</h3><p>Rendgen snimci zuba i stomatološko ogledalce.</p></div><span class="st-count">04 / 06</span></div>
+        </div></article>
+        <article class="st-card" style="--i:4"><div class="st-in">
+          <div class="st-img"><img src="assets/cekaonica.jpg" alt="Čekaonica ordinacije DentalPro" width="599" height="800" loading="lazy" style="object-position:50% 70%"></div>
+          <div class="st-txt"><div><div class="st-num">05</div><h3>Čekaonica</h3><p>Svetao hodnik i mesto za kratko čekanje.</p></div><span class="st-count">05 / 06</span></div>
+        </div></article>
+        <article class="st-card" style="--i:5"><div class="st-in">
+          <div class="st-img"><img src="assets/kancelarija.jpg" alt="Kancelarija sa radnim stolom" width="800" height="599" loading="lazy"></div>
+          <div class="st-txt"><div><div class="st-num">06</div><h3>Prijem</h3><p>Radni sto za dogovor termina.</p></div><span class="st-count">06 / 06</span></div>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec light" id="usluge">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="rv">Usluge, <em>jasno.</em></h2>
+        <p class="rv rv-d1">Kliknite na uslugu i ona će biti izabrana u formularu za zakazivanje.</p>
+      </div>
+      <ul class="svc-list">
+        <li class="svc rv" data-svc="Stomatološki pregled"><span class="svc-i">01</span><h3>Stomatološki pregled</h3><span class="svc-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="svc rv" data-svc="Popravka zuba"><span class="svc-i">02</span><h3>Popravka zuba</h3><span class="svc-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="svc rv" data-svc="Vađenje zuba"><span class="svc-i">03</span><h3>Vađenje zuba</h3><span class="svc-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+      </ul>
+      <div class="quote">
+        <cite class="rv">Iz opisa ordinacije u imeniku 011info</cite>
+        <blockquote class="rv rv-d1">„<b>Visoko stručni tim</b> doktora stomatologije, <b>prijatan ambijent</b>.”</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="utisci">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="rv">Šta pacijenti<br><em>ističu.</em></h2>
+        <p class="rv rv-d1">Teme koje se ponavljaju u Google recenzijama, prepričane. Recenzije stižu i na engleskom.</p>
+      </div>
+      <div class="praise">
+        <div class="pr pr-big rv"><span class="pr-k">Google ocena</span><div><div class="n">5,0</div><p>39 recenzija, sve sa pet zvezdica.</p></div></div>
+        <div class="pr rv rv-d1"><span class="pr-k">Vađenje zuba</span><h3>Bezbolno, brzo, čak opušteno.</h3><p>Pacijenti pišu da je vađenje prošlo bez bola i u prijatnoj atmosferi.</p></div>
+        <div class="pr rv rv-d2"><span class="pr-k">Doktorka</span><h3>Dr Milka, po imenu.</h3><p>U recenzijama pacijenti doktorku pominju lično i hvale njen pristup.</p></div>
+        <div class="pr rv rv-d1"><span class="pr-k">Pouzdanost</span><h3>Brzo i pouzdano.</h3><p>Ističu da se posao završi brzo i kako treba.</p></div>
+        <div class="pr rv rv-d2"><span class="pr-k">Lokacija</span><h3>Kod Slavije.</h3><p>Kralja Milutina 48, nekoliko minuta od trga.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="zakazivanje" style="padding-top:0">
+    <div class="wrap book">
+      <div class="card rv">
+        <h3>Zakaži termin</h3>
+        <p class="sub">Izaberite uslugu i vreme. Potvrdu i podsetnik dobijate na Viber, WhatsApp ili SMS.</p>
+        <form id="forma" novalidate>
+          <div class="row2">
+            <label>Ime i prezime<input name="ime" autocomplete="name" required placeholder="Vaše ime"></label>
+            <label>Telefon<input name="tel" type="tel" autocomplete="tel" required placeholder="06x xxx xxxx"></label>
+          </div>
+          <label>Usluga
+            <select name="usluga" id="usluga">
+              <option>Stomatološki pregled</option>
+              <option>Popravka zuba</option>
+              <option>Vađenje zuba</option>
+            </select>
+          </label>
+          <div class="row2">
+            <label>Datum<input name="datum" id="datum" type="date" required></label>
+            <label>Vreme
+              <select name="vreme" id="vreme">
+                <option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option>
+              </select>
+            </label>
+          </div>
+          <fieldset>
+            <legend>Podsetnik želim na</legend>
+            <div class="chips">
+              <label><input type="radio" name="podsetnik" value="Viber" checked><span>Viber</span></label>
+              <label><input type="radio" name="podsetnik" value="WhatsApp"><span>WhatsApp</span></label>
+              <label><input type="radio" name="podsetnik" value="SMS"><span>SMS</span></label>
+            </div>
+          </fieldset>
+          <label>Napomena (nije obavezno)<textarea name="napomena" placeholder="Npr. boli me zub sa leve strane"></textarea></label>
+          <button class="btn" type="submit">Pošalji zahtev za termin</button>
+          <p class="demo-note">Demo: podaci se ne šalju nigde.</p>
+        </form>
+        <div class="ok" id="ok" role="status" aria-live="polite">
+          <div class="tick"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0a1a33" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3>Hvala!</h3>
+          <p id="ok-txt">Ovo je primer. U pravom sistemu ordinacija odmah vidi zahtev, a vi dobijate potvrdu i podsetnik dan ranije.</p>
+          <p class="demo-note" style="margin-top:14px">Demo: podaci se ne šalju nigde.</p>
+          <button class="btn btn-line" type="button" id="again" style="margin-top:18px;color:var(--ink);border-color:#c7ced9">Zakaži još jedan termin</button>
+        </div>
+      </div>
+      <div class="phone-side">
+        <span class="eyebrow rv">Podsetnik</span>
+        <h3 class="rv">Dan pre termina, poruka stiže sama.</h3>
+        <p class="rv">Pacijent odgovori 1 za potvrdu ili 2 za promenu. Bez poziva sa recepcije i bez zaboravljenih termina.</p>
+        <div class="apps rv"><span>Viber</span><span>WhatsApp</span><span>SMS</span></div>
+        <div class="phone rv" id="phone" aria-label="Primer podsetnika na telefonu">
+          <div class="screen">
+            <div class="p-top"><span class="p-av">DP</span><div><b>DentalPro</b><small>Viber · poslovni nalog</small></div></div>
+            <div class="p-body">
+              <span class="msg m-day">Danas</span>
+              <div class="msg m-l">Poštovani, podsetnik: sutra u 17:00 imate termin u ordinaciji DentalPro, Kralja Milutina 48. Odgovorite 1 za potvrdu ili 2 za promenu termina.<time>10:02</time></div>
+              <div class="msg m-r">1<time>10:05</time></div>
+              <div class="msg m-l">Hvala, termin je potvrđen. Vidimo se sutra u 17:00.<time>10:05</time></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="kontakt" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="rv">Kontakt i<br><em>radno vreme.</em></h2>
+        <p class="rv rv-d1">Podaci sa Google profila ordinacije.</p>
+      </div>
+      <div class="contact">
+        <div class="c-box rv">
+          <h3>Radno vreme</h3>
+          <ul class="hours" id="hours">
+            <li data-d="1"><span>Ponedeljak</span><span>11:00–19:00</span></li>
+            <li data-d="2"><span>Utorak</span><span>11:00–19:00</span></li>
+            <li data-d="3"><span>Sreda</span><span>11:00–19:00</span></li>
+            <li data-d="4"><span>Četvrtak</span><span>11:00–19:00</span></li>
+            <li data-d="5"><span>Petak</span><span>11:00–19:00</span></li>
+            <li data-d="6" class="off"><span>Subota</span><span>Zatvoreno</span></li>
+            <li data-d="0" class="off"><span>Nedelja</span><span>Zatvoreno</span></li>
+          </ul>
+        </div>
+        <div class="c-box rv rv-d1">
+          <h3>Telefoni</h3>
+          <a class="big-link" href="tel:+381113616150">011 3616 150</a>
+          <a class="big-link" href="tel:+38163479063">063 479 063</a>
+          <p style="margin-top:12px"><a href="mailto:dentalpro.serbia@gmail.com">dentalpro.serbia@gmail.com</a></p>
+        </div>
+        <div class="c-box rv rv-d2">
+          <h3>Adresa</h3>
+          <p class="big-link" style="margin:0">Kralja Milutina 48</p>
+          <p>Beograd, kod Slavije</p>
+          <p style="margin-top:14px">★ 5,0 na Google-u · 39 recenzija</p>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Stomatolo%C5%A1ka+ordinacija+DentalPro+Kralja+Milutina+48+Beograd" target="_blank" rel="noopener">Otvori u Google mapama
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-name">Dental<b>Pro</b></div>
+    <p class="f-demo">Demo – izradio Rešeno</p>
+    <p>Stomatološka ordinacija DentalPro · Kralja Milutina 48, Beograd</p>
+    <p>Rešeno: tim od 5 inženjera i 2 grafička dizajnera, mali, ali efikasan, sa apetitom da raste.</p>
+    <p>Fotografije i logo pripadaju ordinaciji; korišćeni su samo za ovaj predlog.</p>
+  </div>
+</footer>
+
+<div class="mcta">
+  <a class="btn btn-line" href="tel:+381113616150">Pozovi</a>
+  <a class="btn btn-gold" href="#zakazivanje">Zakaži</a>
+</div>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  addEventListener('load', function(){ document.body.classList.add('loaded'); });
+
+  // reveal
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.15}) : null;
+  document.querySelectorAll('.rv').forEach(function(el){ io ? io.observe(el) : el.classList.add('in'); });
+
+  // phone messages
+  var ph = document.getElementById('phone');
+  if(io){ new IntersectionObserver(function(es,o){ es.forEach(function(e){ if(e.isIntersecting){ ph.classList.add('in-v'); o.disconnect(); } }); },{threshold:.4}).observe(ph); } else ph.classList.add('in-v');
+
+  // count-up
+  function countUp(el){
+    var to = +el.dataset.count, from = +(el.dataset.from||0), dec = +(el.dataset.dec||0), t0 = null, d = 1400;
+    if(reduce) return;
+    function step(t){ if(!t0) t0=t; var k=Math.min((t-t0)/d,1); k=1-Math.pow(1-k,3);
+      var v = from + (to-from)*k; el.textContent = dec ? v.toFixed(dec).replace('.',',') : Math.round(v);
+      if(k<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  if(io){ var co = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ countUp(e.target); co.unobserve(e.target); } }); },{threshold:.6});
+    document.querySelectorAll('[data-count]').forEach(function(el){ co.observe(el); }); }
+
+  // sticky stack
+  var cards = [].slice.call(document.querySelectorAll('.st-card'));
+  var ticking = false;
+  function stack(){
+    ticking = false;
+    var vh = innerHeight;
+    cards.forEach(function(c,i){
+      var n = cards[i+1]; if(!n){ c.style.setProperty('--p',0); return; }
+      var top = c.getBoundingClientRect().top, nt = n.getBoundingClientRect().top;
+      var p = 1 - (nt - top) / (vh * .75); p = Math.max(0, Math.min(1, p));
+      c.style.setProperty('--p', p.toFixed(3));
+    });
+  }
+  if(!reduce){ addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(stack); } }, {passive:true}); addEventListener('resize', stack); stack(); }
+
+  // services -> form
+  var sel = document.getElementById('usluga');
+  document.querySelectorAll('[data-svc]').forEach(function(li){
+    li.setAttribute('tabindex','0'); li.setAttribute('role','button');
+    function go(){ sel.value = li.dataset.svc; document.getElementById('zakazivanje').scrollIntoView({behavior: reduce?'auto':'smooth'}); }
+    li.addEventListener('click', go);
+    li.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } });
+  });
+
+  // today in hours
+  var d = new Date().getDay(); var li = document.querySelector('#hours [data-d="'+d+'"]'); if(li) li.classList.add('today');
+
+  // form (demo, sends nothing)
+  var f = document.getElementById('forma'), ok = document.getElementById('ok'), dt = document.getElementById('datum');
+  var t = new Date(); t.setDate(t.getDate()+1); while(t.getDay()===0||t.getDay()===6) t.setDate(t.getDate()+1);
+  var iso = function(x){ return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0'); };
+  dt.min = iso(new Date()); dt.value = iso(t);
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var fd = new FormData(f), ime = (fd.get('ime')||'').trim();
+    var p = fd.get('datum') ? fd.get('datum').split('-').reverse().join('.') + '.' : '';
+    document.getElementById('ok-txt').textContent = (ime ? ime + ', ' : '') + 'ovo je primer zahteva: ' + fd.get('usluga') + ', ' + p + ' u ' + fd.get('vreme') + '. U pravom sistemu ordinacija odmah vidi zahtev, a podsetnik stiže na ' + fd.get('podsetnik') + ' dan ranije.';
+    f.style.display = 'none'; ok.classList.add('show');
+  });
+  document.getElementById('again').addEventListener('click', function(){ f.reset(); dt.value = iso(t); ok.classList.remove('show'); f.style.display = ''; });
+})();
+</script>
+</body>
+</html>

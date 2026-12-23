@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tubić Zubić · stomatološka ordinacija, Voždovac (predlog redizajna)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat:wght@500;700&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f1e5;--paper:#fffaf2;--tan:#e9d6b4;--gold:#bf9440;--gold2:#d9b86a;--ink:#3c3a34;--sage:#4d5c55;--muted:#7a7266;--rose:#e9a99a;--r:22px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 "Bricolage Grotesque",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.demo{position:sticky;top:0;z-index:60;background:#2f2c27;color:#fff7e8;font:600 12.5px/1.35 system-ui,sans-serif;text-align:center;padding:8px 12px}
+.wrap{width:min(1120px,100% - 36px);margin-inline:auto}
+.hand{font-family:Caveat,cursive;font-weight:700}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo svg{width:58px;height:58px;flex:none}
+.logo span{display:flex;flex-direction:column;line-height:1}
+.logo b{font:400 30px/1 "Marck Script",cursive;color:var(--sage)}
+.logo small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 18px;font-weight:700;text-decoration:none;border:2px solid var(--ink);background:var(--paper);white-space:nowrap}
+.pill.dark{background:var(--ink);color:var(--paper)}
+.pill.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+/* hero */
+.hero{display:grid;gap:34px;padding:18px 0 64px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,11vw,5.4rem);line-height:.95;letter-spacing:-.035em;font-weight:800;margin:0}
+.hero h1 em{font-style:normal;position:relative;white-space:nowrap;color:var(--gold)}
+.hero h1 em svg{position:absolute;left:-4%;bottom:-.18em;width:108%;height:.35em;overflow:visible}
+.hero h1 em path{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.6s .5s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero p.lead{font-size:1.12rem;color:var(--muted);max-width:30em;margin:22px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.sticker{position:absolute;z-index:3;right:-6px;top:-22px;width:118px;height:118px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(9deg);box-shadow:0 10px 24px rgba(0,0,0,.18);animation:bob 5s ease-in-out infinite}
+.sticker b{font-size:2rem;line-height:1;display:block}
+.sticker small{font-size:.72rem;line-height:1.15;display:block;padding:0 10px}
+@keyframes bob{50%{transform:rotate(4deg) translateY(-6px)}}
+.stack{position:relative;padding:10px 6px 40px}
+.polaroid{background:#fff;padding:12px 12px 46px;box-shadow:0 18px 40px rgba(60,50,30,.18);border-radius:4px;position:relative}
+.polaroid img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:2px}
+.polaroid figcaption{position:absolute;left:14px;right:14px;bottom:8px;font:700 1.35rem/1 Caveat,cursive;color:var(--sage)}
+.p1{transform:rotate(-2.5deg)}
+.p2{position:absolute;width:46%;right:-4px;bottom:-26px;transform:rotate(6deg);padding:8px 8px 34px}
+.p2 figcaption{font-size:1.1rem;bottom:6px}
+.tape{position:absolute;width:88px;height:26px;background:rgba(233,214,180,.85);top:-12px;left:50%;transform:translateX(-50%) rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.note{position:absolute;left:4px;bottom:-30px;font:700 1.35rem Caveat,cursive;color:var(--gold);display:flex;align-items:center;gap:4px;transform:rotate(-4deg)}
+/* quote strip */
+.strip{background:var(--sage);color:#fff;padding:34px 0;position:relative;overflow:hidden}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.strip .sig{font:400 clamp(2rem,8vw,3.4rem)/1.05 "Marck Script",cursive;color:var(--gold2)}
+.strip p{margin:0;font-size:1.05rem;opacity:.9}
+.spark{position:absolute;color:var(--gold2);opacity:.75;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15;transform:scale(.7)}}
+/* sections */
+section{padding:72px 0}
+.kicker{font:700 1.5rem/1 Caveat,cursive;color:var(--gold);display:block;margin-bottom:6px}
+h2{font-size:clamp(2rem,7.5vw,3.4rem);line-height:1;letter-spacing:-.03em;margin:0 0 14px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 30px;max-width:36em}
+.svc{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:1fr}
+.svc li{background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);padding:18px 18px 18px 74px;position:relative;font-weight:700;font-size:1.08rem;min-height:74px;display:flex;align-items:center;transition:transform .25s,box-shadow .25s}
+.svc li:hover{transform:translateY(-3px) rotate(-.6deg);box-shadow:6px 6px 0 var(--tan)}
+.svc li svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:42px;height:42px}
+.svc li small{display:block;font:600 1.1rem/1 Caveat,cursive;color:var(--gold);margin-top:3px}
+.svc li > span{display:block}
+.src{font-size:.82rem;color:var(--muted);margin-top:16px}
+/* gallery */
+.gal{display:grid;gap:14px;grid-template-columns:1fr}
+.gal figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden;background:#ddd}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--paper);border-radius:999px;padding:6px 14px;font:700 1.2rem/1 Caveat,cursive;color:var(--sage)}
+.g1 img{aspect-ratio:4/3}.g2 img{aspect-ratio:4/3}.g3 img{aspect-ratio:3/2}
+/* booking */
+.book{background:var(--paper);border-radius:28px;padding:26px 18px;border:2px dashed var(--gold);position:relative}
+.book:before,.book:after{content:"";position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:var(--cream);transform:translateY(-50%)}
+.book:before{left:-15px}.book:after{right:-15px}
+.grid{display:grid;gap:14px}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:2px solid #d9c7a5;border-radius:14px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--gold2);outline-offset:1px;border-color:var(--gold)}
+.chan{display:flex;gap:8px;flex-wrap:wrap}
+.chan label{display:flex;align-items:center;gap:7px;border:2px solid #d9c7a5;border-radius:999px;padding:9px 14px;margin:0;font-weight:600;cursor:pointer;background:#fff}
+.chan input{width:auto;margin:0;accent-color:var(--gold)}
+.hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.send{width:100%;margin-top:18px;border:0;border-radius:999px;padding:17px;font:800 1.05rem "Bricolage Grotesque",sans-serif;background:var(--ink);color:#fff;cursor:pointer;transition:background .2s}
+.send:hover{background:var(--sage)}
+.demo-note{text-align:center;font-size:.85rem;color:var(--muted);margin:12px 0 0}
+#ok{text-align:center;padding:16px 0}
+#ok .tick{width:74px;height:74px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-size:2.2rem;margin:0 auto 12px}
+/* reminder */
+.rem{display:grid;gap:34px;align-items:center}
+.tabs{display:flex;gap:8px;margin:18px 0}
+.tabs button{font:700 .95rem "Bricolage Grotesque",sans-serif;border:2px solid var(--ink);background:transparent;border-radius:999px;padding:9px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.phone{width:min(310px,100%);margin:0 auto;background:#1f1d1a;border-radius:42px;padding:12px;box-shadow:0 30px 60px rgba(60,50,30,.25);transform:rotate(-3deg)}
+.screen{border-radius:32px;overflow:hidden;background:#ece5f7;min-height:430px;transition:background .3s}
+.phone.is-wa .screen{background:#e9e1d6}
+.bar{display:flex;align-items:center;gap:10px;padding:16px 14px 12px;background:#7360f2;color:#fff;transition:background .3s}
+.phone.is-wa .bar{background:#075e54}
+.av{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.bar b{display:block;font-size:.95rem}.bar small{opacity:.85;font-size:.72rem}
+.msgs{padding:16px 12px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:86%;background:#fff;border-radius:16px 16px 16px 4px;padding:10px 12px;font-size:.88rem;line-height:1.4;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.m.me{align-self:flex-end;background:#dcf8c6;border-radius:16px 16px 4px 16px}
+.m time{display:block;text-align:right;font-size:.66rem;color:#8a8a8a;margin-top:3px}
+.points{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.points li{display:flex;gap:12px;align-items:flex-start}
+.points li:before{content:"✦";color:var(--gold);font-size:1.2rem;line-height:1.3}
+/* info */
+.info{display:grid;gap:18px}
+.card{background:var(--paper);border-radius:var(--r);padding:24px 20px;border:2px solid var(--ink)}
+.hours{width:100%;border-collapse:collapse;font-size:1rem}
+.hours td{padding:9px 0;border-bottom:1.5px dashed #d9c7a5}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.is-today td{color:var(--gold)}
+.hours tr.is-today td:first-child:after{content:"  ← danas";font:700 1.1rem Caveat,cursive}
+#nowStatus{display:inline-block;margin:0 0 14px;border-radius:999px;padding:6px 14px;font-weight:700;font-size:.9rem;background:var(--tan)}
+#nowStatus.open{background:#dfe9d8;color:#2f5a2f}
+.big-tel{font-size:clamp(1.5rem,6vw,2rem);font-weight:800;text-decoration:none;display:inline-block;margin:4px 0 10px}
+.rating{display:flex;align-items:center;gap:12px;margin-top:14px}
+.rating b{font-size:2.6rem;line-height:1}
+.stars{color:var(--gold);letter-spacing:2px}
+/* footer */
+footer{background:#2f2c27;color:#e9dfcd;padding:48px 0 110px;font-size:.92rem}
+footer .tag{display:inline-block;background:var(--gold);color:#fff;font-weight:800;border-radius:999px;padding:5px 14px;margin-bottom:12px}
+footer p{margin:6px 0;max-width:44em}
+footer .fine{color:#bfb39d;font-size:.84rem}
+.dock{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;display:flex;gap:8px}
+.dock a{flex:1;text-align:center;border-radius:999px;padding:15px 10px;font-weight:800;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.dock .d1{background:var(--paper);border:2px solid var(--ink)}
+.dock .d2{background:var(--gold);color:#fff}
+[data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+[data-reveal].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-reveal]{opacity:1;transform:none}}
+@media(min-width:760px){
+  .hero{grid-template-columns:1.05fr .95fr;padding-top:30px}
+  .svc{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto}
+  .g1{grid-row:span 2}.g1 img{aspect-ratio:auto;height:100%}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .book{padding:40px}
+  .rem{grid-template-columns:1fr 1fr}
+  .info{grid-template-columns:1.1fr .9fr}
+  .dock{display:none}
+  footer{padding-bottom:48px}
+}
+@media(min-width:1000px){.svc{grid-template-columns:repeat(4,1fr)}.svc li{flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:76px 18px 18px;min-height:170px}.svc li svg{top:20px;left:18px;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Predlog redizajna koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div>
+
+<div class="wrap">
+<header class="top">
+  <a class="logo" href="#" aria-label="Tubić Zubić, stomatološka ordinacija">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="34" r="26" fill="none" stroke="#bf9440" stroke-width="2.4"/><path d="M47 12l1.6 3.6 3.9.4-3 2.6.9 3.8-3.4-2-3.4 2 .9-3.8-3-2.6 3.9-.4z" fill="#d9b86a"/><path d="M24 26c-3 0-5 2-5 6 0 5 2 7 3 12 .5 3 1 6 3 6s2-4 3-6c.6-1.4 1.6-2 4-2s3.4.6 4 2c1 2 1 6 3 6s2.5-3 3-6c1-5 3-7 3-12 0-4-2-6-5-6-2.4 0-3.4 1.2-5 1.2S26.4 26 24 26z" fill="none" stroke="#4d5c55" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    <span><b>Тубић Зубић</b><small>stomatološka ordinacija</small></span>
+  </a>
+  <a class="pill dark" href="tel:+381638807860">Pozovi</a>
+</header>
+
+<section class="hero" style="padding-top:8px">
+  <div data-reveal>
+    <span class="kicker">Ustanička 17, lokal 10 · Voždovac</span>
+    <h1>Vaš <em>porodični<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 3, 110 3, 197 11" fill="none" stroke="#e9a99a" stroke-width="5" stroke-linecap="round"/></svg></em> stomatolog.</h1>
+    <p class="lead">Ordinacija dr Jelene Tubić u Ustaničkoj 17, na Voždovcu, radi i subotom. Zakažite pregled online, a podsetnik vam stiže na Viber ili WhatsApp.</p>
+    <div class="cta"><a class="pill gold" href="#zakazi">Zakaži termin →</a><a class="pill" href="#usluge">Usluge</a></div>
+  </div>
+  <div class="stack" data-reveal>
+    <div class="sticker"><div><b>5,0</b><small>★★★★★<br>45 recenzija na Google-u</small></div></div>
+    <figure class="polaroid p1"><span class="tape"></span><img src="assets/recepcija.jpg" alt="Recepcija ordinacije Tubić Zubić: beli mermer, logo na staklu, zelena fotelja" width="1171" height="878"><figcaption>naša recepcija ✦</figcaption></figure>
+    <figure class="polaroid p2"><img src="assets/model-zuba.jpg" alt="Model zuba ispred loga ordinacije" width="905" height="622" loading="lazy"><figcaption>model vilice</figcaption></figure>
+  </div>
+</section>
+</div>
+
+<div class="strip">
+  <svg class="spark" style="left:6%;top:18%;width:18px" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z" fill="currentColor"/></svg>
+  <svg class="spark" style="right:8%;bottom:20%;width:24px;animation-delay:1.2s" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z" fill="currentColor"/></svg>
+  <div class="wrap" data-reveal><span class="sig">Др Јелена Тубић</span><p>„Ваш породични стоматолог” · natpis sa izloga ordinacije</p></div>
+</div>
+
+<section id="usluge">
+<div class="wrap">
+  <span class="kicker" data-reveal>šta radimo</span>
+  <h2 data-reveal>Usluge</h2>
+  <p class="sub" data-reveal>Oblasti koje ordinacija navodi na svom izlogu u Ustaničkoj, plus beljenje zuba iz njihovih objava.</p>
+  <ul class="svc">
+    <li data-reveal><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12c-4 0-7 3-7 8 0 7 3 9 4 16 .6 4 1.3 7 3.4 7s2.6-5 3.6-8c.7-2 2-2.6 3-2.6s2.3.6 3 2.6c1 3 1.5 8 3.6 8s2.8-3 3.4-7c1-7 4-9 4-16 0-5-3-8-7-8-3 0-4.6 1.6-7 1.6S20 12 17 12z" fill="#f8f1e5" stroke="#3c3a34" stroke-width="2.2"/><path d="M36 6l1.4 3.6L41 11l-3.6 1.4L36 16l-1.4-3.6L31 11l3.6-1.4z" fill="#bf9440"/></svg><span>Estetska stomatologija</span></li>
+    <li data-reveal><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12c-4 0-7 3-7 8 0 7 3 9 4 16 .6 4 1.3 7 3.4 7s2.6-5 3.6-8c.7-2 2-2.6 3-2.6s2.3.6 3 2.6c1 3 1.5 8 3.6 8s2.8-3 3.4-7c1-7 4-9 4-16 0-5-3-8-7-8-3 0-4.6 1.6-7 1.6S20 12 17 12z" fill="#f8f1e5" stroke="#3c3a34" stroke-width="2.2"/><path d="M24 18v16" stroke="#e9a99a" stroke-width="3" stroke-linecap="round"/></svg><span>Endodoncija <small>lečenje kanala</small></span></li>
+    <li data-reveal><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="16" width="32" height="18" rx="8" fill="#f8f1e5" stroke="#3c3a34" stroke-width="2.2"/><path d="M16 16v18M24 16v18M32 16v18" stroke="#3c3a34" stroke-width="1.6"/></svg><span>Stomatološka protetika</span></li>
+    <li data-reveal><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 36L34 14" stroke="#3c3a34" stroke-width="3" stroke-linecap="round"/><circle cx="36" cy="12" r="5" fill="#bf9440"/></svg><span>Oralna hirurgija</span></li>
+    <li data-reveal><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26c6-8 26-8 32 0" fill="none" stroke="#e9a99a" stroke-width="5" stroke-linecap="round"/><path d="M14 26v8M22 25v10M30 25v10M38 27v7" stroke="#3c3a34" stroke-width="2.4" stroke-linecap="round"/></svg><span>Parodontologija <small>zdrave desni</small></span></li>
+    <li data-reveal><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15" fill="#f8f1e5" stroke="#3c3a34" stroke-width="2.2"/><circle cx="19" cy="21" r="2" fill="#3c3a34"/><circle cx="29" cy="21" r="2" fill="#3c3a34"/><path d="M18 28c3 4 9 4 12 0" fill="none" stroke="#bf9440" stroke-width="2.6" stroke-linecap="round"/></svg><span>Dečija i preventivna stomatologija</span></li>
+    <li data-reveal><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24h32" stroke="#3c3a34" stroke-width="2.4"/><rect x="11" y="19" width="6" height="10" rx="2" fill="#f8f1e5" stroke="#3c3a34" stroke-width="2"/><rect x="21" y="19" width="6" height="10" rx="2" fill="#f8f1e5" stroke="#3c3a34" stroke-width="2"/><rect x="31" y="19" width="6" height="10" rx="2" fill="#f8f1e5" stroke="#3c3a34" stroke-width="2"/></svg><span>Ortodoncija</span></li>
+    <li data-reveal><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12c-4 0-7 3-7 8 0 7 3 9 4 16 .6 4 1.3 7 3.4 7s2.6-5 3.6-8c.7-2 2-2.6 3-2.6s2.3.6 3 2.6c1 3 1.5 8 3.6 8s2.8-3 3.4-7c1-7 4-9 4-16 0-5-3-8-7-8-3 0-4.6 1.6-7 1.6S20 12 17 12z" fill="#fff" stroke="#3c3a34" stroke-width="2.2"/><path d="M8 8l3 3M40 8l-3 3M24 3v4" stroke="#bf9440" stroke-width="2.4" stroke-linecap="round"/></svg><span>Beljenje zuba</span></li>
+  </ul>
+  <p class="src">Izvor: natpis na izlogu ordinacije (slika sa Google profila) i objave ordinacije o beljenju zuba.</p>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+  <span class="kicker" data-reveal>izbliza</span>
+  <h2 data-reveal>Ordinacija</h2>
+  <div class="gal">
+    <figure class="g1" data-reveal><img src="assets/izlog.jpg" alt="Izlog ordinacije u Ustaničkoj 17 sa spiskom usluga i logom" loading="lazy" width="830" height="620"><figcaption>izlog u Ustaničkoj</figcaption></figure>
+    <figure class="g2" data-reveal><img src="assets/ordinacija.jpg" alt="Dve stomatološke stolice odvojene matiranim staklom" loading="lazy" width="1268" height="844"><figcaption>dve radne stolice</figcaption></figure>
+    <figure class="g3" data-reveal><img src="assets/model-zuba.jpg" alt="Providni model vilice na mermernom pultu" loading="lazy" width="905" height="622"><figcaption>model za objašnjavanje</figcaption></figure>
+  </div>
+</div>
+</section>
+
+<section id="zakazi" style="padding-top:0">
+<div class="wrap">
+  <div class="book" data-reveal>
+    <form id="bookForm">
+      <span class="kicker">bez čekanja na telefonu</span>
+      <h2>Zakaži termin</h2>
+      <p class="sub">Izaberite uslugu i vreme; potvrda i podsetnik stižu na Viber ili WhatsApp.</p>
+      <div class="grid two">
+        <div><label for="f-name">Ime i prezime</label><input id="f-name" required autocomplete="name" placeholder="npr. Ana Petrović"></div>
+        <div><label for="f-phone">Telefon</label><input id="f-phone" type="tel" required autocomplete="tel" placeholder="06x xxx xxxx"></div>
+        <div><label for="f-svc">Usluga</label><select id="f-svc"><option>Pregled</option><option>Estetska stomatologija</option><option>Endodoncija</option><option>Stomatološka protetika</option><option>Oralna hirurgija</option><option>Parodontologija</option><option>Dečija i preventivna stomatologija</option><option>Ortodoncija</option><option>Beljenje zuba</option></select></div>
+        <div><label for="f-date">Datum</label><input id="f-date" type="date" required></div>
+        <div><label for="f-time">Vreme</label><select id="f-time"></select><div class="hint" id="f-hint"></div></div>
+        <div><label>Podsetnik želim na</label><div class="chan"><label><input type="radio" name="chan" value="Viber" checked> Viber</label><label><input type="radio" name="chan" value="WhatsApp"> WhatsApp</label><label><input type="radio" name="chan" value="SMS"> SMS</label></div></div>
+      </div>
+      <div style="margin-top:14px"><label for="f-note">Napomena</label><textarea id="f-note" rows="2" placeholder="npr. dolazim sa detetom, prvi pregled"></textarea></div>
+      <button class="send" type="submit">Pošalji zahtev za termin</button>
+      <p class="demo-note">Demo: podaci se ne šalju nigde.</p>
+    </form>
+    <div id="ok" hidden><div class="tick">✓</div><h2 id="okTitle">Hvala!</h2><p id="okText"></p><p class="demo-note">Ovo je primer. U pravom sistemu ordinacija odmah vidi termin u kalendaru.</p><button class="send" type="button" id="again">Zakaži još jedan termin</button></div>
+  </div>
+</div>
+</section>
+
+<section style="background:var(--tan)">
+<div class="wrap rem">
+  <div data-reveal>
+    <span class="kicker">dan pre termina</span>
+    <h2>Podsetnik stiže sam</h2>
+    <p class="sub" style="margin-bottom:10px">Pacijent dobije poruku i jednim odgovorom potvrdi ili promeni termin. Recepcija ne mora nikoga da zove.</p>
+    <ul class="points"><li>Viber, WhatsApp ili SMS, kako pacijent izabere.</li><li>Odgovor „1” potvrđuje, „2” traži drugi termin.</li><li>Važi i za kontrole dece i porodične termine.</li></ul>
+    <div class="tabs"><button type="button" data-chan-tab="viber" aria-pressed="true">Viber</button><button type="button" data-chan-tab="wa" aria-pressed="false">WhatsApp</button></div>
+  </div>
+  <div data-reveal>
+    <div class="phone" id="phone"><div class="screen">
+      <div class="bar"><span class="av"><svg viewBox="0 0 64 64" width="24" height="24" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="#bf9440" stroke-width="4"/><path d="M24 24c-3 0-5 2-5 6 0 5 2 7 3 12 .5 3 1 6 3 6s2-4 3-6c.6-1.4 1.6-2 4-2s3.4.6 4 2c1 2 1 6 3 6s2.5-3 3-6c1-5 3-7 3-12 0-4-2-6-5-6-2.4 0-3.4 1.2-5 1.2S26.4 24 24 24z" fill="#4d5c55"/></svg></span><span><b>Tubić Zubić</b><small><span id="chanName">Viber</span> · poslovni nalog</small></span></div>
+      <div class="msgs"><div class="m">Poštovani, podsetnik: sutra u 17:00 imate termin u ordinaciji Tubić Zubić, Ustanička 17.<br>Odgovorite <b>1</b> za potvrdu ili <b>2</b> za promenu termina.<time>10:02</time></div><div class="m me">1<time>10:04</time></div><div class="m">Hvala, vidimo se sutra! ✦<time>10:04</time></div></div>
+    </div></div>
+  </div>
+</div>
+</section>
+
+<section id="kontakt">
+<div class="wrap info">
+  <div class="card" data-reveal>
+    <span class="kicker">kad smo tu</span>
+    <h2>Radno vreme</h2>
+    <span id="nowStatus"></span>
+    <table class="hours">
+      <tr data-d="1"><td>Ponedeljak</td><td>13:00–20:00</td></tr>
+      <tr data-d="2"><td>Utorak</td><td>13:00–20:00</td></tr>
+      <tr data-d="3"><td>Sreda</td><td>13:00–20:00</td></tr>
+      <tr data-d="4"><td>Četvrtak</td><td>13:00–20:00</td></tr>
+      <tr data-d="5"><td>Petak</td><td>13:00–20:00</td></tr>
+      <tr data-d="6"><td>Subota</td><td>12:00–17:00</td></tr>
+      <tr data-d="0"><td>Nedelja</td><td>zatvoreno</td></tr>
+    </table>
+    <p class="src">Prema Google profilu ordinacije.</p>
+  </div>
+  <div class="card" data-reveal>
+    <span class="kicker">gde smo</span>
+    <h2>Kontakt</h2>
+    <p style="margin:0 0 6px">Ustanička 17, lokal 10<br>11010 Beograd (Voždovac)</p>
+    <a class="big-tel" href="tel:+381638807860">063 880 7860</a><br>
+    <a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Stomatolo%C5%A1ka%20ordinacija%20Tubi%C4%87%20Zubi%C4%87%20Ustani%C4%8Dka%2017&amp;query_place_id=ChIJVTxTImpxWkcRhtODSepA6YY" target="_blank" rel="noopener">Otvori u Google mapama ↗</a>
+    <div class="rating"><b>5,0</b><div><span class="stars">★★★★★</span><br><small>45 recenzija na Google-u</small></div></div>
+  </div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+  <span class="tag">Demo – izradio Rešeno</span>
+  <p><b>Stomatološka ordinacija Tubić Zubić</b> · Ustanička 17, lokal 10, Beograd</p>
+  <p>Rešeno: tim od 5 inženjera i 2 grafička dizajnera, mali, ali efikasan, sa apetitom da raste.</p>
+  <p class="fine">Fotografije i logo pripadaju ordinaciji; korišćeni su samo za ovaj predlog. Fotografije su sa Google profila ordinacije (objavila ordinacija). Logo u zaglavlju je crtež po uzoru na njihov znak.</p>
+</div>
+</footer>
+<nav class="dock" aria-label="Brze akcije"><a class="d1" href="tel:+381638807860">Pozovi</a><a class="d2" href="#zakazi">Zakaži</a></nav>
+<script>window.HOURS={1:[["13:00","20:00"]],2:[["13:00","20:00"]],3:[["13:00","20:00"]],4:[["13:00","20:00"]],5:[["13:00","20:00"]],6:[["12:00","17:00"]],0:[]};</script>
+<script>
+(function(){
+  var H = window.HOURS || {};
+  var DAYS = ['nedelja','ponedeljak','utorak','sreda','četvrtak','petak','subota'];
+  var DAYS_ACC = ['nedelju','ponedeljak','utorak','sredu','četvrtak','petak','subotu'];
+  function toMin(s){var p=s.split(':');return +p[0]*60+ +p[1];}
+  function fmt(m){var h=Math.floor(m/60),mm=m%60;return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm;}
+  function iso(d){var m=d.getMonth()+1,dd=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(dd<10?'0':'')+dd;}
+  function slots(day){var out=[];(H[day]||[]).forEach(function(r){for(var t=toMin(r[0]);t<=toMin(r[1])-30;t+=30){out.push(fmt(t));}});return out;}
+
+  /* danas u tabeli + status */
+  var now=new Date(), today=now.getDay();
+  document.querySelectorAll('[data-d]').forEach(function(el){ if(+el.getAttribute('data-d')===today){el.classList.add('is-today');} });
+  var st=document.getElementById('nowStatus');
+  if(st){
+    var mins=now.getHours()*60+now.getMinutes(), open=false, closeAt='';
+    (H[today]||[]).forEach(function(r){ if(mins>=toMin(r[0]) && mins<toMin(r[1])){open=true;closeAt=r[1];} });
+    if(open){ st.textContent='Sada je otvoreno · do '+closeAt; st.classList.add('open'); }
+    else{
+      var next='';
+      for(var i=0;i<8 && !next;i++){ var d=(today+i)%7; (H[d]||[]).some(function(r){ if(i>0 || toMin(r[0])>mins){ next=(i===0?'danas':(i===1?'sutra':DAYS[d]))+' u '+r[0]; return true;} return false; }); }
+      st.textContent='Sada je zatvoreno'+(next?' · otvaramo '+next:''); st.classList.add('closed');
+    }
+  }
+
+  /* formular: ništa se ne šalje */
+  var f=document.getElementById('bookForm');
+  if(f){
+    var dateIn=document.getElementById('f-date'), timeSel=document.getElementById('f-time'), hint=document.getElementById('f-hint');
+    var first=new Date(); first.setDate(first.getDate()+1);
+    for(var k=0;k<8 && !(H[first.getDay()]||[]).length;k++){ first.setDate(first.getDate()+1); }
+    dateIn.min=iso(new Date()); dateIn.value=iso(first);
+    function fill(){
+      var d=new Date(dateIn.value+'T12:00'); var s=slots(d.getDay());
+      timeSel.innerHTML='';
+      if(!s.length){ var o=document.createElement('option'); o.textContent='Tog dana ne radimo'; o.value=''; timeSel.appendChild(o); timeSel.disabled=true; if(hint){hint.textContent='Izabrani dan je neradan. Izaberite drugi datum.';} return; }
+      timeSel.disabled=false; if(hint){hint.textContent='Termini su u radnom vremenu ordinacije ('+DAYS[d.getDay()]+').';}
+      s.forEach(function(t){var o=document.createElement('option');o.textContent=t;o.value=t;timeSel.appendChild(o);});
+    }
+    dateIn.addEventListener('change',fill); fill();
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!timeSel.value){ dateIn.focus(); return; }
+      var name=(document.getElementById('f-name').value||'').trim().split(' ')[0];
+      var d=new Date(dateIn.value+'T12:00');
+      var chan=(f.querySelector('input[name=chan]:checked')||{}).value||'Viber';
+      document.getElementById('okTitle').textContent='Hvala'+(name?', '+name:'')+'!';
+      document.getElementById('okText').innerHTML='Zahtev za <b>'+document.getElementById('f-svc').value+'</b> za <b>'+DAYS_ACC[d.getDay()]+', '+d.getDate()+'. '+(d.getMonth()+1)+'.</b> u <b>'+timeSel.value+'</b> je zabeležen.<br>Potvrda i podsetnik dan ranije stižu na <b>'+chan+'</b>.';
+      f.hidden=true; var ok=document.getElementById('ok'); ok.hidden=false; ok.scrollIntoView({behavior:'smooth',block:'center'});
+    });
+    document.getElementById('again').addEventListener('click',function(){ f.reset(); dateIn.value=iso(first); fill(); document.getElementById('ok').hidden=true; f.hidden=false; });
+  }
+
+  /* podsetnik: Viber / WhatsApp */
+  var tabs=document.querySelectorAll('[data-chan-tab]'), phone=document.getElementById('phone');
+  tabs.forEach(function(b){ b.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-pressed','false');}); b.setAttribute('aria-pressed','true');
+    var wa=b.getAttribute('data-chan-tab')==='wa'; phone.classList.toggle('is-wa',wa);
+    document.getElementById('chanName').textContent=wa?'WhatsApp':'Viber';
+  });});
+
+  /* pojavljivanje pri skrolu */
+  var els=document.querySelectorAll('[data-reveal]');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){ if(en.isIntersecting){en.target.classList.add('in'); io.unobserve(en.target);} });},{threshold:.15});
+    els.forEach(function(el){io.observe(el);});
+  } else { els.forEach(function(el){el.classList.add('in');}); }
+})();
+</script>
+
+</body>
+</html>

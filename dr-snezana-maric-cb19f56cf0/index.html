@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Oftalmološka ordinacija dr Snežana Marić · Banovo brdo · predlog redizajna</title>
+<meta name="description" content="Predlog redizajna sajta za specijalističku oftalmološku ordinaciju dr Snežana Marić, Požeška 138a. Nije zvanični sajt ordinacije.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7fbfe;--white:#fff;--ink:#0a2540;--ink2:#36506b;--blue:#1559a8;--sky:#7cc4e4;--mist:#e6f1f9;--line:#d5e4ef;--f:"Urbanist",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.demo{position:sticky;top:0;z-index:70;background:var(--ink);color:#fff;font:600 12.5px/1.35 var(--f);text-align:center;padding:8px 14px;letter-spacing:.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 44px}}
+
+/* zaglavlje */
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.iris{width:42px;height:42px;flex:none}
+.brand b{display:block;font:800 17px/1.1 var(--f);letter-spacing:-.01em;white-space:nowrap}
+.brand small{display:block;font:500 11.5px/1.2 var(--f);color:var(--ink2);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none;position:relative}
+.top nav a::after{content:"";position:absolute;left:50%;bottom:-6px;width:5px;height:5px;border-radius:50%;background:var(--blue);transform:translateX(-50%) scale(0);transition:transform .25s}
+.top nav a:hover::after{transform:translateX(-50%) scale(1)}
+@media(min-width:900px){.top nav{display:flex}}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:13px 22px;font:700 15px var(--f);text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.pill.solid{background:var(--blue);border-color:var(--blue);color:#fff}
+.pill:hover{transform:translateY(-2px);background:var(--ink);border-color:var(--ink);color:#fff}
+.top .pill{display:none}@media(min-width:600px){.top .pill{display:inline-flex}}
+
+/* Snellen hero */
+.snellen{padding:24px 0 10px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 12px var(--f);letter-spacing:.22em;text-transform:uppercase;color:var(--blue)}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:currentColor}
+.chart{margin:22px auto 0;max-width:1000px}
+.ln{display:grid;grid-template-columns:30px 1fr 54px;align-items:center;gap:8px;opacity:0;transform:translateY(14px);filter:blur(10px);transition:opacity .9s,transform .9s,filter 1.2s}
+.chart.in .ln{opacity:1;transform:none;filter:blur(0)}
+.ln span{font:600 11px var(--f);color:#8aa3ba;letter-spacing:.04em}
+.ln span:first-child{text-align:left}.ln span:last-child{text-align:right}
+.ln b{font-weight:800;letter-spacing:.14em;line-height:1.02;white-space:nowrap;padding-left:.14em}
+.l1 b{font-size:clamp(4.6rem,21vw,13rem);letter-spacing:.02em;font-weight:900}
+.l2 b{font-size:clamp(2.6rem,11.5vw,7.4rem)}
+.l3 b{font-size:clamp(1.8rem,7.8vw,4.8rem)}
+.l4 b{font-size:clamp(1.25rem,5.2vw,3.1rem)}
+.l5 b{font-size:clamp(.95rem,3.4vw,1.9rem);letter-spacing:.3em}
+.l6 b{font-size:clamp(.78rem,2.3vw,1.2rem);letter-spacing:.38em;color:var(--blue)}
+.chart.in .l2{transition-delay:.12s}.chart.in .l3{transition-delay:.24s}.chart.in .l4{transition-delay:.36s}.chart.in .l5{transition-delay:.48s}.chart.in .l6{transition-delay:.6s}
+.l2 b span,.l1 b span{color:var(--blue);font:inherit;letter-spacing:inherit}
+.redline{height:2px;background:linear-gradient(90deg,transparent,#e05050 20%,#e05050 80%,transparent);margin:10px auto;max-width:720px;opacity:.65}
+.hero-sub{max-width:640px;margin:26px auto 0;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--ink2)}
+.hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-weight:600;font-size:15px}
+.rating i{font-style:normal;color:#f2a516;letter-spacing:2px}
+
+/* zenica koja se širi */
+.pupil{height:220vh;position:relative;margin-top:20px}
+.pupil-stick{position:sticky;top:34px;height:calc(100vh - 34px);display:grid;place-items:center;overflow:hidden}
+.pupil-img{position:absolute;inset:0;clip-path:circle(var(--r,22vmin) at 50% 50%);-webkit-clip-path:circle(var(--r,22vmin) at 50% 50%);will-change:clip-path}
+.pupil-img img{width:100%;height:100%;object-fit:cover;transform:scale(var(--s,1.25));transition:transform .1s linear}
+.pupil-ring{position:absolute;width:calc(var(--r,22vmin)*2 + 26px);height:calc(var(--r,22vmin)*2 + 26px);border-radius:50%;border:1.5px solid var(--sky);opacity:var(--o,1);pointer-events:none}
+.pupil-ring.r2{width:calc(var(--r,22vmin)*2 + 64px);height:calc(var(--r,22vmin)*2 + 64px);border-style:dashed;border-color:#b9d8ec}
+.pupil-cap{position:absolute;left:20px;right:20px;bottom:28px;display:flex;justify-content:space-between;align-items:flex-end;gap:14px;color:#fff;opacity:var(--co,0);transition:opacity .2s}
+.pupil-cap h2{font:800 clamp(1.8rem,5vw,3.6rem)/1 var(--f);margin:0;text-shadow:0 2px 30px rgba(0,0,0,.35);max-width:14ch}
+.pupil-cap p{margin:0;font-weight:600;font-size:14px;background:rgba(10,37,64,.55);backdrop-filter:blur(6px);padding:8px 14px;border-radius:999px}
+
+/* sekcije */
+.sec{padding:90px 0 20px}
+.kicker{font:700 12px var(--f);letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 14px}
+.h2{font:800 clamp(2.1rem,6vw,4.4rem)/1 var(--f);letter-spacing:-.025em;margin:0}
+.h2 em{font-style:italic;font-weight:300;color:var(--blue)}
+
+/* usluge */
+.svc{margin-top:36px;display:grid;gap:16px}
+@media(min-width:860px){.svc{grid-template-columns:1fr 1fr;gap:22px}}
+.card{position:relative;background:var(--white);border:1px solid var(--line);border-radius:28px;padding:30px 26px 26px;overflow:hidden;isolation:isolate}
+.card::before{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#0a2540 0 18%,var(--blue) 19% 38%,var(--sky) 39% 62%,var(--mist) 63%);z-index:-1;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.card:hover::before{transform:scale(1.25)}
+.card .n{font:800 13px var(--f);color:var(--blue);letter-spacing:.14em}
+.card h3{font:800 clamp(1.5rem,3.4vw,2.2rem)/1.08 var(--f);margin:60px 0 10px;max-width:14ch;letter-spacing:-.01em}
+.card p{margin:0 0 18px;color:var(--ink2);max-width:38ch}
+.card a{font-weight:700;color:var(--blue);text-decoration:none}
+
+/* galerija sočiva */
+.lenses{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:900px){.lenses{grid-template-columns:repeat(4,1fr);gap:22px}}
+.lens{margin:0;aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative;background:var(--mist);box-shadow:0 0 0 6px var(--white),0 0 0 7px var(--line)}
+.lens img{width:100%;height:100%;object-fit:cover;filter:blur(6px) saturate(.9);transform:scale(1.15);transition:filter .8s ease,transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.lens.in img{filter:blur(0);transform:scale(1)}
+.lens:hover img{transform:scale(1.08)}
+.lens figcaption{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);background:rgba(255,255,255,.9);color:var(--ink);font:700 11px var(--f);letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.lens.wide{grid-column:span 2;aspect-ratio:2/1;border-radius:999px}
+
+/* radno vreme */
+.hours{margin-top:36px;display:grid;gap:14px}
+@media(min-width:860px){.hours{grid-template-columns:1.2fr 1fr .8fr}}
+.hblk{border-radius:28px;padding:26px 24px;background:var(--white);border:1px solid var(--line)}
+.hblk.main{background:var(--blue);color:#fff;border-color:var(--blue)}
+.hblk.off{background:transparent;border-style:dashed}
+.hblk small{display:block;font:700 12px var(--f);letter-spacing:.18em;text-transform:uppercase;opacity:.8}
+.hblk b{display:block;font:800 clamp(2.6rem,7vw,4.6rem)/1 var(--f);letter-spacing:-.03em;margin-top:14px}
+.hblk span{display:block;margin-top:8px;font-weight:600}
+.hblk.today{box-shadow:0 0 0 3px var(--sky)}
+.status{margin-top:16px;display:inline-flex;align-items:center;gap:10px;font-weight:600;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:10px 16px}
+.status i{width:10px;height:10px;border-radius:50%;background:#c4ccd4}
+.status.open i{background:#2bb673;box-shadow:0 0 0 4px rgba(43,182,115,.18)}
+
+/* forma */
+.book{margin-top:36px;display:grid;gap:26px}
+@media(min-width:980px){.book{grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}}
+.fbox{background:var(--white);border:1px solid var(--line);border-radius:32px;padding:26px 20px}
+@media(min-width:700px){.fbox{padding:36px}}
+.g2{display:grid;gap:14px}
+@media(min-width:560px){.g2{grid-template-columns:1fr 1fr}}
+.fl{margin-bottom:14px}
+.fl label,.fl legend{display:block;font:700 13px var(--f);margin:0 0 6px 4px;padding:0}
+.fl input,.fl select,.fl textarea{width:100%;font:500 16px var(--f);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:18px;padding:14px 16px;-webkit-appearance:none;appearance:none}
+.fl select{background-image:radial-gradient(circle,var(--blue) 0 3px,transparent 4px);background-position:calc(100% - 16px) 50%;background-size:14px 14px;background-repeat:no-repeat;padding-right:40px}
+.fl textarea{min-height:84px;resize:vertical}
+.fl input:focus,.fl select:focus,.fl textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(21,89,168,.12)}
+fieldset.fl{border:0;padding:0;margin:0 0 14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips label{display:inline-flex;align-items:center;gap:8px;margin:0;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font:600 15px var(--f);cursor:pointer}
+.chips input{width:auto;accent-color:var(--blue);-webkit-appearance:auto;appearance:auto;margin:0}
+.chips label:has(input:checked){border-color:var(--blue);background:var(--mist)}
+.full{width:100%;margin-top:6px}
+.dn{font-size:13px;color:var(--ink2);text-align:center;margin:12px 0 0}
+.ok{display:none;text-align:center;padding:14px 0}
+.ok .eye{width:90px;height:90px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle,#0a2540 0 22%,var(--blue) 23% 46%,var(--sky) 47% 70%,var(--mist) 71%);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(.92)}}
+.ok h3{font:800 1.9rem var(--f);margin:0 0 8px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:16px}
+.steps b{display:block;font-weight:800}
+.steps i{width:44px;height:44px;border-radius:50%;background:var(--mist);display:grid;place-items:center;font:800 15px var(--f);font-style:normal;color:var(--blue)}
+
+/* telefon */
+.rem{margin-top:36px;display:grid;gap:30px;align-items:center}
+@media(min-width:900px){.rem{grid-template-columns:1fr 1fr}}
+.phone{max-width:300px;margin:0 auto;background:#0e1620;border-radius:44px;padding:10px;box-shadow:0 40px 80px -30px rgba(10,37,64,.55)}
+.scr{background:#ecf1f5;border-radius:35px;overflow:hidden}
+.pbar{display:flex;align-items:center;gap:10px;padding:16px 14px 12px;color:#fff;background:#7360f2;transition:background .35s}
+.pbar.wa{background:#128c7e}
+.pbar .av{width:34px;height:34px;border-radius:50%;flex:none;background:radial-gradient(circle,#0a2540 0 22%,var(--blue) 23% 46%,var(--sky) 47% 70%,#fff 71%)}
+.pbar b{display:block;font:700 14px var(--f)}.pbar small{font:500 11px var(--f);opacity:.85}
+.msgs{padding:16px 12px 22px;display:flex;flex-direction:column;gap:8px;min-height:250px}
+.m{max-width:86%;background:#fff;border-radius:18px 18px 18px 5px;padding:10px 12px;font:500 14px/1.4 var(--f);box-shadow:0 1px 1px rgba(0,0,0,.06);opacity:0;transform:translateY(8px) scale(.98);transition:.5s}
+.m.me{align-self:flex-end;background:#dcf8c6;border-radius:18px 18px 5px 18px}
+.m time{display:block;text-align:right;font-size:10.5px;color:#7b8591}
+.phone.on .m{opacity:1;transform:none}.phone.on .m:nth-child(2){transition-delay:.8s}.phone.on .m:nth-child(3){transition-delay:1.5s}
+.tabs{display:flex;gap:6px;justify-content:center;margin-bottom:16px}
+.tabs button{font:700 14px var(--f);border:1.5px solid var(--line);background:var(--white);color:var(--ink);border-radius:999px;padding:9px 18px;cursor:pointer}
+.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.bul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.bul li{padding-left:30px;position:relative}
+.bul li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;border:4px solid var(--sky);background:var(--blue)}
+
+/* kontakt */
+.ct{margin-top:36px;display:grid;gap:14px}
+@media(min-width:900px){.ct{grid-template-columns:1.3fr 1fr}}
+.addr{border-radius:32px;background:var(--ink);color:#fff;padding:30px 26px;position:relative;overflow:hidden}
+.addr::after{content:"";position:absolute;right:-90px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:40px solid rgba(124,196,228,.18);box-shadow:0 0 0 40px rgba(124,196,228,.08)}
+.addr b{display:block;font:800 clamp(2.2rem,6vw,4rem)/1 var(--f);letter-spacing:-.02em}
+.addr span{display:block;margin-top:10px;opacity:.8}
+.addr a{display:inline-flex;margin-top:22px;color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid var(--sky);padding-bottom:3px;position:relative;z-index:1}
+.ctl{display:grid;gap:12px}
+.ctl a,.ctl div{display:block;background:var(--white);border:1px solid var(--line);border-radius:24px;padding:18px 20px;text-decoration:none}
+.ctl small{display:block;font:700 11.5px var(--f);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.ctl strong{display:block;font:800 1.35rem var(--f);margin-top:4px}
+
+footer{margin-top:90px;border-top:1px solid var(--line);padding:34px 0 120px;color:var(--ink2);font-size:15px}
+@media(min-width:900px){footer{padding-bottom:44px}}
+footer .tg{display:inline-block;background:var(--mist);color:var(--blue);font:800 12px var(--f);letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:6px 12px;margin-bottom:10px}
+footer p{margin:6px 0}footer .nm{font:800 1.2rem var(--f);color:var(--ink)}
+
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:8px;padding:6px;background:rgba(255,255,255,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;box-shadow:0 12px 30px -12px rgba(10,37,64,.35)}
+.dock a{flex:1;text-align:center;border-radius:999px;padding:13px 8px;font:800 15px var(--f);text-decoration:none;color:var(--ink)}
+.dock a.b{background:var(--blue);color:#fff}
+@media(min-width:900px){.dock{display:none}}
+
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv,.ln,.m{opacity:1!important;transform:none!important;filter:none!important}
+  .lens img{filter:none;transform:none}
+  .pupil{height:auto}.pupil-stick{position:relative;top:0;height:70vh}
+  .pupil-img{clip-path:none;-webkit-clip-path:none}.pupil-ring{display:none}.pupil-cap{opacity:1}
+}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Predlog redizajna koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div>
+
+<header class="wrap top">
+  <a class="brand" href="#top" aria-label="dr Snežana Marić, početak">
+    <svg class="iris" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#e6f1f9"/><circle cx="21" cy="21" r="14" fill="#7cc4e4"/><circle cx="21" cy="21" r="9.5" fill="#1559a8"/><circle cx="21" cy="21" r="5" fill="#0a2540"/><circle cx="24" cy="18" r="2" fill="#fff"/></svg>
+    <span><b>dr Snežana Marić</b><small>Specijalistička oftalmološka ordinacija</small></span>
+  </a>
+  <nav aria-label="Glavna navigacija"><a href="#usluge">Usluge</a><a href="#ordinacija">Ordinacija</a><a href="#vreme">Radno vreme</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="pill solid" href="#zakazi">Zakaži pregled</a>
+</header>
+
+<main id="top">
+  <section class="wrap snellen" aria-labelledby="h1">
+    <span class="eyebrow">Oftalmologija · Banovo brdo</span>
+    <h1 id="h1" class="chart" aria-label="Pregled oka na Banovom brdu, ordinacija dr Snežana Marić">
+      <span class="ln l1" aria-hidden="true"><span>1</span><b>O<span>K</span>O</b><span>6/60</span></span>
+      <span class="ln l2" aria-hidden="true"><span>2</span><b>PREGLED</b><span>6/36</span></span>
+      <span class="ln l3" aria-hidden="true"><span>3</span><b>BANOVO BRDO</b><span>6/24</span></span>
+      <span class="ln l4" aria-hidden="true"><span>4</span><b>POŽEŠKA 138A</b><span>6/18</span></span>
+      <span class="redline" aria-hidden="true"></span>
+      <span class="ln l5" aria-hidden="true"><span>5</span><b>DR SNEŽANA MARIĆ</b><span>6/9</span></span>
+      <span class="ln l6" aria-hidden="true"><span>6</span><b>ZAKAŽITE ONLINE</b><span>6/6</span></span>
+    </h1>
+    <p class="hero-sub rv">Specijalistička oftalmološka ordinacija dr Snežana Marić. Zatražite termin online, a potvrdu i podsetnik dobijate na Viber ili WhatsApp.</p>
+    <div class="hero-cta rv"><a class="pill solid" href="#zakazi">Zakaži pregled</a><a class="pill" href="tel:+381113540881">011 354 0881</a></div>
+    <div class="rating rv"><i aria-hidden="true">★★★★★</i> 5,0 · 41 recenzija na Google-u</div>
+  </section>
+
+  <section class="pupil" id="pupil" aria-label="Ordinacija">
+    <div class="pupil-stick">
+      <span class="pupil-ring r2" aria-hidden="true"></span>
+      <span class="pupil-ring" aria-hidden="true"></span>
+      <div class="pupil-img"><img id="pupil-img" src="assets/ordinacija-procep-lampa.jpg" alt="Ordinacija dr Snežane Marić: biomikroskop (procep lampa) kod prozora i radni sto sa instrumentima" width="866" height="1380"></div>
+      <div class="pupil-cap"><h2>Ordinacija na Požeškoj 138a</h2><p>Fotografija sa Google profila ordinacije</p></div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="usluge">
+    <p class="kicker rv">Usluge</p>
+    <h2 class="h2 rv">Pregled, <em>sa pažnjom</em><br>za svaki detalj.</h2>
+    <div class="svc">
+      <article class="card rv"><span class="n">01</span><h3>Specijalistički oftalmološki pregled</h3><p>Pregled kod specijaliste oftalmologije.</p><a href="#zakazi" data-usluga="Specijalistički oftalmološki pregled">Zakaži →</a></article>
+      <article class="card rv"><span class="n">02</span><h3>Detaljan pregled oka</h3><p>Pregled oka u ordinaciji, uz aparate za pregled koje vidite na fotografijama.</p><a href="#zakazi" data-usluga="Detaljan pregled oka">Zakaži →</a></article>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="ordinacija">
+    <p class="kicker rv">Ordinacija</p>
+    <h2 class="h2 rv">Fokus na <em>prostor</em>.</h2>
+    <div class="lenses" id="lenses">
+      <figure class="lens wide"><img src="assets/ordinacija-procep-lampa.jpg" alt="Ordinacija: aparat za pregled oka kod prozora" loading="lazy" width="866" height="1380" style="object-position:50% 62%"><figcaption>Ordinacija</figcaption></figure>
+      <figure class="lens"><img src="assets/detalj-biomikroskop.jpg" alt="Detalj: biomikroskop (procep lampa)" loading="lazy" width="800" height="800"><figcaption>Biomikroskop</figcaption></figure>
+      <figure class="lens"><img src="assets/detalj-instrumenti.jpg" alt="Detalj: radni sto sa instrumentima za pregled" loading="lazy" width="640" height="640"><figcaption>Instrumenti</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="vreme">
+    <p class="kicker rv">Radno vreme</p>
+    <h2 class="h2 rv">Kada smo <em>tu</em>.</h2>
+    <div class="hours">
+      <div class="hblk main rv" data-days="1,2,3"><small>Ponedeljak · utorak · sreda</small><b>11–19 h</b><span>poslepodnevni termini</span></div>
+      <div class="hblk rv" data-days="4,5"><small>Četvrtak · petak</small><b>9–15 h</b><span>prepodnevni termini</span></div>
+      <div class="hblk off rv" data-days="6,0"><small>Subota · nedelja</small><b>—</b><span>zatvoreno</span></div>
+    </div>
+    <div class="status rv" id="status"><i></i><span>Radno vreme prema Google profilu ordinacije</span></div>
+  </section>
+
+  <section class="wrap sec" id="zakazi">
+    <p class="kicker rv">Zakazivanje</p>
+    <h2 class="h2 rv">Zakaži <em>termin</em>.</h2>
+    <div class="book">
+      <div class="fbox rv">
+        <form id="forma" novalidate>
+          <div class="g2">
+            <div class="fl"><label for="ime">Ime i prezime</label><input id="ime" name="ime" autocomplete="name"></div>
+            <div class="fl"><label for="tel">Telefon</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel"></div>
+          </div>
+          <div class="fl"><label for="usluga">Usluga</label><select id="usluga" name="usluga"><option>Specijalistički oftalmološki pregled</option><option>Detaljan pregled oka</option></select></div>
+          <div class="g2">
+            <div class="fl"><label for="datum">Datum</label><input id="datum" name="datum" type="date"></div>
+            <div class="fl"><label for="vreme-sel">Vreme</label><select id="vreme-sel" name="vreme"></select></div>
+          </div>
+          <fieldset class="fl"><legend>Podsetnik želim na</legend>
+            <div class="chips">
+              <label><input type="radio" name="kanal" value="Viber" checked> Viber</label>
+              <label><input type="radio" name="kanal" value="WhatsApp"> WhatsApp</label>
+              <label><input type="radio" name="kanal" value="SMS"> SMS</label>
+            </div>
+          </fieldset>
+          <div class="fl"><label for="nap">Napomena (nije obavezno)</label><textarea id="nap" name="nap"></textarea></div>
+          <button class="pill solid full" type="submit">Pošalji zahtev za termin</button>
+          <p class="dn">Demo: podaci se ne šalju nigde.</p>
+        </form>
+        <div class="ok" id="ok" role="status" aria-live="polite">
+          <div class="eye" aria-hidden="true"></div>
+          <h3>Hvala!</h3>
+          <p id="ok-txt">Ovo je primer. U pravom sistemu ordinacija odmah vidi zahtev, a pacijent dobija potvrdu i podsetnik dan pre termina.</p>
+          <p class="dn">Demo: podaci se ne šalju nigde.</p>
+          <button class="pill" type="button" id="again">Novi zahtev</button>
+        </div>
+      </div>
+      <ol class="steps rv">
+        <li><i>1</i><div><b>Izaberete dan i sat</b>Ponuđeni su samo termini u radnom vremenu ordinacije.</div></li>
+        <li><i>2</i><div><b>Ordinacija potvrđuje</b>Potvrda stiže na Viber, WhatsApp ili SMS.</div></li>
+        <li><i>3</i><div><b>Podsetnik dan ranije</b>Odgovor „1” potvrđuje, „2” traži drugi termin.</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="podsetnik">
+    <p class="kicker rv">Podsetnik</p>
+    <h2 class="h2 rv">Termin, <em>jasno</em> i na vreme.</h2>
+    <div class="rem">
+      <div class="rv">
+        <div class="tabs" role="tablist" aria-label="Kanal poruke">
+          <button type="button" class="on" data-k="vb" role="tab" aria-selected="true">Viber</button>
+          <button type="button" data-k="wa" role="tab" aria-selected="false">WhatsApp</button>
+        </div>
+        <div class="phone" id="phone"><div class="scr">
+          <div class="pbar" id="pbar"><span class="av" aria-hidden="true"></span><div><b>Ordinacija dr Snežana Marić</b><small id="pk">Viber · poslovni nalog</small></div></div>
+          <div class="msgs">
+            <div class="m">Poštovani, podsetnik: sutra u 17:00 imate termin u ordinaciji dr Snežana Marić. Odgovorite 1 za potvrdu ili 2 za promenu termina.<time>10:02</time></div>
+            <div class="m me">1<time>10:05</time></div>
+            <div class="m">Hvala, termin je potvrđen. Vidimo se sutra.<time>10:05</time></div>
+          </div>
+        </div></div>
+      </div>
+      <div class="rv">
+        <p style="font-size:1.25rem;margin:0;color:var(--ink2)">Dan pre pregleda pacijent automatski dobija poruku. Jednim odgovorom potvrđuje dolazak ili traži drugi termin, bez poziva.</p>
+        <ul class="bul">
+          <li>Podsetnik ide sam, za svaki termin.</li>
+          <li>Viber, WhatsApp ili SMS, kako pacijent izabere.</li>
+          <li>Odgovor „2” otvara ponudu drugog termina.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="kontakt">
+    <p class="kicker rv">Kontakt</p>
+    <h2 class="h2 rv">Dođite <em>na pregled</em>.</h2>
+    <div class="ct">
+      <div class="addr rv"><b>Požeška 138a</b><span>Banovo brdo, Beograd 11030</span>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Specijalisti%C4%8Dka%20oftalmolo%C5%A1ka%20ordinacija%20dr%20Sne%C5%BEana%20Mari%C4%87%2C%20Po%C5%BEe%C5%A1ka%20138a%2C%20Beograd" target="_blank" rel="noopener">Otvori u Google mapama →</a></div>
+      <div class="ctl rv">
+        <a href="tel:+381113540881"><small>Telefon</small><strong>+381 11 354 0881</strong></a>
+        <div><small>Radno vreme</small><strong>Pon–sre 11–19 · Čet–pet 9–15</strong></div>
+        <div><small>Google</small><strong>★ 5,0 · 41 recenzija</strong></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span class="tg">Demo – izradio Rešeno</span>
+  <p class="nm">Specijalistička oftalmološka ordinacija dr Snežana Marić</p>
+  <p>Rešeno: tim od 5 inženjera i 2 grafička dizajnera, mali, ali efikasan, sa apetitom da raste.</p>
+  <p>Fotografije i logo pripadaju ordinaciji; korišćeni su samo za ovaj predlog.</p>
+  <p>Ocena, adresa, telefon i radno vreme su sa javnog Google profila ordinacije.</p>
+</footer>
+
+<nav class="dock" aria-label="Brze akcije"><a href="tel:+381113540881">Pozovi</a><a class="b" href="#zakazi">Zakaži</a></nav>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function obs(sel,cls,th){var els=document.querySelectorAll(sel);if(!('IntersectionObserver' in window)||reduce){els.forEach(function(e){e.classList.add(cls)});return}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add(cls);io.unobserve(e.target)}})},{threshold:th||.15});els.forEach(function(e){io.observe(e)})}
+  obs('.rv','in');obs('.lens','in',.35);
+  var ch=document.querySelector('.chart');setTimeout(function(){ch.classList.add('in')},120);
+
+  // zenica: krug se širi pri skrolu
+  var sec=document.getElementById('pupil'),st=sec.querySelector('.pupil-stick');
+  function upd(){
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight,tot=sec.offsetHeight-vh;
+    var p=Math.min(1,Math.max(0,-r.top/(tot||1)));
+    var maxR=Math.hypot(window.innerWidth,vh)/2+10,minR=Math.min(window.innerWidth,vh)*.22;
+    var e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+    st.style.setProperty('--r',(minR+(maxR-minR)*e)+'px');
+    st.style.setProperty('--s',(1.25-.25*e).toFixed(3));
+    st.style.setProperty('--o',(1-e).toFixed(3));
+    st.style.setProperty('--co',Math.max(0,(e-.7)/.3).toFixed(3));
+  }
+  if(!reduce){window.addEventListener('scroll',function(){requestAnimationFrame(upd)},{passive:true});window.addEventListener('resize',upd);upd()}
+
+  // danas
+  var now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+  document.querySelectorAll('.hblk').forEach(function(b){if(b.getAttribute('data-days').split(',').indexOf(String(d))>-1)b.classList.add('today')});
+  var open=(d>=1&&d<=3&&h>=11&&h<19)||((d===4||d===5)&&h>=9&&h<15);
+  var s=document.getElementById('status');if(open){s.classList.add('open');s.querySelector('span').textContent='Sada otvoreno'}else{s.querySelector('span').textContent='Sada zatvoreno, a zahtev za termin možete poslati odmah'}
+
+  // forma
+  var f=document.getElementById('forma'),ok=document.getElementById('ok'),di=document.getElementById('datum'),vs=document.getElementById('vreme-sel');
+  function pad(n){return n<10?'0'+n:n}function iso(x){return x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate())}
+  var tm=new Date();tm.setDate(tm.getDate()+1);while(tm.getDay()===0||tm.getDay()===6)tm.setDate(tm.getDate()+1);
+  di.min=iso(new Date());di.value=iso(tm);
+  function slots(){vs.innerHTML='';var wd=new Date(di.value+'T12:00').getDay(),a,b;
+    if(wd>=1&&wd<=3){a=11;b=19}else if(wd===4||wd===5){a=9;b=15}else{var o=document.createElement('option');o.textContent='Vikendom ordinacija ne radi';o.disabled=true;o.selected=true;vs.appendChild(o);return}
+    for(var t=a;t<b;t+=.5){var o2=document.createElement('option');o2.textContent=pad(Math.floor(t))+':'+(t%1?'30':'00');vs.appendChild(o2)}}
+  di.addEventListener('change',slots);slots();
+  document.querySelectorAll('[data-usluga]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('usluga').value=a.getAttribute('data-usluga')})});
+  f.addEventListener('submit',function(e){e.preventDefault();
+    var ime=f.ime.value.trim()||'Poštovani',k=f.querySelector('input[name=kanal]:checked').value;
+    document.getElementById('ok-txt').textContent=ime+', ovo je primer. U pravom sistemu ordinacija odmah vidi zahtev ('+f.usluga.value+', '+di.value.split('-').reverse().join('.')+'. u '+(vs.value||'')+'), a potvrda i podsetnik stižu na '+k+'.';
+    f.style.display='none';ok.style.display='block'});
+  document.getElementById('again').addEventListener('click',function(){f.reset();di.value=iso(tm);slots();ok.style.display='none';f.style.display='block'});
+
+  // telefon
+  var ph=document.getElementById('phone');
+  if('IntersectionObserver' in window){var po=new IntersectionObserver(function(es){if(es[0].isIntersecting){ph.classList.add('on');po.disconnect()}},{threshold:.4});po.observe(ph)}else ph.classList.add('on');
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-selected','false')});
+    b.classList.add('on');b.setAttribute('aria-selected','true');var wa=b.getAttribute('data-k')==='wa';
+    document.getElementById('pbar').classList.toggle('wa',wa);document.getElementById('pk').textContent=(wa?'WhatsApp':'Viber')+' · poslovni nalog'})});
+})();
+</script>
+</body>
+</html>

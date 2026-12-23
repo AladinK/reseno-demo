@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Internistička ordinacija dr Katarina Mitrović · predlog redizajna</title>
+<meta name="description" content="Predlog redizajna sajta Internističke ordinacije dr Katarina Mitrović, Vojvode Dobrnjca 8, kod Botaničke bašte.">
+<meta name="theme-color" content="#0f2a44">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0f2a44; --navy2:#16385a; --ink:#12263b; --mint:#dff4ec; --mint2:#bfe8d8; --mint3:#7fcfb2; --pulse:#24a582;
+  --paper:#f7fbf9; --line:rgba(15,42,68,.14); --muted:#4f6476; --bar:40px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.015em;line-height:1.08;margin:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--pulse)}
+
+/* demo traka */
+.demo{position:sticky;top:0;z-index:80;min-height:var(--bar);display:flex;align-items:center;justify-content:center;background:var(--navy);color:#e6f6ef;font-size:13px;font-weight:600;text-align:center;padding:8px 14px;line-height:1.3}
+@media(max-width:600px){:root{--bar:56px}.demo{font-size:12.5px}}
+
+/* header */
+.head{position:sticky;top:var(--bar);z-index:70;background:rgba(247,251,249,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:44px;height:28px;flex:none}
+.brand .n{font-family:"Source Serif 4",serif;font-weight:600;font-size:19px;line-height:1.1;display:block}
+.brand .s{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.nav{display:none;gap:26px;font-size:16px;font-weight:600}
+.nav a{text-decoration:none;color:var(--muted)}.nav a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;font-size:16px;border-radius:999px;padding:13px 22px;border:0;cursor:pointer;font-family:inherit;transition:transform .3s ease,background .3s ease,box-shadow .3s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 10px 24px -14px rgba(15,42,68,.8)}
+.btn-navy:hover{background:var(--navy2)}
+.btn-mint{background:var(--mint2);color:var(--navy)}
+.btn-ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.head .btn{padding:10px 18px;font-size:15px}
+@media(min-width:960px){.nav{display:flex}}
+
+/* vertikalna EKG linija kroz ceo sajt */
+.spine{position:fixed;left:max(8px,calc((100vw - 1160px)/2 - 44px));top:0;bottom:0;width:30px;z-index:1;pointer-events:none;opacity:.55}
+.spine svg{width:30px;height:100%;display:block}
+@media(max-width:1260px){.spine{display:none}}
+
+/* hero */
+.hero{position:relative;padding:44px 0 0;overflow:hidden}
+.hero .wrap{position:relative;z-index:2}
+.status{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 12px;font-size:15px;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;background:#c2ccd4;position:relative}
+.dot.on{background:var(--pulse)}
+.dot.on:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--pulse);animation:ping 2.2s ease-out infinite}
+@keyframes ping{from{transform:scale(.5);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.hero h1{font-size:clamp(42px,8.4vw,112px);margin:26px 0 22px;max-width:13ch;font-weight:600}
+.hero h1 em{font-style:italic;color:var(--pulse);font-weight:400}
+.lead{font-size:clamp(19px,2.2vw,23px);color:var(--muted);max-width:40ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:42px}
+.hero-meta div{background:#fff;padding:18px 20px}
+.hero-meta .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hero-meta .v{font-family:"Source Serif 4",serif;font-size:clamp(22px,3vw,30px);font-weight:600;line-height:1.2;margin-top:4px}
+.hero-meta .v small{font-family:"Source Sans 3",sans-serif;font-size:15px;color:var(--muted);font-weight:500}
+@media(min-width:760px){.hero-meta{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* EKG traka u hero-u */
+.ekg{position:relative;margin-top:48px;height:clamp(140px,22vw,230px);background:var(--navy);overflow:hidden}
+.ekg .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(127,207,178,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(127,207,178,.12) 1px,transparent 1px);background-size:24px 24px}
+.ekg svg{position:absolute;inset:0;width:100%;height:100%}
+.ekg .trace{fill:none;stroke:var(--mint3);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 5.5s cubic-bezier(.45,.05,.3,1) forwards .4s}
+.ekg .glow{fill:none;stroke:var(--mint3);stroke-width:9;opacity:.12;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 5.5s cubic-bezier(.45,.05,.3,1) forwards .4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ekg .lbl{position:absolute;left:20px;bottom:16px;color:var(--mint2);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;z-index:2}
+.ekg .bpm{position:absolute;right:20px;top:16px;color:#fff;font-family:"Source Serif 4",serif;font-size:clamp(20px,3vw,28px);z-index:2}
+.ekg .bpm span{color:var(--mint3)}
+
+/* sekcije */
+section{position:relative;z-index:2}
+.sec{padding:clamp(72px,10vw,130px) 0}
+.sec-head{display:grid;gap:18px;margin-bottom:clamp(36px,6vw,64px)}
+.sec-head h2{font-size:clamp(34px,5.6vw,68px);max-width:16ch}
+.sec-head p{color:var(--muted);max-width:52ch;margin:0;font-size:19px}
+
+/* pregledi */
+.exams{display:grid;gap:18px}
+.exam{position:relative;display:grid;gap:18px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(26px,4vw,46px);overflow:hidden;transition:border-color .4s ease,box-shadow .4s ease}
+.exam:hover{border-color:var(--mint3);box-shadow:0 30px 60px -40px rgba(15,42,68,.45)}
+.exam .num{font-family:"Source Serif 4",serif;font-size:15px;color:var(--pulse);font-weight:600;letter-spacing:.08em}
+.exam h3{font-size:clamp(30px,4.6vw,52px)}
+.exam p{margin:0;color:var(--muted);max-width:46ch;font-size:19px}
+.exam .wave{height:70px;width:100%;display:block}
+.exam .wave path{fill:none;stroke:var(--navy);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.4s cubic-bezier(.45,.05,.3,1)}
+.exam.in .wave path{stroke-dashoffset:0}
+.exam .who{font-size:15px;color:var(--navy);font-weight:600;background:var(--mint);border-radius:999px;padding:6px 14px;justify-self:start}
+.exam .btn{justify-self:start}
+@media(min-width:900px){
+  .exam{grid-template-columns:110px 1fr 280px;align-items:center}
+  .exam .side{display:grid;gap:14px;justify-items:start}
+}
+
+/* ritam dana (radno vreme) */
+.rhythm{background:var(--navy);color:#eaf6f1;border-radius:clamp(28px,4vw,44px);padding:clamp(28px,5vw,60px);overflow:hidden}
+.rhythm h2{color:#fff}
+.rhythm .sec-head p{color:#b9cddb}
+.days{display:grid;gap:10px}
+.day{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:center}
+.day .d{font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#b9cddb}
+.track{position:relative;height:40px;border-radius:12px;background:rgba(255,255,255,.06);overflow:hidden}
+.blk{position:absolute;top:5px;bottom:5px;border-radius:9px;background:var(--mint3);color:var(--navy);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;white-space:nowrap;transform-origin:left center;transform:scaleX(0);transition:transform 1.4s cubic-bezier(.3,.7,.2,1)}
+.rhythm.in .blk{transform:scaleX(1)}
+.day.today .d{color:var(--mint3)}
+.day.today .track{outline:2px solid var(--mint3);outline-offset:2px}
+.closed{position:absolute;inset:0;display:flex;align-items:center;padding-left:14px;font-size:14px;color:#8fa6b8}
+.hours-scale{display:grid;grid-template-columns:56px 1fr;gap:14px;margin-top:6px}
+.hours-scale .sc{display:flex;justify-content:space-between;font-size:12px;color:#8fa6b8}
+.now-line{position:absolute;top:0;bottom:0;width:2px;background:#fff;opacity:.85}
+.rh-foot{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:30px;color:#b9cddb;font-size:16px}
+.rh-foot strong{color:#fff}
+
+/* zakazivanje */
+.book{display:grid;gap:34px}
+@media(min-width:980px){.book{grid-template-columns:1.15fr .85fr;align-items:start}}
+form.card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,40px);display:grid;gap:16px}
+.row2{display:grid;gap:16px}
+@media(min-width:620px){.row2{grid-template-columns:1fr 1fr}}
+label{display:grid;gap:7px;font-weight:600;font-size:15px;color:var(--navy)}
+input,select,textarea{font:inherit;font-size:17px;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;width:100%;min-width:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pulse);box-shadow:0 0 0 4px rgba(36,165,130,.15)}
+textarea{min-height:92px;resize:vertical}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+legend{font-weight:600;font-size:15px;color:var(--navy);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;font-weight:600}
+.chips input{width:auto;accent-color:var(--pulse)}
+.note{font-size:14px;color:var(--muted);margin:0}
+.ok{display:none;background:var(--mint);border:1px solid var(--mint3);border-radius:28px;padding:clamp(24px,4vw,40px)}
+.ok h3{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.ok.show{display:block}
+
+/* telefon */
+.phone-wrap{display:grid;justify-items:center;gap:20px}
+.phone{width:min(320px,100%);background:#0b1a2a;border-radius:44px;padding:12px;box-shadow:0 40px 80px -40px rgba(15,42,68,.7)}
+.screen{background:#e9eef2;border-radius:34px;overflow:hidden;min-height:470px;display:flex;flex-direction:column}
+.p-top{background:#7360f2;color:#fff;padding:20px 18px 14px;display:flex;align-items:center;gap:12px}
+.p-top.wa{background:#075e54}
+.av{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.av svg{width:26px;height:16px}
+.p-top b{display:block;font-size:15px;line-height:1.2}
+.p-top small{font-size:12px;opacity:.85}
+.msgs{padding:16px 14px;display:grid;gap:10px;align-content:start;flex:1}
+.bub{background:#fff;border-radius:16px 16px 16px 4px;padding:11px 13px;font-size:14.5px;line-height:1.45;max-width:88%;box-shadow:0 1px 1px rgba(0,0,0,.06);opacity:0;transform:translateY(10px);transition:all .6s ease}
+.bub.me{justify-self:end;background:#dcf8c6;border-radius:16px 16px 4px 16px}
+.bub small{display:block;text-align:right;font-size:11px;color:#7a8a97;margin-top:4px}
+.phone.in .bub{opacity:1;transform:none}
+.phone.in .bub:nth-child(2){transition-delay:.9s}
+.phone.in .bub:nth-child(3){transition-delay:1.6s}
+.tabs{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px}
+.tabs button{font:inherit;font-weight:700;font-size:14px;border:0;background:transparent;border-radius:999px;padding:8px 16px;cursor:pointer;color:var(--muted)}
+.tabs button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.points{list-style:none;padding:0;margin:0;display:grid;gap:12px;max-width:380px}
+.points li{display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:17px;color:var(--muted)}
+.points svg{width:28px;height:18px;margin-top:4px}
+
+/* kontakt */
+.contact{display:grid;gap:18px}
+@media(min-width:900px){.contact{grid-template-columns:1.2fr 1fr}}
+.addr{background:var(--mint);border-radius:32px;padding:clamp(28px,5vw,56px);display:grid;gap:22px;align-content:start}
+.addr h2{font-size:clamp(36px,6vw,72px)}
+.addr .near{font-family:"Source Serif 4",serif;font-style:italic;font-size:clamp(20px,2.6vw,26px);color:var(--navy2)}
+.tels{display:grid;gap:12px}
+.tel{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 22px;text-decoration:none;transition:border-color .3s}
+.tel:hover{border-color:var(--pulse)}
+.tel .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tel .v{font-family:"Source Serif 4",serif;font-size:clamp(22px,3vw,30px);font-weight:600;color:var(--navy)}
+.tel svg{width:28px;height:28px;flex:none}
+.rating{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;display:flex;align-items:center;gap:18px}
+.rating .big{font-family:"Source Serif 4",serif;font-size:54px;line-height:1;font-weight:600;color:var(--navy)}
+.stars{color:#e8a92c;letter-spacing:2px;font-size:19px}
+
+/* footer */
+footer{background:var(--navy);color:#b9cddb;padding:60px 0 120px;margin-top:40px;position:relative;z-index:2}
+footer .wrap{display:grid;gap:22px}
+footer .fn{font-family:"Source Serif 4",serif;color:#fff;font-size:clamp(26px,4vw,40px)}
+footer p{margin:0;max-width:70ch;font-size:16px}
+footer .demo-tag{color:var(--mint3);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+footer svg{width:100%;height:40px}
+@media(min-width:900px){footer{padding-bottom:60px}}
+
+/* dno na telefonu */
+.dock{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:90;display:grid;grid-template-columns:1fr 1fr;gap:8px;background:rgba(15,42,68,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:8px;border-radius:22px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.dock a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:16px;text-decoration:none;font-weight:700;font-size:16px}
+.dock .c1{background:rgba(255,255,255,.1);color:#fff}
+.dock .c2{background:var(--mint3);color:var(--navy)}
+@media(min-width:900px){.dock{display:none}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+  .ekg .trace,.ekg .glow{stroke-dashoffset:0}
+  .exam .wave path{stroke-dashoffset:0}
+  .blk{transform:none}
+  .bub{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Predlog redizajna koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div>
+
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Internistička ordinacija dr Katarina Mitrović, početak">
+      <svg viewBox="0 0 44 28" aria-hidden="true"><path d="M1 16h11l3-6 4 14 5-22 4 14h15" fill="none" stroke="#24a582" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><span class="n">dr Katarina Mitrović</span><span class="s">Internistička ordinacija</span></span>
+    </a>
+    <nav class="nav" aria-label="Glavna navigacija">
+      <a href="#pregledi">Pregledi</a><a href="#radno-vreme">Radno vreme</a><a href="#zakazi">Zakazivanje</a><a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn btn-navy" href="#zakazi">Zakaži</a>
+  </div>
+</header>
+
+<div class="spine" aria-hidden="true">
+  <svg viewBox="0 0 30 1000" preserveAspectRatio="none"><path id="spinePath" d="M15 0V120l-8 14 8 10 9-60 6 90-15-10V330l-8 14 8 10 9-60 6 90-15-10V540l-8 14 8 10 9-60 6 90-15-10V750l-8 14 8 10 9-60 6 90-15-10V1000" fill="none" stroke="#24a582" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+</div>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <span class="status rv"><span class="dot" id="dot"></span><span id="statusText">Pon–pet 08–12 i 15–19</span></span>
+    <h1 class="rv">Srce, hormoni, <em>interna medicina.</em></h1>
+    <p class="lead rv">Internistički, kardiološki i endokrinološki pregledi u Vojvode Dobrnjca 8, kod Botaničke bašte. Termin zatražite online, potvrdu dobijate na Viber ili WhatsApp.</p>
+    <div class="cta rv">
+      <a class="btn btn-navy" href="#zakazi">Zakaži pregled</a>
+      <a class="btn btn-ghost" href="tel:+381113228624">011 322 8624</a>
+    </div>
+    <div class="hero-meta rv">
+      <div><div class="k">Google ocena</div><div class="v">4,8 <small>/ 39 recenzija</small></div></div>
+      <div><div class="k">Pregledi</div><div class="v">3 <small>vrste</small></div></div>
+      <div><div class="k">Pre podne</div><div class="v">08–12 <small>h</small></div></div>
+      <div><div class="k">Posle podne</div><div class="v">15–19 <small>h</small></div></div>
+    </div>
+  </div>
+  <div class="ekg" aria-hidden="true">
+    <div class="grid"></div>
+    <svg viewBox="0 0 1440 200" preserveAspectRatio="none">
+      <path class="glow" id="g1" d="M0 120H180l14-10 14 10h40l10 10 18-96 20 128 14-42h60l22-18 24 18H560l14-10 14 10h40l10 10 18-96 20 128 14-42h60l22-18 24 18H940l14-10 14 10h40l10 10 18-96 20 128 14-42h60l22-18 24 18H1440"/>
+      <path class="trace" id="t1" d="M0 120H180l14-10 14 10h40l10 10 18-96 20 128 14-42h60l22-18 24 18H560l14-10 14 10h40l10 10 18-96 20 128 14-42h60l22-18 24 18H940l14-10 14 10h40l10 10 18-96 20 128 14-42h60l22-18 24 18H1440"/>
+    </svg>
+    <div class="lbl">Internistička ordinacija · Beograd</div>
+    <div class="bpm">Vojvode Dobrnjca <span>8</span></div>
+  </div>
+</section>
+
+<section class="sec" id="pregledi">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Pregledi</span>
+      <h2>Tri vrste pregleda, jasno odvojene.</h2>
+      <p>Izaberite pregled i zatražite termin. Ordinacija vas zove ili vam piše radi potvrde.</p>
+    </div>
+    <div class="exams">
+      <article class="exam rv">
+        <div class="num">01</div>
+        <div>
+          <h3>Kardiološki pregled</h3>
+          <svg class="wave" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40h150l10-8 10 8h30l8 8 14-44 16 58 10-22h50l16-12 18 12h268"/></svg>
+          <p>Pregled srca i krvnog pritiska kod lekara. Ponesite prethodne nalaze i spisak terapije koju koristite.</p>
+        </div>
+        <div class="side"><span class="who">dr Mitrović</span><a class="btn btn-navy" href="#zakazi" data-svc="Kardiološki pregled">Zakaži ovaj pregled</a></div>
+      </article>
+      <article class="exam rv">
+        <div class="num">02</div>
+        <div>
+          <h3>Endokrinološki pregled</h3>
+          <svg class="wave" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36c50 0 60-26 110-26s60 52 110 52 60-52 110-52 60 52 110 52 60-26 160-26"/></svg>
+          <p>Pregled za hormone i metabolizam, na primer štitnu žlezdu. Ponesite prethodne nalaze i terapiju.</p>
+        </div>
+        <div class="side"><a class="btn btn-navy" href="#zakazi" data-svc="Endokrinološki pregled">Zakaži ovaj pregled</a></div>
+      </article>
+      <article class="exam rv">
+        <div class="num">03</div>
+        <div>
+          <h3>Internistički pregled</h3>
+          <svg class="wave" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36h120c20 0 20-20 40-20s20 40 40 40 20-20 40-20h360"/></svg>
+          <p>Opšti pregled kod interniste. Ponesite prethodne nalaze i spisak lekova koje koristite.</p>
+        </div>
+        <div class="side"><a class="btn btn-navy" href="#zakazi" data-svc="Internistički pregled">Zakaži ovaj pregled</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="radno-vreme" style="padding-top:0">
+  <div class="wrap">
+    <div class="rhythm rv" id="rhythm">
+      <div class="sec-head">
+        <span class="eyebrow" style="color:var(--mint3)">Radno vreme</span>
+        <h2>Ritam nedelje.</h2>
+        <p>Dve smene svakog radnog dana: pre podne i posle podne. Vikendom je ordinacija zatvorena.</p>
+      </div>
+      <div class="days" id="days"></div>
+      <div class="hours-scale" aria-hidden="true"><span></span><div class="sc"><span>07</span><span>10</span><span>13</span><span>16</span><span>20</span></div></div>
+      <div class="rh-foot">
+        <span><strong>Pon–pet</strong> 08:00–12:00 i 15:00–19:00</span>
+        <span><strong>Sub–ned</strong> zatvoreno</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="zakazi" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Zakaži termin</span>
+      <h2>Termin za minut, bez čekanja na liniji.</h2>
+      <p>Izaberite pregled, dan i vreme u okviru radnog vremena. Dan pre termina stiže podsetnik.</p>
+    </div>
+    <div class="book">
+      <div>
+        <form class="card rv" id="form" novalidate>
+          <div class="row2">
+            <label>Ime i prezime<input name="ime" autocomplete="name" required placeholder="Vaše ime"></label>
+            <label>Broj telefona<input name="tel" type="tel" autocomplete="tel" required placeholder="06x xxx xxxx"></label>
+          </div>
+          <label>Pregled
+            <select name="usluga" id="usluga">
+              <option>Kardiološki pregled</option>
+              <option>Endokrinološki pregled</option>
+              <option>Internistički pregled</option>
+            </select>
+          </label>
+          <div class="row2">
+            <label>Datum<input type="date" name="datum" id="datum" required></label>
+            <label>Vreme
+              <select name="vreme">
+                <optgroup label="Pre podne">
+                  <option>08:00</option><option>08:30</option><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option>
+                </optgroup>
+                <optgroup label="Posle podne">
+                  <option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option>
+                </optgroup>
+              </select>
+            </label>
+          </div>
+          <fieldset>
+            <legend>Podsetnik želim na</legend>
+            <div class="chips">
+              <label><input type="radio" name="podsetnik" value="Viber" checked> Viber</label>
+              <label><input type="radio" name="podsetnik" value="WhatsApp"> WhatsApp</label>
+              <label><input type="radio" name="podsetnik" value="SMS"> SMS</label>
+            </div>
+          </fieldset>
+          <label>Napomena (nije obavezno)<textarea name="napomena" placeholder="Npr. kontrolni pregled, prvi dolazak…"></textarea></label>
+          <button class="btn btn-navy" type="submit" style="justify-self:start">Pošalji zahtev za termin</button>
+          <p class="note">Demo: podaci se ne šalju nigde.</p>
+        </form>
+        <div class="ok" id="ok" role="status" aria-live="polite">
+          <h3>Hvala, zahtev je primljen.</h3>
+          <p id="okText" style="margin:0 0 18px;color:var(--muted)">Ovo je primer. U pravom sistemu ordinacija odmah vidi termin u kalendaru, a vi dobijate potvrdu i podsetnik dan ranije.</p>
+          <button class="btn btn-ghost" type="button" id="again">Zakaži još jedan termin</button>
+        </div>
+      </div>
+
+      <div class="phone-wrap rv">
+        <div class="tabs" role="group" aria-label="Aplikacija za podsetnik">
+          <button type="button" aria-pressed="true" data-app="viber">Viber</button>
+          <button type="button" aria-pressed="false" data-app="wa">WhatsApp</button>
+        </div>
+        <div class="phone" id="phone">
+          <div class="screen">
+            <div class="p-top" id="ptop">
+              <div class="av"><svg viewBox="0 0 44 28" aria-hidden="true"><path d="M1 16h11l3-6 4 14 5-22 4 14h15" fill="none" stroke="#24a582" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div><b>dr Katarina Mitrović</b><small id="papp">Viber · poslovni nalog</small></div>
+            </div>
+            <div class="msgs">
+              <div class="bub">Poštovani, podsetnik: sutra u 17:00 imate termin u ordinaciji dr Katarina Mitrović. Odgovorite 1 za potvrdu ili 2 za promenu termina.<small>10:02</small></div>
+              <div class="bub me">1<small>10:05 ✓✓</small></div>
+              <div class="bub">Hvala, termin je potvrđen. Vidimo se sutra u 17:00, Vojvode Dobrnjca 8.<small>10:05</small></div>
+            </div>
+          </div>
+        </div>
+        <ul class="points">
+          <li><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M1 10h6l2-4 3 10 3-14 3 8h9" fill="none" stroke="#24a582" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Podsetnik ide automatski, dan pre termina.</li>
+          <li><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M1 10h6l2-4 3 10 3-14 3 8h9" fill="none" stroke="#24a582" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Odgovor „2” i pacijent dobija ponudu drugog termina.</li>
+          <li><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M1 10h6l2-4 3 10 3-14 3 8h9" fill="none" stroke="#24a582" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Za redovne kontrole: poruka kad dođe vreme za sledeći pregled.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="kontakt" style="padding-top:0">
+  <div class="wrap contact">
+    <div class="addr rv">
+      <span class="eyebrow">Adresa</span>
+      <h2>Vojvode Dobrnjca 8</h2>
+      <span class="near">Beograd 11000, kod Botaničke bašte</span>
+      <div class="cta">
+        <a class="btn btn-navy" href="https://www.google.com/maps/search/?api=1&amp;query=Internisti%C4%8Dka%20ordinacija%20dr%20Katarina%20Mitrovi%C4%87%2C%20Vojvode%20Dobrnjca%208%2C%20Beograd" rel="noopener">Otvori u Google mapama</a>
+      </div>
+    </div>
+    <div class="tels rv">
+      <a class="tel" href="tel:+381113228624"><span><span class="k">Fiksni telefon</span><br><span class="v">011 322 8624</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="#0f2a44" stroke-width="1.6" stroke-linejoin="round"/></svg></a>
+      <a class="tel" href="tel:+381638252164"><span><span class="k">Mobilni</span><br><span class="v">063 825 2164</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="#0f2a44" stroke-width="1.6" stroke-linejoin="round"/></svg></a>
+      <div class="rating">
+        <div class="big">4,8</div>
+        <div><div class="stars" aria-label="4,8 od 5">★★★★★</div><div style="color:var(--muted);font-size:16px">39 recenzija na Google-u</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg viewBox="0 0 1160 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24H500l8-6 8 6h20l6 6 10-26 12 34 8-14h40l12-8 14 8H1160" fill="none" stroke="#7fcfb2" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+    <span class="demo-tag">Demo – izradio Rešeno</span>
+    <div class="fn">Internistička ordinacija dr Katarina Mitrović</div>
+    <p>Vojvode Dobrnjca 8, Beograd 11000 · <a href="tel:+381113228624">011 322 8624</a> · <a href="tel:+381638252164">063 825 2164</a></p>
+    <p>Rešeno: tim od 5 inženjera i 2 grafička dizajnera, mali, ali efikasan, sa apetitom da raste.</p>
+    <p>Fotografije i logo pripadaju ordinaciji; korišćeni su samo za ovaj predlog.</p>
+    <p style="font-size:14px;color:#8fa6b8">Ocena, adresa, radno vreme i fiksni telefon su sa javnog Google profila ordinacije; vrste pregleda i mobilni telefon iz opisa ordinacije u imeniku 011info. Ordinacija na Google profilu nema fotografija, pa ih ni ovaj predlog ne koristi; EKG linije su grafički motiv.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Brze akcije">
+  <a class="c1" href="tel:+381113228624">Pozovi</a>
+  <a class="c2" href="#zakazi">Zakaži</a>
+</nav>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // dužine EKG putanja
+  ['t1','g1'].forEach(function(id){var p=document.getElementById(id); if(p){p.style.setProperty('--len', Math.ceil(p.getTotalLength()))}});
+
+  // reveal
+  var els = document.querySelectorAll('.rv,.exam,.rhythm,.phone');
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.18});
+    els.forEach(function(el){io.observe(el)});
+  } else { els.forEach(function(el){el.classList.add('in')}); }
+
+  // beogradsko vreme
+  function bg(){
+    var p = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Belgrade',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var o={}; p.forEach(function(x){o[x.type]=x.value});
+    var map={Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6,Sun:0};
+    return {d:map[o.weekday], m:(+o.hour%24)*60+(+o.minute)};
+  }
+  var now = bg();
+  var open = now.d>=1 && now.d<=5 && ((now.m>=480&&now.m<720)||(now.m>=900&&now.m<1140));
+  document.getElementById('dot').classList.toggle('on',open);
+  var st=document.getElementById('statusText');
+  if(open){ st.textContent = 'Sada otvoreno · do ' + (now.m<720?'12:00':'19:00'); }
+  else if(now.d>=1&&now.d<=5&&now.m>=720&&now.m<900){ st.textContent='Pauza · ponovo od 15:00'; }
+  else { st.textContent='Sada zatvoreno · pon–pet 08–12 i 15–19'; }
+
+  // ritam nedelje
+  var names=['Pon','Uto','Sre','Čet','Pet','Sub','Ned'], start=7*60, span=13*60, host=document.getElementById('days');
+  function pct(m){return ((m-start)/span*100).toFixed(2)+'%'}
+  names.forEach(function(n,i){
+    var dnum=(i+1)%7, row=document.createElement('div'); row.className='day'+(dnum===now.d?' today':'');
+    var t='<span class="d">'+n+'</span><div class="track">';
+    if(i<5){
+      t+='<span class="blk" style="left:'+pct(480)+';width:calc('+pct(720)+' - '+pct(480)+');transition-delay:'+(i*.12)+'s">08–12</span>';
+      t+='<span class="blk" style="left:'+pct(900)+';width:calc('+pct(1140)+' - '+pct(900)+');transition-delay:'+(i*.12+.3)+'s">15–19</span>';
+    } else { t+='<span class="closed">zatvoreno</span>'; }
+    if(dnum===now.d && now.m>=start && now.m<=start+span){ t+='<span class="now-line" style="left:'+pct(now.m)+'" title="sada"></span>'; }
+    row.innerHTML=t+'</div>'; host.appendChild(row);
+  });
+
+  // vertikalna linija prati skrol
+  var sp=document.getElementById('spinePath');
+  if(sp && !reduce){
+    var L=sp.getTotalLength(); sp.style.strokeDasharray=L; sp.style.strokeDashoffset=L;
+    var onS=function(){var h=document.documentElement; var r=h.scrollTop/(h.scrollHeight-h.clientHeight||1); sp.style.strokeDashoffset=L*(1-Math.min(1,r*1.05+.04));};
+    window.addEventListener('scroll',onS,{passive:true}); onS();
+  }
+
+  // izbor pregleda iz kartice
+  document.querySelectorAll('[data-svc]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('usluga').value=a.getAttribute('data-svc')})});
+
+  // datum: najraniji sutra
+  var dt=document.getElementById('datum'), t=new Date(); t.setDate(t.getDate()+1); dt.min=t.toISOString().slice(0,10);
+
+  // formular: ništa se ne šalje
+  var f=document.getElementById('form'), ok=document.getElementById('ok');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f);
+    document.getElementById('okText').textContent='Ovo je primer: '+d.get('usluga')+(d.get('datum')?', '+d.get('datum').split('-').reverse().join('.')+'.':'')+' u '+d.get('vreme')+', podsetnik preko: '+d.get('podsetnik')+'. U pravom sistemu ordinacija odmah vidi termin u kalendaru, a pacijent dobija potvrdu i podsetnik dan ranije.';
+    f.style.display='none'; ok.classList.add('show');
+  });
+  document.getElementById('again').addEventListener('click',function(){f.reset();ok.classList.remove('show');f.style.display='';});
+
+  // Viber / WhatsApp
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');
+    var wa=b.getAttribute('data-app')==='wa';
+    document.getElementById('ptop').classList.toggle('wa',wa);
+    document.getElementById('papp').textContent=wa?'WhatsApp · poslovni nalog':'Viber · poslovni nalog';
+  })});
+})();
+</script>
+</body>
+</html>
