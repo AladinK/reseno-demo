@@ -10,8 +10,9 @@ permissions:
 jobs:
   card:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Napravi karticu na boardu
         env:
           BOARD_KEY: ${{ secrets.RESENO_BOARD_KEY }}

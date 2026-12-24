@@ -12,7 +12,8 @@ fi
 
 call() { curl -sS --fail-with-body -m 30 -H "Authorization: Bearer $BOARD_KEY" "$@"; }
 
-board=$(call "$API/board")
+# Ponavlja samo čitanje; upis se ne ponavlja da ne bi nastale duple kartice.
+board=$(call --retry 4 --retry-all-errors "$API/board")
 # Nalazi kolonu po imenu, gde god da je u odgovoru.
 list_id=$(jq -r --arg n "$BOARD_LIST" '
   [.. | objects | select(has("id"))
