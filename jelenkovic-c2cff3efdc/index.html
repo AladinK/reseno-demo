@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Jelenković, stomatološka ordinacija, Edvarda Griga 7a, Resnik</title>
+<meta name="description" content="Stomatološka ordinacija Jelenković u Resniku: radno vreme pre i po podne, cenovnik i zakazivanje pregleda.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Linden+Hill&family=Commissioner:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}body,h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote,fieldset{margin:0;padding:0}ul,ol{list-style:none}fieldset{border:0;min-width:0}img,svg,picture{display:block;max-width:100%}img{height:auto}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit;border-radius:0}button{cursor:pointer;background:none;border:0;padding:0}h1,h2,h3{text-wrap:balance;font-weight:inherit}p{text-wrap:pretty}
+.baner{position:sticky;top:0;z-index:90;font-size:12.5px;line-height:1.35;text-align:center;padding:7px 14px;background:var(--baner-bg,#111);color:var(--baner-fg,#fff)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.polja{display:grid;gap:18px 20px;grid-template-columns:1fr 1fr}.polje{display:grid;gap:6px;min-width:0;align-content:start}.polje.siroko{grid-column:1/-1}.polje input,.polje select,.polje textarea{width:100%;min-width:0;appearance:none;-webkit-appearance:none}.polje textarea{resize:vertical;min-height:84px}
+.pods{display:flex;flex-wrap:wrap;gap:8px}.pods label{position:relative;cursor:pointer}.pods input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.pods span{display:block}
+.greska{font-size:13px;min-height:0}.greska:empty{display:none}
+.potvrda[hidden]{display:none}
+.tel-chat{display:grid;gap:10px;align-content:start}.tel-tabs{display:flex}.tel-odg{display:flex;gap:8px;flex-wrap:wrap}
+.dok{position:fixed;z-index:80;left:0;right:0;bottom:0;display:none;padding-bottom:env(safe-area-inset-bottom)}
+@media (max-width:760px){.dok{display:grid;grid-template-columns:1fr 1fr}body{padding-bottom:64px}}
+@media (max-width:480px){.polja{grid-template-columns:1fr}}
+:focus-visible{outline:3px solid var(--fokus,currentColor);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+[tabindex='-1']:focus{outline:none}
+
+:root{--krem:#f4ede0;--zid:#eeebe1;--mast:#1f2c26;--tiho:#58625a;--cem:#2b4035;--mesing:#7d5a1c;--zlato:#c39a4d;--nebo:#dfe6e5;--lin:rgba(31,44,38,.17);--e:cubic-bezier(.16,1,.3,1);--fokus:#7d5a1c;--baner-bg:#1f2c26;--baner-fg:#f1e9da;--rub:clamp(20px,4.6vw,76px)}
+body{background:var(--krem);color:var(--mast);font:400 17px/1.6 Commissioner,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.sl{font-family:'Linden Hill','Goudy Old Style',serif;font-weight:400;letter-spacing:-.018em;line-height:1}
+h2{font-size:clamp(2.7rem,5vw,5rem)}
+.dugme{display:inline-block;background:var(--cem);color:#f8f2e6;font-weight:500;font-size:16.5px;line-height:1;padding:19px 30px;border-radius:4px;text-decoration:none;transition:background-color .35s}
+.dugme:hover{background:#1c2d25}
+.dugme.tanko{background:none;color:inherit;box-shadow:inset 0 0 0 1px currentColor}.dugme.tanko:hover{background:rgba(31,44,38,.07)}
+.js [data-r]{opacity:0;transform:translateY(20px);transition:opacity 1.2s var(--e),transform 1.4s var(--e)}.js [data-r].vidi{opacity:1;transform:none}
+
+/* JUTRO */
+.jutro{position:relative;height:calc(100svh - 32px);min-height:640px;max-height:1180px;overflow:hidden;isolation:isolate}
+.scena{position:absolute;z-index:-2;inset:0;background:url(assets/jutro.webp) 60% 72%/cover no-repeat}
+.zora{position:absolute;z-index:-1;inset:0;background:#b9c9d2;opacity:0;mix-blend-mode:multiply;animation:svice 3.4s .1s var(--e) both}
+@keyframes svice{from{opacity:.72}to{opacity:0}}
+.vrh{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:26px var(--rub)}
+.vrh img{width:clamp(178px,15vw,226px);height:auto}
+.vrh nav{display:flex;font-size:16px;font-weight:500}.vrh nav a+a{margin-left:clamp(20px,2.6vw,38px)}
+.vrh nav a{text-decoration:none;white-space:nowrap;padding:6px 0;background:linear-gradient(var(--zlato),var(--zlato)) 0 100%/0 1.5px no-repeat;transition:background-size .5s var(--e)}
+.vrh nav a:hover{background-size:100% 1.5px}
+.uvod{position:absolute;left:var(--rub);bottom:clamp(110px,18.5vh,220px);width:min(35vw,560px)}
+.uvod h1{font-size:clamp(3.6rem,8vw,9.2rem);line-height:1.0;margin-left:-.02em}
+.uvod h1 span{display:block}.uvod h1 span:first-child{padding-left:.06em;margin-bottom:.02em}
+.uvod p{margin:clamp(22px,3.4vh,36px) 0 clamp(24px,3.4vh,34px);max-width:31ch;font-size:clamp(17px,1.25vw,19px)}
+@keyframes dize{from{opacity:0;transform:translateY(.24em)}to{opacity:1;transform:none}}
+.uvod h1 span,.uvod p,.uvod .red{animation:dize 1.6s .25s var(--e) both}.uvod h1 span:nth-child(2){animation-delay:.38s}.uvod h1 span:nth-child(3){animation-delay:.51s}.uvod p{animation-delay:.7s}.uvod .red{animation-delay:.84s}
+
+/* DAN */
+.dan{padding:clamp(90px,11vw,170px) var(--rub) clamp(80px,9vw,140px);background:linear-gradient(#cfc3b0 0,#e9dfce 90px,var(--krem) 300px)}
+.dan .gl{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(50px,6vw,90px)}
+.dan .gl h2{flex:none;white-space:nowrap}.dan .gl p{max-width:33ch;color:var(--tiho)}
+.red-dana{position:relative;padding-top:clamp(150px,14.4vw,222px)}
+.red-dana .osa{position:relative;height:1px;background:var(--lin)}
+.koji{position:absolute;white-space:nowrap;top:0;left:0;font-size:clamp(1.4rem,1.9vw,1.75rem)}
+.deo{position:absolute;bottom:0;height:5px;background:var(--zlato);border-radius:3px;transform-origin:0 50%}
+.js .deo{transform:scaleX(0);transition:transform 1.7s var(--e)}.js .vidi .deo{transform:none}.js .vidi .deo+.deo{transition-delay:.35s}
+.cas{position:absolute;bottom:20px;white-space:nowrap}
+.cas b{display:block;font:400 clamp(3rem,7.2vw,7.6rem)/.86 'Linden Hill',serif;letter-spacing:-.03em}.cas i{font-style:normal;font-size:.5em;letter-spacing:0;padding:0 .2em;color:var(--mesing)}
+.cas small{display:block;font-size:16px;margin-bottom:12px;color:var(--tiho)}
+.pauza{position:absolute;top:14px;font-size:15px;color:var(--tiho)}
+.sada{position:absolute;bottom:-5px;width:15px;height:15px;margin-left:-7px;border-radius:50%;background:var(--krem);border:3px solid var(--cem);display:none}
+.sada.ima{display:block}
+.sub{margin-top:clamp(60px,6vw,96px)}.sub .cas b{font-size:clamp(2.2rem,4.2vw,4.4rem)}.sub.red-dana{padding-top:clamp(130px,11.4vw,172px)}
+.stat{margin-top:44px;font-weight:500}.stat small{font-size:15px;font-weight:400;color:var(--tiho)}
+
+/* ORDINACIJA */
+.ord{position:relative;overflow:hidden;background:var(--nebo);padding:clamp(100px,12vw,190px) var(--rub) clamp(100px,12vw,190px)}
+.ord .cemp{position:absolute;right:clamp(40px,10vw,170px);bottom:-13vw;width:clamp(230px,25vw,400px);height:auto}
+.ord .veliko{position:relative;text-wrap:balance;max-width:17.5em;width:62%;font-size:clamp(2rem,3.9vw,4rem);line-height:1.1}
+.ord .po{position:relative;display:flex;gap:clamp(30px,5vw,80px);width:62%;margin-top:clamp(46px,5.4vw,84px)}
+.ord .po p{flex:1;max-width:32ch}
+.ord .po strong{display:block;font:400 clamp(1.5rem,2vw,1.9rem)/1.15 'Linden Hill',serif;margin-bottom:10px}
+
+/* CENE */
+.cene{display:flex;gap:clamp(40px,8vw,130px);padding:clamp(90px,11vw,170px) var(--rub)}
+.cene .lev{flex:0 0 27%}.cene .lev div{position:sticky;top:90px}.cene .lev p{margin-top:24px;color:var(--tiho);max-width:30ch}
+.cene .des{flex:1;min-width:0}
+.gr{padding:0 0 clamp(38px,4vw,58px)}.gr h3{font-size:clamp(1.7rem,2.3vw,2.2rem);margin-bottom:14px;color:var(--mesing)}
+.gr li{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-top:1px solid var(--lin);font-size:18px}
+.gr li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums lining-nums;font-weight:500}
+.gr:last-child{padding-bottom:0}
+
+/* ZAKAZI */
+.zak{background:#e8e0d1;padding:clamp(90px,11vw,170px) var(--rub)}
+.zak .in{display:flex;gap:clamp(50px,9vw,150px);max-width:1320px;margin:0 auto;align-items:flex-start}
+.zak .fo{flex:1;min-width:0}.zak h2{margin-bottom:16px}.zak .fo>p{max-width:44ch;color:#4c564e;margin-bottom:44px}
+.polja{gap:24px 26px}
+.polje label,.polje legend{font-size:15px;font-weight:500;color:#4c564e;padding:0}
+.polje input:not([type=radio]),.polje select,.polje textarea{background:#fbf7ee;border:1px solid rgba(31,44,38,.2);border-radius:4px;padding:13px 16px;font-size:17px;min-height:54px;transition:border-color .3s,background-color .3s}
+.polje input:not([type=radio]):hover,.polje select:hover,.polje textarea:hover{border-color:rgba(31,44,38,.45)}
+.polje select{background:#fbf7ee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%237d5a1c' stroke-width='1.6'/%3E%3C/svg%3E") right 16px center no-repeat;padding-right:42px}
+[aria-invalid=true]{border-color:#a5352b!important}.greska{color:#96291f;font-weight:500;margin-top:16px}
+.pods{gap:0;margin-top:2px}.pods label+label{margin-left:-1px}.pods span{padding:14px 24px;border:1px solid rgba(31,44,38,.2);line-height:24px;background:#fbf7ee}.pods label:first-child span{border-radius:4px 0 0 4px}.pods label:last-child span{border-radius:0 4px 4px 0}
+.pods input:checked+span{background:var(--cem);border-color:var(--cem);color:#f8f2e6}.pods input:focus-visible+span{outline:3px solid var(--mesing);outline-offset:2px}
+.forma-dno{display:flex;align-items:center;gap:22px;margin-top:32px;flex-wrap:wrap}.demo-nap{font-size:14.5px;color:#4c564e}
+.potvrda{margin-top:32px;padding:32px;background:#fbf7ee;border-radius:6px;display:grid;gap:12px;justify-items:start}.potvrda h3{font-size:2.1rem}
+.tb{flex:0 0 320px;padding-top:10px}
+.telefon{background:#fdfaf3;border:7px solid var(--mast);border-radius:40px;overflow:hidden;min-height:500px;display:flex;flex-direction:column;box-shadow:-26px 34px 60px -22px rgba(60,58,48,.38)}
+.tel-vrh{background:#5f4bb0;color:#fff;padding:26px 20px 14px;display:grid;gap:12px;transition:background-color .4s}.tel-vrh b{font-weight:600}.telefon[data-app=WhatsApp] .tel-vrh{background:#0d5c50}
+.tel-tabs{gap:6px}.tel-tabs button{font-size:14px;font-weight:500;padding:7px 12px;border-radius:4px;opacity:.8}.tel-tabs [aria-pressed=true]{background:rgba(255,255,255,.2);opacity:1}
+.telefon>.tel-chat{padding:20px 14px 26px;flex:1}
+.bal{background:#eee7f7;padding:12px 14px;border-radius:14px 14px 14px 4px;font-size:15.5px;line-height:1.45;max-width:94%;overflow-wrap:anywhere}.bal.moj{justify-self:end;background:#dcd1f5;border-radius:14px 14px 4px 14px}.telefon[data-app=WhatsApp] .bal{background:#eeeade}.telefon[data-app=WhatsApp] .moj{background:#d8f1cc}
+.tel-odg button{background:#fff;padding:11px 14px;border-radius:4px;font-weight:500;font-size:15px;color:#4d3a9c;border:1px solid #c9bfe6}.telefon[data-app=WhatsApp] .tel-odg button{color:#0d5c50;border-color:#b5cfc3}
+.tb>p{margin-top:24px;font-size:15px;color:#4c564e}
+
+/* TABLA */
+.kon{padding:clamp(80px,10vw,150px) var(--rub) clamp(90px,11vw,170px);background:linear-gradient(200deg,#f7f0e2 20%,#ecebe3 60%,#dfe5e4)}
+.tabla{position:relative;max-width:1240px;margin:0 auto;background:url(assets/mesing.webp) center/100% 100% no-repeat;border-radius:3px;box-shadow:-3px 4px 5px rgba(80,72,55,.3),-26px 32px 50px -8px rgba(80,76,66,.36);padding:clamp(60px,7vw,106px) clamp(56px,8vw,124px) clamp(58px,6.4vw,96px);color:#2b2116;text-align:center}
+.tabla h2{font-size:clamp(3.6rem,10.4vw,10.2rem);letter-spacing:-.025em;line-height:.9}
+.tabla .iznad{font:400 clamp(1.3rem,2.3vw,2.1rem)/1.2 'Linden Hill',serif;margin-bottom:14px}
+.tabla hr{border:0;height:2px;background:#2b2116;width:min(62%,620px);margin:clamp(30px,3.6vw,52px) auto clamp(28px,3.2vw,46px)}
+.tabla .adr{font:400 clamp(1.5rem,2.7vw,2.5rem)/1.2 'Linden Hill',serif}
+.tabla .veze{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 40px;margin-top:26px;font-weight:500}
+.tabla a{text-underline-offset:5px;text-decoration-thickness:1px}.tabla a:hover{text-decoration-thickness:2px}
+.kon .isp{max-width:1240px;margin:clamp(40px,5vw,70px) auto 0;display:flex;gap:18px 60px;color:#4c564e}.kon .isp p{flex:1;max-width:44ch}
+footer{background:var(--cem);color:#d9dfd2;font-size:14.5px;line-height:1.55;padding:44px var(--rub) 50px}
+footer p{max-width:78ch}footer p+p{margin-top:8px}footer p:first-child{color:#f1e7cf;font-weight:500}
+.dok a{background:var(--cem);color:#f8f2e6;text-align:center;font-weight:500;text-decoration:none;padding:20px 0;line-height:24px}.dok a:first-child{background:#f4ede0;color:var(--mast);box-shadow:inset 0 1px 0 var(--lin)}
+
+@media (max-width:1180px){.vrh nav a:nth-child(2){display:none}.ord .veliko,.ord .po{width:70%}}
+@media (max-width:900px){
+.jutro{height:auto;max-height:none;min-height:0}
+.scena{position:relative;height:auto;inset:auto;margin-top:-90px;padding-top:159.2%;background:url(assets/jutro-telefon.webp) 50% 100%/100% auto no-repeat}
+.vrh{position:relative;z-index:2;padding:18px var(--rub);height:90px}.vrh nav a:not(:last-child){display:none}.vrh img{width:172px}
+.uvod{position:static;width:auto;background:#cdc1ae;padding:4px var(--rub) 44px}
+.uvod h1{position:absolute;top:98px;left:var(--rub);font-size:15.2vw;line-height:1.02;right:0}.uvod h1 span:nth-child(2),.uvod h1 span:nth-child(3){display:inline-block}
+.uvod p{margin:0 0 22px;max-width:36ch}
+.dan{background:linear-gradient(#cdc1ae 0,#e9dfce 90px,var(--krem) 260px);padding-top:70px}
+.dan .gl{display:block}.dan .gl p{margin-top:18px}
+.cas b{font-size:14.4vw}.cas small{font-size:15px;margin-bottom:8px}.red-dana{padding-top:150px}.sub .cas b{font-size:12vw}.sub.red-dana{padding-top:136px}.sub{margin-top:72px}
+.ord{padding-bottom:104vw}.ord .veliko,.ord .po{width:auto}.ord .po{display:block}.ord .po p+p{margin-top:28px}.ord .cemp{width:54vw;right:50%;margin-right:-27vw;bottom:-36vw}
+.cene{display:block}.cene .lev{margin-bottom:50px}.cene .lev div{position:static}.gr li{font-size:17px;gap:16px}
+.zak .in{display:block}.tb{max-width:320px;margin:70px auto 0}
+.kon{padding-left:14px;padding-right:14px}.tabla{background-image:url(assets/mesing-telefon.webp);padding:96px 22px 90px}.tabla h2{font-size:18.6vw}.tabla .veze{display:block;line-height:2.2}.tabla .veze span{display:block}.tabla .adr{font-size:1.7rem}
+.kon .isp{display:block;padding:0 6px}.kon .isp p+p{margin-top:14px}
+}
+@media (max-width:480px){.pods{display:flex}.pods label{flex:1}.pods span{padding:14px 0;text-align:center}}
+@media (prefers-reduced-motion:reduce){.zora{display:none}}
+</style>
+</head>
+<body>
+<div class="baner" role="note">Predlog redizajna koji je izradio Rešeno. Ovo nije zvanični sajt ordinacije.</div>
+<header class="jutro" id="vrh">
+<div class="vrh"><a href="#vrh"><img src="assets/logo.svg" width="318" height="74" alt="Jelenković"></a><nav aria-label="Glavni meni"><a href="#dan">Radno vreme</a><a href="#ordinacija">Ordinacija</a><a href="#cene">Cenovnik</a><a href="#kontakt">Gde smo</a><a href="tel:+381116548701">011 654 8701</a></nav></div>
+<div class="scena" role="img" aria-label="Crtež: vrata ordinacije u jutarnjem svetlu, dva čempresa u saksijama i mesingana tabla sa natpisom Jelenković"></div><div class="zora"></div>
+<div class="uvod"><h1><span>Jutro u</span> <span>Edvarda</span> <span>Griga.</span></h1>
+<p>Stomatološka ordinacija Jelenković u Resniku. Vrata se otvaraju u devet.</p><div class="red"><a class="dugme" href="#zakazi">Zakaži termin</a></div></div>
+</header>
+<main>
+<section class="dan" id="dan">
+<div class="gl"><h2>Pre podne i po podne</h2><p>Radimo dvokratno, pa stižete i pre posla i posle njega. Subotom samo pre podne, nedeljom odmaramo.</p></div>
+<div class="red-dana" data-r data-osa="1"><p class="koji sl">Ponedeljak do petak</p><div class="osa"><span class="deo" style="left:0;width:36.36%"></span><span class="deo" style="left:54.54%;width:45.46%"></span><span class="sada"></span>
+<div class="cas" style="left:0"><small>pre podne</small><b>9<i>do</i>13</b></div><span class="pauza" style="left:36.36%">pauza</span><div class="cas" style="left:54.54%"><small>po podne</small><b>15<i>do</i>20</b></div></div></div>
+<div class="red-dana sub" data-r data-osa="6"><p class="koji sl">Subota</p><div class="osa"><span class="deo" style="left:0;width:45.45%"></span><span class="sada"></span><div class="cas" style="left:0"><small>pre podne</small><b>9<i>do</i>14</b></div></div></div>
+<p class="stat"><span data-sada hidden></span> <small>Radno vreme je sa table na vratima ordinacije.</small></p>
+</section>
+<section class="ord" id="ordinacija">
+<img class="cemp" src="assets/cempres.webp" width="425" height="1050" alt="" loading="lazy">
+<p class="veliko sl" data-r>Ordinacija je osnovana 1997. godine. U&nbsp;njoj rade tri lekara, a sa njima sarađuju i predavači Stomatološkog fakulteta u Beogradu.</p>
+<div class="po" data-r><p><strong>Od pregleda do hirurgije</strong>Popravke i lečenje zuba, desni, krunice i proteze, ortopedija vilice, oralna hirurgija i implantati, sve na istoj adresi.</p><p><strong>4,1 na Google-u</strong>Ocena je iz 31 recenzije. Pacijenti najčešće pominju poverenje koje traje godinama, hirurške zahvate i preporuku drugima.</p></div>
+</section>
+<section class="cene" id="cene"><div class="lev"><div><h2>Cenovnik</h2><p>Cene su u dinarima, sa javnog cenovnika ordinacije. Konačan plan i cenu dobijate posle pregleda.</p></div></div>
+<div class="des">
+<div class="gr" data-r><h3>Pregled i popravke</h3><ul><li><span>Pregled</span><span>besplatan</span></li><li><span>Bela plomba</span><span>4.000</span></li><li><span>Punjenje kanala, jedan koren</span><span>3.000</span></li><li><span>Punjenje kanala, više korenova</span><span>4.000</span></li><li><span>Uklanjanje kamenca, po vilici</span><span>1.500</span></li></ul></div>
+<div class="gr" data-r><h3>Kod dece</h3><ul><li><span>Plomba na mlečnom zubu</span><span>2.000</span></li><li><span>Zalivanje fisura</span><span>2.000</span></li><li><span>Vađenje mlečnog zuba</span><span>1.000</span></li></ul></div>
+<div class="gr" data-r><h3>Krunice i proteze</h3><ul><li><span>Metalokeramička krunica</span><span>10.800</span></li><li><span>Bezmetalna krunica ili faseta</span><span>24.000</span></li><li><span>Akrilatna proteza</span><span>30.000</span></li><li><span>Skeletirana proteza</span><span>60.000</span></li></ul></div>
+<div class="gr" data-r><h3>Hirurgija i implantati</h3><ul><li><span>Vađenje zuba</span><span>3.000</span></li><li><span>Hirurško vađenje umnjaka</span><span>12.000</span></li><li><span>Ugradnja implantata</span><span>48.000 do 66.000</span></li></ul></div>
+</div></section>
+<section class="zak" id="zakazi"><div class="in"><div class="fo"><h2>Zakažite termin</h2><p>Izaberite dan i vreme, pre ili po podne. Dan ranije stiže podsetnik.</p>
+<form id="forma" class="forma" novalidate>
+<div class="polja">
+<div class="polje"><label for="ime">Ime i prezime</label><input id="ime" name="ime" autocomplete="name" required></div>
+<div class="polje"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required></div>
+<div class="polje siroko"><label for="usluga">Usluga</label><select id="usluga" name="usluga"><option>Pregled</option><option>Popravka zuba</option><option>Lečenje kanala</option><option>Uklanjanje kamenca i lečenje desni</option><option>Krunice i proteze</option><option>Vađenje zuba i hirurgija</option><option>Implantati</option><option>Zubi kod dece</option><option>Ortopedija vilice</option><option>Izbeljivanje</option></select></div>
+<div class="polje"><label for="datum">Datum</label><input id="datum" name="datum" type="date"></div>
+<div class="polje"><label for="vreme">Vreme</label><select id="vreme" name="vreme"><option>10:00</option></select></div>
+<fieldset class="polje siroko"><legend>Podsetnik dan ranije na</legend><div class="pods"><label><input type="radio" name="podsetnik" value="Viber" checked><span>Viber</span></label><label><input type="radio" name="podsetnik" value="WhatsApp"><span>WhatsApp</span></label><label><input type="radio" name="podsetnik" value="SMS"><span>SMS</span></label></div></fieldset>
+<div class="polje siroko"><label for="napomena">Napomena</label><textarea id="napomena" name="napomena" rows="2"></textarea></div>
+</div>
+<p class="greska" role="alert"></p>
+<div class="forma-dno"><button class="dugme" type="submit">Zakaži termin</button><p class="demo-nap">Demo: podaci se ne šalju nigde.</p></div>
+</form>
+<div class="potvrda" role="status" tabindex="-1" hidden><h3>Termin je upisan</h3><p data-potvrda></p><p class="demo-nap">Demo: podaci se ne šalju nigde.</p><button type="button" class="dugme tanko" data-ponovo>Zakaži još jedan</button></div>
+</div><div class="tb"><div class="telefon" data-app="Viber"><div class="tel-vrh"><b>Jelenković</b><div class="tel-tabs" role="group" aria-label="Aplikacija za podsetnik"><button type="button" data-tab="Viber" aria-pressed="true">Viber</button><button type="button" data-tab="WhatsApp" aria-pressed="false">WhatsApp</button></div></div>
+<div class="tel-chat" aria-live="polite"><p class="bal">Poštovani, podsetnik: sutra u <span data-m-vreme>17:00</span> imate termin u ordinaciji Jelenković. Odgovorite 1 da potvrdite ili 2 da pomerite termin.</p><div class="tel-odg"><button type="button" data-odg="1">1 Dolazim</button><button type="button" data-odg="2">2 Pomeri</button></div><div class="tel-chat" data-odgovor hidden></div></div></div><p>Tako izgleda podsetnik dan pre dolaska. Dodirnite 1 ili 2 da vidite odgovor.</p></div></div></section>
+<section class="kon" id="kontakt"><div class="tabla" data-r><p class="iznad">Stomatološka ordinacija</p><h2>Jelenković</h2><hr><p class="adr">Edvarda Griga 7a, Resnik</p>
+<p class="veze"><span><a href="tel:+381116548701">011 654 8701</a></span> <span><a href="https://www.google.com/maps/search/?api=1&amp;query=Stomatolo%C5%A1ka+ordinacija+Jelenkovi%C4%87+Edvarda+Griga+7a+Beograd">Otvori u Google mapama</a></span> <span><a href="mailto:tomo.jelenkovic@gmail.com">tomo.jelenkovic@gmail.com</a></span></p></div>
+<div class="isp"><p>Za hitne slučajeve: <a href="tel:+381666548701">066 654 8701</a>.</p><p>Ulaz nije prilagođen kolicima. Ako Vam treba pomoć na ulazu, javite se pre dolaska.</p></div></section>
+</main>
+<footer><p>Demo – izradio Rešeno</p><p>Stomatološka ordinacija Jelenković, Edvarda Griga 7a, Resnik, Beograd</p><p>Rešeno: tim od 5 inženjera i 2 grafička dizajnera, mali, ali efikasan, sa apetitom da raste.</p><p>Fotografije i logo pripadaju ordinaciji; korišćeni su samo za ovaj predlog. Natpis u vrhu strane je naš predlog, ne njihov logo.</p><p>Vrata, čempresi i mesingana tabla su naši crteži.</p></footer>
+<nav class="dok" aria-label="Brzi pozivi"><a href="tel:+381116548701">Pozovi</a><a href="#zakazi">Zakaži</a></nav>
+<script>
+window.ORD={"satiForma": {"1": [9, 20], "2": [9, 20], "3": [9, 20], "4": [9, 20], "5": [9, 20], "6": [9, 14]}};
+(function(){
+var C=window.ORD,D=document,q=function(s,r){return (r||D).querySelector(s)},qa=function(s,r){return [].slice.call((r||D).querySelectorAll(s))};
+var DANI=['nedelja','ponedeljak','utorak','sreda','četvrtak','petak','subota'],DANIU=['u nedelju','u ponedeljak','u utorak','u sredu','u četvrtak','u petak','u subotu'];
+function hm(x){var h=Math.floor(x),m=Math.round((x-h)*60);return h+':'+(m<10?'0':'')+m}
+function bg(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Belgrade',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(a){p[a.type]=a.value});return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),h:+p.hour%24+p.minute/60}}
+if(C.sati){var n=bg(),r=C.sati[n.d],t,o=false;
+if(r&&n.h>=r[0]&&n.h<r[1]){o=true;t='Otvoreno do '+hm(r[1])}
+else if(r&&n.h<r[0])t='Otvara se danas u '+hm(r[0]);
+else for(var i=1;i<8;i++){var k=(n.d+i)%7;if(C.sati[k]){t='Zatvoreno, otvara se '+(i==1?'sutra':DANIU[k])+' u '+hm(C.sati[k][0]);break}}
+qa('[data-status]').forEach(function(e){e.textContent=t;e.classList.toggle('je-otvoreno',o)});
+qa('[data-dan="'+n.d+'"]').forEach(function(e){e.classList.add('danas')});D.documentElement.classList.add(o?'otvoreno':'zatvoreno')}
+var f=q('#forma');
+if(f){var dat=f.datum,vr=f.vreme,S=C.sati||C.satiForma;
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function puni(){var d=new Date(dat.value+'T12:00'),r=S[d.getDay()];vr.innerHTML='';if(!r){vr.innerHTML='<option value="">Tog dana ne radimo</option>';return}for(var x=r[0];x<=r[1]-.5;x+=.5){var e=D.createElement('option');e.textContent=hm(x);vr.appendChild(e)}vr.selectedIndex=Math.min(4,vr.options.length-1)}
+var d=new Date();d.setDate(d.getDate()+1);dat.min=iso(d);while(!S[d.getDay()])d.setDate(d.getDate()+1);dat.value=iso(d);puni();dat.addEventListener('change',function(){puni();osv()});
+function osv(){qa('[data-m-vreme]').forEach(function(e){e.textContent=vr.value||'17:00'});qa('[data-m-usluga]').forEach(function(e){e.textContent=f.usluga.value.toLowerCase()})}
+f.addEventListener('input',osv);
+f.addEventListener('submit',function(ev){ev.preventDefault();var g=q('.greska',f),lo=null;['ime','telefon'].forEach(function(n){var e=f[n],b=n=='ime'?e.value.trim().length<2:e.value.replace(/\D/g,'').length<6;e.setAttribute('aria-invalid',b);if(b&&!lo)lo=e});
+if(!vr.value)lo=lo||dat;if(lo){g.textContent=lo==f.ime?'Upišite ime i prezime.':lo==f.telefon?'Upišite broj telefona na koji možemo da Vas dobijemo.':'Izaberite dan kada ordinacija radi.';lo.focus();return}
+g.textContent='';var x=new Date(dat.value+'T12:00'),p=q('.potvrda');q('[data-potvrda]',p).textContent=f.ime.value.trim()+', '+DANI[x.getDay()]+' '+x.getDate()+'. '+(x.getMonth()+1)+'. u '+vr.value+', '+f.usluga.value.toLowerCase()+'. Podsetnik stiže dan ranije na '+f.podsetnik.value+'.';p.hidden=false;p.focus();osv()});
+var pon=q('[data-ponovo]');if(pon)pon.addEventListener('click',function(){q('.potvrda').hidden=true;f.reset();dat.value=iso(d);puni();f.ime.focus()})}
+var T=q('.telefon');if(T){qa('[data-tab]',T).forEach(function(b){b.addEventListener('click',function(){T.setAttribute('data-app',b.dataset.tab);qa('[data-tab]',T).forEach(function(x){x.setAttribute('aria-pressed',x==b)})})});
+var od=q('[data-odgovor]',T);qa('[data-odg]',T).forEach(function(b){b.addEventListener('click',function(){od.hidden=false;od.innerHTML='';var a=D.createElement('p'),c=D.createElement('p');a.className='bal moj';a.textContent=b.dataset.odg;c.className='bal';c.textContent=b.dataset.odg=='1'?'Hvala, termin je potvrđen. Vidimo se.':'U redu. Javićemo Vam se da nađemo drugi termin.';od.appendChild(a);od.appendChild(c)})})}
+var mir=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if('IntersectionObserver' in window&&!mir){D.documentElement.classList.add('js');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vidi');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});qa('[data-r]').forEach(function(e){io.observe(e)})}
+window.SKROL=function(fn){if(mir)return;var z=false;function g(){z=false;fn(innerHeight)}function s(){if(!z){z=true;requestAnimationFrame(g)}}addEventListener('scroll',s,{passive:true});addEventListener('resize',s);g()};
+})();
+(function(){
+/* meko skrolovanje: samo mis/tackped na desktopu, gasi se za smanjene pokrete */
+if(matchMedia('(prefers-reduced-motion:reduce)').matches||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+var H=document.documentElement,c=scrollY,m=c,ide=false,pos=0;H.style.scrollBehavior='auto';
+function maks(){return H.scrollHeight-innerHeight}
+function kor(t){var d=Math.min(64,t-pos||16);pos=t;c+=(m-c)*(1-Math.exp(-d/105));if(Math.abs(m-c)<.4){c=m;ide=false}scrollTo(0,c);if(ide)requestAnimationFrame(kor)}
+function idi(y){m=Math.max(0,Math.min(maks(),y));if(!ide){ide=true;c=scrollY;pos=performance.now();requestAnimationFrame(kor)}}
+addEventListener('wheel',function(e){if(e.ctrlKey||e.shiftKey||e.defaultPrevented||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+for(var n=e.target;n&&n!==document.body&&n.nodeType==1;n=n.parentElement){if(n.scrollHeight>n.clientHeight+1&&/(auto|scroll)/.test(getComputedStyle(n).overflowY)&&(e.deltaY>0?n.scrollTop+n.clientHeight<n.scrollHeight-1:n.scrollTop>0))return}
+e.preventDefault();var k=e.deltaMode==1?32:e.deltaMode==2?innerHeight:1;idi((ide?m:scrollY)+e.deltaY*k)},{passive:false});
+addEventListener('scroll',function(){if(!ide)c=m=scrollY},{passive:true});
+['mousedown','keydown','touchstart'].forEach(function(t){addEventListener(t,function(){ide=false},{passive:true})});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));idi(t.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(H).scrollPaddingTop)||0));if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.focus({preventScroll:true})});
+})();
+
+(function(){/* dvokratno radno vreme: dva intervala po danu */
+var R={1:[[9,13],[15,20]],2:[[9,13],[15,20]],3:[[9,13],[15,20]],4:[[9,13],[15,20]],5:[[9,13],[15,20]],6:[[9,14]]},U=['u nedelju','u ponedeljak','u utorak','u sredu','u četvrtak','u petak','u subotu'];
+var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Belgrade',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(a){p[a.type]=a.value});
+var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),h=+p.hour%24+p.minute/60,t='',D=document;
+(R[d]||[]).some(function(r){if(h<r[0]){t='Sada je zatvoreno, otvara se danas u '+r[0]+'.';return true}if(h<r[1]){t='Sada je otvoreno, do '+r[1]+'.';return true}});
+if(!t)for(var i=1;i<8;i++){var k=(d+i)%7;if(R[k]){t='Sada je zatvoreno, otvara se '+(i==1?'sutra':U[k])+' u '+R[k][0][0]+'.';break}}
+var s=D.querySelector('[data-sada]');s.textContent=t;s.hidden=false;
+var o=D.querySelector('[data-osa="'+(d==6?6:d?1:0)+'"] .sada');if(o&&h>=9&&h<=20){o.style.left=((h-9)/11*100)+'%';o.classList.add('ima')}
+/* u formi nema termina u pauzi 13-15 */
+var f=D.getElementById('forma');function ukloni(){[].slice.call(f.vreme.options).forEach(function(e){var x=parseInt(e.textContent,10);if(new Date(f.datum.value+'T12:00').getDay()<6&&(x==13||x==14))e.remove()})}
+f.datum.addEventListener('change',ukloni);ukloni();var y=D.querySelector('[data-ponovo]');if(y)y.addEventListener('click',ukloni);
+})();
+</script>
+</body>
+</html>
