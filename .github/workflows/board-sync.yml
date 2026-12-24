@@ -1,0 +1,23 @@
+name: Rešeno board
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Napravi karticu na boardu
+        env:
+          BOARD_KEY: ${{ secrets.RESENO_BOARD_KEY }}
+          REPO: ${{ github.repository }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+          COMMITS: ${{ join(github.event.commits.*.id, ',') }}
+          SHA: ${{ github.sha }}
+        run: |
+          COUNT=$(awk -F, '{print NF}' <<<"$COMMITS") bash .github/scripts/board-card.sh
